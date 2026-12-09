@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="760" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="60.0" y="190.0" width="70.0" height="70.0" rx="0" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <polygon points="60,190 91.5,158.5 161.5,158.5 130,190" fill="#efdfbd" stroke="#7d5009" stroke-width="2"/>
+  <polygon points="130,190 161.5,158.5 161.5,228.5 130,260" fill="#d4a03a" fill-opacity="0.55" stroke="#7d5009" stroke-width="2"/>
+  <rect x="230.0" y="130.0" width="140.0" height="140.0" rx="0" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <polygon points="230,130 293.0,67.0 433.0,67.0 370,130" fill="#efdfbd" stroke="#7d5009" stroke-width="2"/>
+  <polygon points="370,130 433.0,67.0 433.0,207.0 370,270" fill="#d4a03a" fill-opacity="0.55" stroke="#7d5009" stroke-width="2"/>
+  <text x="95.0" y="290.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >side = 1</text>
+  <text x="300.0" y="300.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >side = 2</text>
+  <text x="610.0" y="96.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Small</text>
+  <text x="700.0" y="96.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Large</text>
+  <line x1="450.0" y1="144.0" x2="740.0" y2="144.0" stroke="#efe7d6" stroke-width="1"/>
+  <text x="450.0" y="130.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >Surface (material)</text>
+  <text x="610.0" y="130.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >6</text>
+  <text x="700.0" y="130.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >24  ×4</text>
+  <line x1="450.0" y1="188.0" x2="740.0" y2="188.0" stroke="#efe7d6" stroke-width="1"/>
+  <text x="450.0" y="174.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >Volume (capacity)</text>
+  <text x="610.0" y="174.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >1</text>
+  <text x="700.0" y="174.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >8  ×8</text>
+  <line x1="450.0" y1="232.0" x2="740.0" y2="232.0" stroke="#efe7d6" stroke-width="1"/>
+  <text x="450.0" y="218.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >Material per unit</text>
+  <text x="610.0" y="218.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >6</text>
+  <text x="700.0" y="218.0" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >3  ÷2</text>
+  <text x="450.0" y="290.0" font-size="13" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Doubling the size halves the material</text>
+  <text x="450.0" y="308.0" font-size="13" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >needed per unit of capacity.</text>
+</svg>

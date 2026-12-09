@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 · How many breweries? · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 0; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .slips { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .slip { border: 1px dashed var(--muted); padding: 4mm 5mm; min-height: 62mm; font-size: 10pt; }
+  .slip h3 { font-size: 11pt; margin: 0 0 2mm; color: var(--deep); }
+  .slip .line { border-bottom: 1px solid var(--rule); height: 7mm; }
+  .slip table td, .slip table th { padding: 1.2mm 2mm; font-size: 9.5pt; }
+  .tally td { height: 9mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 2 activity · instructor guide (2 pages). <b>No materials needed:</b> every number is on the slides; without a projector, write the Round 1 table on the board.</span>
+  <span style="flex:1"></span>
+  <a href="../#s-act" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<section class="sheet">
+  <p class="kicker">Unit 2 · Face-to-face activity · Instructor guide</p>
+  <h1>How many breweries can a country support?</h1>
+  <p class="who">About 45 minutes · teams of four · no phones, no materials beyond notebooks</p>
+
+  <h2>Purpose</h2>
+  <p>Students compute average cost for four plant sizes, find the minimum efficient scale, and use market size ÷ MES to estimate how many efficient plants a market supports. Transport costs then turn the national market into regional ones, and a craft brewer shows how small firms survive by differentiation. The debrief links MES to industry concentration and barriers to entry (Unit 4).</p>
+
+  <h2>Set-up (5 min)</h2>
+  <ul>
+    <li>Teams of four with the people sitting next to them. Each team names one person to report.</li>
+    <li>All arithmetic is simple division; no calculators needed.</li>
+  </ul>
+
+  <h2>Rounds and answers</h2>
+  <table>
+    <thead><tr><th>Round</th><th>Question</th><th>Answer</th></tr></thead>
+    <tbody>
+      <tr><td>1 · 10 min</td><td>Average cost per litre of four plants (variable R$ 1.00/l)</td><td>Small 1.60 · Medium 1.40 · Large 1.30 · Giant 1.30. <b>MES = 500</b> million litres (L-shaped curve).</td></tr>
+      <tr><td>2 · 8 min</td><td>Market 6,000 million litres: how many efficient plants? Entrant with 4%?</td><td>6,000 ÷ 500 = <b>12</b>. Entrant: 240 million litres, about a medium plant, penalty ≈ 8%.</td></tr>
+      <tr><td>3 · 10 min</td><td>Four regions of 1,500; transport R$ 0.20/l between regions</td><td>Giant plant elsewhere: 1.50 delivered vs 1.30 local. Build <b>regional plants</b>; <b>3 per region</b>.</td></tr>
+      <tr><td>4 · 7 min</td><td>Craft brewer: 5 million litres, fixed R$ 5m, variable R$ 1.50/l</td><td>AC = <b>R$ 2.50</b>. Survives only if enough drinkers pay a premium above cost for variety.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Running each round</h2>
+  <ol>
+    <li>Teams work; walk around and check the arithmetic of one team per round.</li>
+    <li>Vote with fingers where there is a choice (Round 1: 1 small … 4 giant).</li>
+    <li>Ask one team to explain before revealing the answer on the screen.</li>
+  </ol>
+</section>
+
+<section class="sheet">
+  <p class="kicker">Unit 2 · Face-to-face activity · Instructor guide (continued)</p>
+  <h1>Debrief (5 min)</h1>
+  <ol>
+    <li><b>What decides how many firms an industry has?</b><br><i>Aim:</i> MES relative to market size; steepness of the curve below the MES; transport costs (which define the relevant market); differentiation.</li>
+    <li><b>Why didn't the giant plant win?</b><br><i>Aim:</i> the curve is flat above the MES, and transport costs add to the delivered cost. Bigger is cheaper only up to a point.</li>
+    <li><b>Is scale an advantage of the leaders over each other?</b><br><i>Aim:</i> no; all leaders at the MES have the same cost. Scale is a barrier to <b>entry</b> (preview of 2.7 and Unit 4).</li>
+  </ol>
+
+  <h2>The idea to land</h2>
+  <div class="box">
+    <p>Market size ÷ MES ≈ the number of efficient plants. When that number is small, the industry is concentrated and entrants must come in big or pay a cost penalty. Transport costs shrink the relevant market; differentiation lets small firms live with higher costs.</p>
+  </div>
+
+  <h2>If something goes wrong</h2>
+  <ul>
+    <li><b>Teams stall on Round 1:</b> do the small plant together on the board (60 ÷ 100 = 0.60, plus 1.00).</li>
+    <li><b>Running out of time:</b> skip Round 4 and use it as the exit discussion.</li>
+    <li><b>A team says the giant plant is "safer":</b> ask what it buys that two large plants do not.</li>
+  </ul>
+  <p class="who">All numbers are illustrative, chosen to divide easily. They are not data on any real brewer.</p>
+</section>
+
+</body>
+</html>

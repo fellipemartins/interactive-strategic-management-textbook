@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="820" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <text x="205.0" y="34.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Separately: two firms</text>
+  <text x="615.0" y="34.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Together: one firm, shared inputs</text>
+  <line x1="410.0" y1="20.0" x2="410.0" y2="380.0" stroke="#e4dac4" stroke-width="2"/>
+  <rect x="40.0" y="70.0" width="150.0" height="38.0" rx="6" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="115.0" y="94.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Platform / factory</text>
+  <rect x="40.0" y="116.0" width="150.0" height="38.0" rx="6" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="115.0" y="140.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sales force / app</text>
+  <rect x="40.0" y="162.0" width="150.0" height="38.0" rx="6" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="115.0" y="186.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Brand</text>
+  <line x1="115.0" y1="210.0" x2="115.0" y2="248.0" stroke="#7d5009" stroke-width="2" marker-end="url(#ahu)"/>
+  <rect x="55.0" y="252.0" width="120.0" height="40.0" rx="8" fill="#7d5009" stroke="none" stroke-width="2"/>
+  <text x="115.0" y="277.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Product 1</text>
+  <rect x="220.0" y="70.0" width="150.0" height="38.0" rx="6" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="295.0" y="94.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Platform / factory</text>
+  <rect x="220.0" y="116.0" width="150.0" height="38.0" rx="6" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="295.0" y="140.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sales force / app</text>
+  <rect x="220.0" y="162.0" width="150.0" height="38.0" rx="6" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="295.0" y="186.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Brand</text>
+  <line x1="295.0" y1="210.0" x2="295.0" y2="248.0" stroke="#7d5009" stroke-width="2" marker-end="url(#ahu)"/>
+  <rect x="235.0" y="252.0" width="120.0" height="40.0" rx="8" fill="#7d5009" stroke="none" stroke-width="2"/>
+  <text x="295.0" y="277.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Product 2</text>
+  <text x="205.0" y="330.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Total cost = C(q₁, 0) + C(0, q₂)</text>
+  <text x="205.0" y="352.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >each input paid for twice</text>
+  <rect x="540.0" y="70.0" width="150.0" height="38.0" rx="6" fill="#efdfbd" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="615.0" y="94.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Platform / factory</text>
+  <rect x="540.0" y="116.0" width="150.0" height="38.0" rx="6" fill="#efdfbd" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="615.0" y="140.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sales force / app</text>
+  <rect x="540.0" y="162.0" width="150.0" height="38.0" rx="6" fill="#efdfbd" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="615.0" y="186.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Brand</text>
+  <line x1="615.0" y1="210.0" x2="540.0" y2="248.0" stroke="#7d5009" stroke-width="2" marker-end="url(#ahu)"/>
+  <rect x="480.0" y="252.0" width="120.0" height="40.0" rx="8" fill="#6e6c2c" stroke="none" stroke-width="2"/>
+  <text x="540.0" y="277.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Product 1</text>
+  <line x1="615.0" y1="210.0" x2="690.0" y2="248.0" stroke="#7d5009" stroke-width="2" marker-end="url(#ahu)"/>
+  <rect x="630.0" y="252.0" width="120.0" height="40.0" rx="8" fill="#6e6c2c" stroke="none" stroke-width="2"/>
+  <text x="690.0" y="277.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Product 2</text>
+  <text x="615.0" y="330.0" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Total cost = C(q₁, q₂)  —  lower</text>
+  <text x="615.0" y="352.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >each input paid for once, used fully</text>
+</svg>

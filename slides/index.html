@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategic Management · Slidebooks</title>
+<link rel="stylesheet" href="assets/slidebook.css">
+<style>
+  html { scroll-snap-type: none; scroll-behavior: smooth; }
+  .home { max-width: 880px; margin: 0 auto; padding: 3rem clamp(1.2rem, 5vw, 3rem) 4rem; }
+  .home h1 { margin-bottom: .3rem; }
+  .home a { color: var(--accent-deep); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+  .home a:hover { border-bottom-color: var(--accent); }
+  .home .ln::before { content: "🔗 "; }
+  .how { display: grid; grid-template-columns: 1fr 1fr; gap: .2rem 2rem; margin: 1.2rem 0 .4rem; font-size: .92em; color: var(--ink-2); }
+  .how p { margin: .3rem 0; }
+  .how b { color: var(--ink); }
+  .nav { display: flex; gap: 1.4rem; }
+  @media (max-width: 640px) { .how { grid-template-columns: 1fr; } }
+
+  /* the index: one row per unit, separated by rules */
+  .toc { list-style: none; padding: 0; margin: 2rem 0 0; border-top: 2px solid var(--ink); }
+  .toc > li { display: grid; grid-template-columns: 3.2rem 1fr auto; gap: 0 1rem; align-items: baseline; padding: 1rem 0 1.1rem; border-bottom: 1px solid var(--rule); }
+  .toc .num { font-size: 1.9em; font-weight: bold; color: var(--accent); line-height: 1; text-align: right; }
+  .toc li.soon .num, .toc li.soon h2 { color: var(--muted); }
+  .toc h2 { font-size: 1.2em; margin: 0; }
+  .toc .links { display: flex; gap: .3rem 1.1rem; flex-wrap: wrap; justify-content: flex-end; font-size: .9em; white-space: nowrap; }
+  .toc .links span { color: var(--muted); }
+  .toc .parts { grid-column: 2 / 4; margin: .5rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .15rem 0; font-size: .9em; color: var(--ink-2); }
+  .toc .parts li:not(:last-child)::after { content: "·"; margin: 0 .55rem; color: var(--muted); }
+  .toc .parts a { border-bottom: none; color: var(--ink-2); }
+  .toc .parts a:hover { color: var(--accent-deep); border-bottom: 1px solid var(--accent); }
+  .toc .parts .act a { color: var(--olive); }
+  @media (max-width: 640px) {
+    .toc > li { grid-template-columns: 2.4rem 1fr; }
+    .toc .links { grid-column: 2; justify-content: flex-start; margin-top: .4rem; }
+    .toc .parts { grid-column: 2; }
+  }
+</style>
+</head>
+<body>
+<div class="home">
+  <p class="eyebrow">Strategic Management · An Interactive Textbook</p>
+  <h1>Class slidebooks</h1>
+  <p class="lead">One slidebook per unit: the class itself, projected in the room and open on your own device if you like. Each one links to its chapter in the textbook, and every section of the textbook links back.</p>
+  <div class="how">
+    <p><b>Think, then talk.</b> Questions come before answers: think alone, discuss in pairs, then the class compares.</p>
+    <p><b>Move it.</b> Visuals you can change to ask "what if…?", with Σ for the calculations behind them.</p>
+    <p><b>One activity per unit.</b> Played face to face, with no screens.</p>
+    <p><b>Your answers stay with you.</b> Predictions and notes are saved on your device only.</p>
+  </div>
+  <p class="nav"><a class="ln" href="../">Course home</a> <a class="ln" href="../book/">The textbook</a></p>
+  <ol class="toc" id="toc"></ol>
+</div>
+<script>
+  /* The list of units lives in ../units.json (home/units.json in the repo), shared with the course home. */
+  var toc = document.getElementById("toc");
+  if (window.fetch && location.protocol !== "file:") fetch("../units.json").then(function (r) { return r.json(); }).then(function (d) { d.units.forEach(row); }).catch(function () {});
+  function row(u) {
+    var nn = (u.n < 10 ? "0" : "") + u.n, li = document.createElement("li");
+    if (!u.slides) li.className = "soon";
+    var links = [];
+    if (u.slides) links.push('<a class="ln" href="unit-' + nn + '/">Slidebook</a>');
+    if (u.book) links.push('<a class="ln" href="../book/en/unit-' + nn + '/">Chapter</a>');
+    if (!links.length) links.push("<span>In preparation</span>");
+    else if (!u.slides) links.push("<span>Slidebook in preparation</span>");
+    li.innerHTML = '<span class="num">' + u.n + '</span><h2>' + u.title + '</h2><div class="links">' + links.join("") + "</div>";
+    toc.appendChild(li);
+    if (u.slides) addParts(li, "unit-" + nn + "/");
+  }
+  /* read the slidebook itself, so the index of parts never goes out of date */
+  function addParts(li, href) {
+    if (!window.fetch || location.protocol === "file:") return;
+    fetch(href).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+      if (!html) return;
+      var doc = new DOMParser().parseFromString(html, "text/html");
+      var items = Array.prototype.filter.call(doc.querySelectorAll("section.screen"), function (s) {
+        return (s.classList.contains("part") || s.classList.contains("opener")) && s.id && s.dataset.title;
+      });
+      if (!items.length) return;
+      var ul = document.createElement("ul");
+      ul.className = "parts";
+      ul.innerHTML = items.map(function (s) {
+        var t = s.dataset.title.replace(/^Part (\d+) · /, "$1 · ").replace(/^Activity · /, "Activity: ");
+        return '<li' + (s.classList.contains("activity") ? ' class="act"' : "") + '><a href="' + href + "#" + s.id + '">' + t + "</a></li>";
+      }).join("");
+      li.appendChild(ul);
+    }).catch(function () {});
+  }
+</script>
+</body>
+</html>

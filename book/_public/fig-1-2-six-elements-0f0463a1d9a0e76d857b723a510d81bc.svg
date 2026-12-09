@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="400" fill="#ffffff"/>
+  <text x="450" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#7d5009">Strategic management deals with…</text>
+  <g font-size="15">
+    <!-- row 1 -->
+    <rect x="30" y="60" width="260" height="130" rx="12" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+    <circle cx="58" cy="88" r="16" fill="#7d5009"/><text x="58" y="94" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+    <text x="84" y="85" font-weight="bold" fill="#7d5009">the major intended</text>
+    <text x="84" y="104" font-weight="bold" fill="#7d5009">and emergent initiatives</text>
+    <text x="50" y="140" fill="#4a4136" font-size="13">acquisitions, entry, diversification,</text>
+    <text x="50" y="158" fill="#4a4136" font-size="13">alliances, innovation, learning</text>
+    <text x="50" y="180" fill="#6e6c2c" font-size="13" font-weight="bold">Units 1, 6, 9, 11, 12</text>
+
+    <rect x="320" y="60" width="260" height="130" rx="12" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+    <circle cx="348" cy="88" r="16" fill="#7d5009"/><text x="348" y="94" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+    <text x="374" y="85" font-weight="bold" fill="#7d5009">taken by general managers</text>
+    <text x="374" y="104" font-weight="bold" fill="#7d5009">on behalf of owners</text>
+    <text x="340" y="140" fill="#4a4136" font-size="13">CEO, top team, board,</text>
+    <text x="340" y="158" fill="#4a4136" font-size="13">incentives, agency, ownership</text>
+    <text x="340" y="180" fill="#6e6c2c" font-size="13" font-weight="bold">Units 6, 10</text>
+
+    <rect x="610" y="60" width="260" height="130" rx="12" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+    <circle cx="638" cy="88" r="16" fill="#7d5009"/><text x="638" y="94" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+    <text x="664" y="85" font-weight="bold" fill="#7d5009">involving the use</text>
+    <text x="664" y="104" font-weight="bold" fill="#7d5009">of resources</text>
+    <text x="630" y="140" fill="#4a4136" font-size="13">capabilities, assets, knowledge,</text>
+    <text x="630" y="158" fill="#4a4136" font-size="13">technology, slack</text>
+    <text x="630" y="180" fill="#6e6c2c" font-size="13" font-weight="bold">Unit 8</text>
+    <!-- row 2 -->
+    <rect x="30" y="230" width="260" height="130" rx="12" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+    <circle cx="58" cy="258" r="16" fill="#7d5009"/><text x="58" y="264" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
+    <text x="84" y="264" font-weight="bold" fill="#7d5009">to enhance performance</text>
+    <text x="50" y="310" fill="#4a4136" font-size="13">growth, advantage, returns,</text>
+    <text x="50" y="328" fill="#4a4136" font-size="13">avoiding decline</text>
+    <text x="50" y="350" fill="#6e6c2c" font-size="13" font-weight="bold">Unit 3</text>
+
+    <rect x="320" y="230" width="260" height="130" rx="12" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+    <circle cx="348" cy="258" r="16" fill="#7d5009"/><text x="348" y="264" text-anchor="middle" fill="#fff" font-weight="bold">5</text>
+    <text x="374" y="264" font-weight="bold" fill="#7d5009">of firms</text>
+    <text x="340" y="310" fill="#4a4136" font-size="13">company, business unit,</text>
+    <text x="340" y="328" fill="#4a4136" font-size="13">multibusiness group, subsidiary</text>
+    <text x="340" y="350" fill="#6e6c2c" font-size="13" font-weight="bold">Units 2, 10, 11</text>
+
+    <rect x="610" y="230" width="260" height="130" rx="12" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+    <circle cx="638" cy="258" r="16" fill="#7d5009"/><text x="638" y="264" text-anchor="middle" fill="#fff" font-weight="bold">6</text>
+    <text x="664" y="255" font-weight="bold" fill="#7d5009">in their external</text>
+    <text x="664" y="274" font-weight="bold" fill="#7d5009">environments</text>
+    <text x="630" y="310" fill="#4a4136" font-size="13">industry, competition, market,</text>
+    <text x="630" y="328" fill="#4a4136" font-size="13">uncertainty, risk</text>
+    <text x="630" y="350" fill="#6e6c2c" font-size="13" font-weight="bold">Units 4, 5, 12</text>
+  </g>
+  <text x="450" y="390" text-anchor="middle" font-size="12" fill="#7a6e5e">Source: based on Nag, Hambrick &amp; Chen (2007); course units added.</text>
+</svg>

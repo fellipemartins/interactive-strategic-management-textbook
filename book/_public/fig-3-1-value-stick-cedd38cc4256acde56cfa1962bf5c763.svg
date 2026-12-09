@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="640" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="250.0" y="102.9" width="120.0" height="157.1" rx="0" fill="#efdfbd" stroke="#7d5009" stroke-width="1.5"/>
+  <line x1="378.0" y1="181.4" x2="400.0" y2="181.4" stroke="#7a6e5e" stroke-width="1"/>
+  <text x="406.0" y="178.4" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >Customer delight</text>
+  <text x="406.0" y="196.4" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="normal" >WTP − P = R$ 5</text>
+  <rect x="250.0" y="260.0" width="120.0" height="94.3" rx="0" fill="#d4a03a" stroke="#7d5009" stroke-width="1.5"/>
+  <line x1="378.0" y1="307.1" x2="400.0" y2="307.1" stroke="#7a6e5e" stroke-width="1"/>
+  <text x="406.0" y="304.1" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >Firm margin</text>
+  <text x="406.0" y="322.1" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="normal" >P − C = R$ 3</text>
+  <rect x="250.0" y="354.3" width="120.0" height="31.4" rx="0" fill="#c9c79a" stroke="#7d5009" stroke-width="1.5"/>
+  <line x1="378.0" y1="370.0" x2="400.0" y2="370.0" stroke="#7a6e5e" stroke-width="1"/>
+  <text x="406.0" y="367.0" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >Supplier surplus</text>
+  <text x="406.0" y="385.0" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="normal" >C − WTS = R$ 1</text>
+  <line x1="236.0" y1="102.9" x2="250.0" y2="102.9" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="230.0" y="100.9" font-size="14" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Willingness to pay (WTP)</text>
+  <text x="230.0" y="117.9" font-size="13" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >R$ 12</text>
+  <line x1="236.0" y1="260.0" x2="250.0" y2="260.0" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="230.0" y="258.0" font-size="14" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Price (P)</text>
+  <text x="230.0" y="275.0" font-size="13" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >R$ 7</text>
+  <line x1="236.0" y1="354.3" x2="250.0" y2="354.3" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="230.0" y="352.3" font-size="14" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Cost (C)</text>
+  <text x="230.0" y="369.3" font-size="13" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >R$ 4</text>
+  <line x1="236.0" y1="385.7" x2="250.0" y2="385.7" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="230.0" y="383.7" font-size="14" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Willingness to sell (WTS)</text>
+  <text x="230.0" y="400.7" font-size="13" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >R$ 3</text>
+  <line x1="26.0" y1="102.9" x2="26.0" y2="385.7" stroke="#9a6512" stroke-width="2"/>
+  <line x1="26.0" y1="102.9" x2="34.0" y2="102.9" stroke="#9a6512" stroke-width="2"/>
+  <line x1="26.0" y1="385.7" x2="34.0" y2="385.7" stroke="#9a6512" stroke-width="2"/>
+  <text x="18.0" y="244.3" font-size="14" fill="#9a6512" text-anchor="middle" font-weight="bold" font-style="normal" transform="rotate(-90 18 244.3)">Value created = R$ 9</text>
+</svg>

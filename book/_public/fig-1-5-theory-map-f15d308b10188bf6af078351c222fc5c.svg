@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4136"/></marker></defs>
+  <rect x="100" y="40" width="760" height="440" fill="#fbf7ee" stroke="#d9cfbc"/>
+  <line x1="480" y1="40" x2="480" y2="480" stroke="#d9cfbc" stroke-dasharray="6 5"/>
+  <line x1="100" y1="260" x2="860" y2="260" stroke="#d9cfbc" stroke-dasharray="6 5"/>
+  <line x1="100" y1="505" x2="860" y2="505" stroke="#4a4136" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="105" y="530" font-size="14" fill="#4a4136" font-weight="bold">Outside the firm</text>
+  <text x="105" y="547" font-size="12" fill="#7a6e5e">industry, institutions</text>
+  <text x="855" y="530" text-anchor="end" font-size="14" fill="#4a4136" font-weight="bold">Inside the firm</text>
+  <text x="855" y="547" text-anchor="end" font-size="12" fill="#7a6e5e">resources, organisation, decisions</text>
+  <text x="480" y="530" text-anchor="middle" font-size="13" fill="#4a4136">Where does the advantage come from?</text>
+  <line x1="70" y1="480" x2="70" y2="40" stroke="#4a4136" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="55" y="260" text-anchor="middle" font-size="13" fill="#4a4136" transform="rotate(-90 55 260)">What does it assume about managers?</text>
+  <text x="85" y="58" text-anchor="end" font-size="12" fill="#4a4136" font-weight="bold" transform="rotate(-90 85 58)"></text>
+  <text x="110" y="60" font-size="12" fill="#7a6e5e" font-style="italic">fully rational, optimising</text>
+  <text x="110" y="472" font-size="12" fill="#7a6e5e" font-style="italic">boundedly rational, routines, norms</text>
+  <g font-size="14" font-weight="bold" text-anchor="middle">
+    <rect x="150" y="80" width="230" height="54" rx="27" fill="#7d5009"/><text x="265" y="103" fill="#fff">Industry structure</text><text x="265" y="122" fill="#efdfbd" font-size="12" font-weight="normal">SCP · Porter</text>
+    <rect x="500" y="80" width="170" height="54" rx="27" fill="#7d5009"/><text x="585" y="103" fill="#fff">Efficiency &amp; luck</text><text x="585" y="122" fill="#efdfbd" font-size="12" font-weight="normal">Demsetz</text>
+    <rect x="685" y="80" width="160" height="54" rx="27" fill="#7d5009"/><text x="765" y="103" fill="#fff">Resources</text><text x="765" y="122" fill="#efdfbd" font-size="12" font-weight="normal">Ricardo · Penrose · RBV</text>
+    <rect x="640" y="160" width="180" height="54" rx="27" fill="#9a6512"/><text x="730" y="183" fill="#fff">Agency</text><text x="730" y="202" fill="#efdfbd" font-size="12" font-weight="normal">Jensen &amp; Meckling</text>
+    <rect x="560" y="280" width="200" height="54" rx="27" fill="#9a6512"/><text x="660" y="303" fill="#fff">Transaction costs</text><text x="660" y="322" fill="#efdfbd" font-size="12" font-weight="normal">Coase · Williamson</text>
+    <rect x="610" y="215" width="0" height="0"/>
+    <rect x="395" y="185" width="200" height="54" rx="27" fill="#d4a03a"/><text x="495" y="208" fill="#352e26">General management</text><text x="495" y="227" fill="#3f3a2b" font-size="12" font-weight="normal">distinctive competence</text>
+    <rect x="370" y="280" width="170" height="54" rx="27" fill="#d4a03a"/><text x="455" y="303" fill="#352e26">Stakeholders</text><text x="455" y="322" fill="#3f3a2b" font-size="12" font-weight="normal">Freeman</text>
+    <rect x="660" y="400" width="180" height="54" rx="27" fill="#6e6c2c"/><text x="750" y="423" fill="#fff">Behavioral</text><text x="750" y="442" fill="#eeedd8" font-size="12" font-weight="normal">Simon · Cyert &amp; March</text>
+    <rect x="410" y="400" width="200" height="54" rx="27" fill="#6e6c2c"/><text x="510" y="423" fill="#fff">Evolutionary</text><text x="510" y="442" fill="#eeedd8" font-size="12" font-weight="normal">Nelson &amp; Winter</text>
+    <rect x="130" y="370" width="200" height="54" rx="27" fill="#6e6c2c"/><text x="230" y="393" fill="#fff">Institutional</text><text x="230" y="412" fill="#eeedd8" font-size="12" font-weight="normal">DiMaggio &amp; Powell</text>
+  </g>
+  <text x="480" y="22" text-anchor="middle" font-size="12" fill="#7a6e5e">Positions are approximate and simplified, for orientation only.</text>
+</svg>

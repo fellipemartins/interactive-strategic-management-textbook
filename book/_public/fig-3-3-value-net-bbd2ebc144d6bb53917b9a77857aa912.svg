@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="720" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="360.0" y1="235.0" x2="360.0" y2="60.0" stroke="#a89c88" stroke-width="2"/>
+  <line x1="360.0" y1="235.0" x2="360.0" y2="410.0" stroke="#a89c88" stroke-width="2"/>
+  <line x1="360.0" y1="235.0" x2="120.0" y2="235.0" stroke="#a89c88" stroke-width="2"/>
+  <line x1="360.0" y1="235.0" x2="600.0" y2="235.0" stroke="#a89c88" stroke-width="2"/>
+  <rect x="265.0" y="30.0" width="190.0" height="60.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="360.0" y="66.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Customers</text>
+  <rect x="265.0" y="380.0" width="190.0" height="60.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="360.0" y="416.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Suppliers</text>
+  <rect x="25.0" y="205.0" width="190.0" height="60.0" rx="10" fill="#f3d9cf" stroke="#b8573a" stroke-width="2"/>
+  <text x="120.0" y="241.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Competitors</text>
+  <rect x="505.0" y="205.0" width="190.0" height="60.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="2"/>
+  <text x="600.0" y="241.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Complementors</text>
+  <rect x="280.0" y="201.0" width="160.0" height="68.0" rx="12" fill="#7d5009" stroke="none" stroke-width="2"/>
+  <text x="360.0" y="242.0" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >The firm</text>
+  <text x="374.0" y="150.0" font-size="12" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >value flows</text>
+  <text x="374.0" y="330.0" font-size="12" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >inputs</text>
+  <text x="120.0" y="287.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >make your product</text>
+  <text x="120.0" y="302.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >less valuable</text>
+  <text x="600.0" y="287.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >make your product</text>
+  <text x="600.0" y="302.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >more valuable</text>
+</svg>

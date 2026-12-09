@@ -1,0 +1,116 @@
+/*
+  Reading style: classic serif type on a cream page.
+  The book always uses this light palette: the theme's dark mode is mapped to
+  the same colours and the light/dark toggle is hidden.
+*/
+:root,
+html.dark {
+  color-scheme: light;
+
+  --page-cream: #fbf7ee;
+  --panel-cream: #f4eedf;
+  --card-cream: #fffdf8;
+  --ink: #2b2620;
+  --accent: #9a6512;        /* ochre: titles, bold, links */
+  --accent-deep: #7d5009;   /* darker ochre for small bold text and hover */
+  --accent-soft: #f1e3c4;   /* pale mustard surfaces */
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Charter, Georgia, "Times New Roman", serif;
+
+  /* Theme palette (MyST book theme variables), light values with cream surfaces. */
+  --myst-color-link: var(--accent);
+  --myst-color-link-hover: var(--accent-deep);
+  --myst-color-link-underline: #d6b26a;
+  --myst-color-active: var(--accent);
+  --myst-color-active-bg: #e9cf8f55;
+  --myst-color-active-surface: #efe7d3;
+  --myst-color-primary: var(--accent);
+  --myst-color-primary-hover: var(--accent-deep);
+  --myst-color-focus-ring: #c9962e;
+  --myst-color-focus-outline: #ead29a;
+  --myst-color-accent-text: var(--accent-deep);
+  --myst-color-accent-surface: #efe7d3;
+  --myst-color-accent-surface-border: #d9ccad;
+  --myst-color-accent-surface-text: var(--accent-deep);
+  --myst-color-bg: var(--page-cream);
+  --myst-color-bg-secondary: var(--panel-cream);
+  --myst-color-surface: #efe7d3;
+  --myst-color-surface-hover: #e7dcc2;
+  --myst-color-text: var(--ink);
+  --myst-color-text-secondary: #4f463b;
+  --myst-color-text-tertiary: #6e6455;
+  --myst-color-prose-body: #3a332b;
+  --myst-color-border: #e4dac4;
+  --myst-color-border-strong: #d2c5a8;
+  --myst-color-inverse-bg: var(--accent-deep);
+  --myst-color-inverse-text: #fff;
+  --myst-color-code: #be185d;
+  --myst-color-kbd-shadow: #1c19171a;
+  --myst-color-info: #c9962e;
+  --myst-color-info-bg: var(--accent-soft);
+  --myst-color-info-text: var(--accent);
+  --myst-color-success: #16a34a;
+  --myst-color-success-bg: #eef6ea;
+  --myst-color-success-text: #16a34a;
+  --myst-color-tip: var(--myst-color-success);
+  --myst-color-tip-bg: var(--myst-color-success-bg);
+  --myst-color-tip-text: var(--myst-color-success-text);
+  --myst-color-warning: #d97706;
+  --myst-color-warning-bg: #fcf3dc;
+  --myst-color-warning-text: #d97706;
+  --myst-color-danger: #dc2626;
+  --myst-color-danger-bg: #fbeeea;
+  --myst-color-danger-text: #dc2626;
+  --myst-color-error: #ef4444;
+  --myst-color-error-bg: #fbe6e1;
+  --myst-color-error-text: #b91c1c;
+  --myst-color-theorem: #a855f7;
+  --myst-color-theorem-bg: #f6f0fa;
+  --myst-color-theorem-text: #9333ea;
+  --myst-color-example: #f97316;
+  --myst-color-example-bg: #fcf1e4;
+  --myst-color-example-text: #ea580c;
+  --myst-color-proof: #6b7280;
+  --myst-color-proof-bg: var(--panel-cream);
+  --myst-color-proof-text: #4b5563;
+}
+
+html, body {
+  background-color: var(--page-cream) !important;
+  color: var(--ink);
+}
+
+/* No light/dark switch: the book has one reading style. */
+.myst-theme-button { display: none !important; }
+
+/* Serif everywhere in the reading area and navigation (code stays monospace). */
+body, article, nav, aside, header, button, input {
+  font-family: var(--serif) !important;
+}
+code, pre, kbd, samp { font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; }
+
+article { font-size: 1.075rem; line-height: 1.7; }
+article h1, article h2, article h3, article h4 { font-family: var(--serif) !important; font-weight: 600; letter-spacing: 0; }
+
+/* Panels, boxes, tables and figures on the cream page. */
+.bg-white, header { background-color: var(--page-cream) !important; }
+.myst-bg-translucent-strong { background-color: rgba(251, 247, 238, 0.95) !important; }
+.myst-admonition { background-color: var(--card-cream) !important; box-shadow: 0 1px 4px rgba(60, 45, 20, 0.14) !important; }
+table th { background-color: var(--panel-cream); }
+figure img { background-color: #ffffff; border-radius: 4px; box-shadow: 0 1px 3px rgba(60, 45, 20, 0.12); }
+
+/* Hide the theme's "Made with MyST" badge; credits live on the About page. */
+a[href*="mystmd.org/made-with-myst"] { display: none !important; }
+
+/* ENADE questions: statements and options each on their own line. */
+.enade-statements p, .enade-options p { margin: 0.35rem 0 !important; padding-left: 2.2rem; text-indent: -2.2rem; }
+.enade-statements { margin: 0.5rem 0 0.75rem; }
+.enade-options { margin: 0.5rem 0 0.75rem; }
+
+/* Ochre accent: titles and bold text. */
+article h1, article h2, article h3, article h4, .myst-fm-block h1 { color: var(--accent) !important; }
+.article, .prose { --tw-prose-bold: var(--accent-deep); }
+article strong, article b, .prose strong, .prose b { color: var(--accent-deep) !important; }
+.myst-admonition-header-text { color: var(--accent-deep) !important; font-weight: 600; }
+
+/* No licence, GitHub, edit or download icons above the page title (credits are on the About page). */
+.myst-fm-block-badges, .myst-fm-downloads-dropdown, .myst-fm-edit-link { display: none !important; }

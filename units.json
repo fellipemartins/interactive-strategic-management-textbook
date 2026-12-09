@@ -1,0 +1,36 @@
+{
+  "_note": "The one list of units for the course home and the slidebook home. When a unit's book chapter or slidebook is ready, set book or slides to true here. The book's own table of contents is in book/myst.yml.",
+  "arcs": [
+    { "name": "Foundations", "units": [1, 2, 3], "blurb": "What strategy is, where cost advantages come from, and who gets the value a firm creates." },
+    { "name": "Industries and rivals", "units": [4, 5], "blurb": "Why some industries pay better than others, and how rivals move and respond." },
+    { "name": "How decisions are made", "units": [6], "blurb": "Real managers, real biases: strategy as it is actually decided." },
+    { "name": "Advantage inside a business", "units": [7, 8, 9], "blurb": "Positioning and fit, resources that resist copying, and innovation and platforms." },
+    { "name": "Scope and growth", "units": [10, 11, 12], "blurb": "Where the firm's boundaries lie, which businesses to own, and how to grow." }
+  ],
+  "units": [
+    { "n": 1, "title": "What strategy is", "book": true, "slides": true,
+      "puzzle": "Why do some firms persistently outperform others, and what, if anything, can managers do about it?" },
+    { "n": 2, "title": "The economics of the firm", "book": true, "slides": true,
+      "puzzle": "When does being bigger, broader or older make a firm better, and why are not all industries dominated by a few giants?" },
+    { "n": 3, "title": "Value and competitive advantage", "book": true, "slides": true,
+      "puzzle": "What does it actually mean to have a competitive advantage, and who ends up with the value a firm creates?" },
+    { "n": 4, "title": "Industry analysis", "book": false, "slides": false, "ai": true,
+      "puzzle": "Why are some industries so much more profitable than others?" },
+    { "n": 5, "title": "Competitive dynamics and game theory", "book": false, "slides": false,
+      "puzzle": "When should you fight a rival, and when should you hold back?" },
+    { "n": 6, "title": "Behavioral strategy: how strategic decisions are made", "book": false, "slides": false,
+      "puzzle": "If managers are smart and well informed, why do firms keep making the same predictable strategic mistakes?" },
+    { "n": 7, "title": "Positioning, the value chain and fit", "book": false, "slides": false,
+      "puzzle": "Why does trying to be everything to everyone fail?" },
+    { "n": 8, "title": "Resources, capabilities and sustained advantage", "book": false, "slides": false,
+      "puzzle": "Why can't competitors simply copy the leader?" },
+    { "n": 9, "title": "Innovation, disruption and platforms", "book": false, "slides": false,
+      "puzzle": "Why do strong incumbents lose to weaker newcomers, and why do some markets end with one winner?" },
+    { "n": 10, "title": "Boundaries of the firm, agency and governance", "book": false, "slides": false,
+      "puzzle": "What should a firm do itself, what should it buy, and who makes sure managers serve the firm?" },
+    { "n": 11, "title": "Corporate scope and portfolio", "book": false, "slides": false,
+      "puzzle": "When does owning more businesses create value, and when does it destroy it?" },
+    { "n": 12, "title": "Growth: alliances, M&A and going global", "book": false, "slides": false, "ai": true,
+      "puzzle": "Why do so many acquisitions disappoint the buyer, and how far can a firm's advantage travel abroad?" }
+  ]
+}

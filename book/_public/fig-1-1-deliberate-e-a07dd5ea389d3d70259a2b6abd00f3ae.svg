@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a89c88"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+  </defs>
+  <rect width="860" height="330" fill="#ffffff"/>
+  <!-- intended -->
+  <rect x="20" y="70" width="170" height="70" rx="10" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="105" y="100" text-anchor="middle" font-size="17" font-weight="bold" fill="#7d5009">Intended</text>
+  <text x="105" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#7d5009">strategy</text>
+  <!-- deliberate path -->
+  <line x1="190" y1="105" x2="600" y2="105" stroke="#7d5009" stroke-width="5" marker-end="url(#ah)"/>
+  <rect x="330" y="70" width="160" height="70" rx="10" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="410" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#7d5009">Deliberate</text>
+  <text x="410" y="121" text-anchor="middle" font-size="16" font-weight="bold" fill="#7d5009">strategy</text>
+  <!-- unrealized -->
+  <path d="M250,105 C270,105 270,215 300,250" fill="none" stroke="#a89c88" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ahg)"/>
+  <rect x="300" y="235" width="170" height="60" rx="10" fill="#f4eedf" stroke="#a89c88" stroke-width="2"/>
+  <text x="385" y="261" text-anchor="middle" font-size="15" fill="#5c5245">Unrealised</text>
+  <text x="385" y="281" text-anchor="middle" font-size="15" fill="#5c5245">strategy</text>
+  <!-- emergent -->
+  <rect x="470" y="10" width="150" height="40" rx="10" fill="#f3f2e2" stroke="#6e6c2c" stroke-width="2"/>
+  <text x="545" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#5a5823">Emergent strategy</text>
+  <path d="M560,50 C575,75 590,95 625,103" fill="none" stroke="#6e6c2c" stroke-width="4" marker-end="url(#aht)"/>
+  <!-- realized -->
+  <rect x="630" y="70" width="200" height="70" rx="10" fill="#7d5009"/>
+  <text x="730" y="100" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Realised</text>
+  <text x="730" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">strategy</text>
+  <text x="730" y="175" text-anchor="middle" font-size="13" fill="#4a4136">what the organisation</text>
+  <text x="730" y="193" text-anchor="middle" font-size="13" fill="#4a4136">actually does (pattern)</text>
+  <text x="105" y="175" text-anchor="middle" font-size="13" fill="#4a4136">what was planned</text>
+  <text x="105" y="193" text-anchor="middle" font-size="13" fill="#4a4136">in advance (plan)</text>
+</svg>

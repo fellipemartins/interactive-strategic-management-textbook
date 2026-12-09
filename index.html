@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategic Management · An Interactive Textbook</title>
+<meta name="description" content="An undergraduate course in strategic management: a textbook and a class slidebook for each of twelve units, linked section by section.">
+<link rel="stylesheet" href="slides/assets/slidebook.css">
+<style>
+  html { scroll-snap-type: none; scroll-behavior: smooth; }
+  .home { max-width: 960px; margin: 0 auto; padding: 3.2rem clamp(1.2rem, 5vw, 3rem) 3rem; }
+  .home a { color: var(--accent-deep); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+  .home a:hover { border-bottom-color: var(--accent); }
+  .home .ln::before { content: "🔗 "; }
+  .home section { margin: 3.4rem 0 0; }
+  .home h1 { font-size: 2.9em; margin-bottom: .4rem; }
+  .home h2 { font-size: 1.55em; margin-bottom: .5rem; }
+  .home h3 { font-size: 1.1em; margin-bottom: .3rem; }
+  .question { font-size: 1.35em; line-height: 1.35; color: var(--ink); border-left: 4px solid var(--accent); padding: .2rem 0 .2rem 1.1rem; margin: 1.6rem 0 .6rem; max-width: 34em; }
+  .question small { display: block; font-size: .62em; color: var(--muted); margin-top: .4rem; }
+  .doors { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 1.4rem; font-size: 1.05em; }
+  .doors a.btnlink { border: 1px solid var(--accent); border-radius: 999px; padding: .35rem 1.05rem; background: #fff; }
+  .doors a.btnlink:hover { background: var(--accent-soft); }
+
+  /* two formats, one structure */
+  .dual { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 1.4rem; align-items: center; margin-top: 1rem; }
+  .dual .fmt h3 { color: var(--accent-deep); }
+  .dual .fmt p { margin: .2rem 0 .5rem; color: var(--ink-2); font-size: .95em; }
+  .dual .fmt ul { margin: 0; padding-left: 1.1em; font-size: .92em; color: var(--ink-2); }
+  .dual svg { width: 100%; height: auto; display: block; }
+  .same { margin-top: 1.2rem; font-size: .95em; color: var(--ink-2); max-width: 46em; }
+
+  /* contents */
+  .arc { margin-top: 1.8rem; }
+  .arc-head { display: flex; align-items: baseline; gap: .8rem; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: .3rem; }
+  .arc-head h3 { margin: 0; font-size: 1.05em; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .arc-head span { color: var(--muted); font-size: .9em; }
+  .units { list-style: none; margin: 0; padding: 0; }
+  .units li { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: .1rem 1rem; padding: .75rem 0 .8rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
+  .units .num { font-size: 1.6em; font-weight: bold; color: var(--accent); text-align: right; line-height: 1; }
+  .units li.soon .num, .units li.soon .t { color: var(--muted); }
+  .units .t { font-weight: bold; color: var(--ink); }
+  .units .pz { grid-column: 2; color: var(--ink-2); font-style: italic; font-size: .93em; }
+  .units .links { grid-row: 1 / 3; grid-column: 3; display: flex; flex-direction: column; align-items: flex-end; gap: .15rem; font-size: .88em; white-space: nowrap; }
+  .units .links span { color: var(--muted); }
+  .units .ai { font-size: .72em; letter-spacing: .08em; text-transform: uppercase; color: var(--olive); border: 1px solid var(--olive); border-radius: 4px; padding: 0 .35em; margin-left: .5em; vertical-align: .15em; font-style: normal; }
+
+  /* inside a unit */
+  .layers { display: grid; grid-template-columns: repeat(2, 1fr); gap: .3rem 2.2rem; margin-top: .8rem; }
+  .layers p { margin: .35rem 0; font-size: .95em; color: var(--ink-2); }
+  .layers b { color: var(--ink); }
+
+  /* how to use */
+  .use { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem; margin-top: .8rem; }
+  .use ol { margin: .2rem 0 0; padding-left: 1.2em; color: var(--ink-2); font-size: .95em; }
+  .use li { margin: .35rem 0; }
+
+  footer.home-foot { max-width: 960px; margin: 3rem auto 0; padding: 1.2rem clamp(1.2rem, 5vw, 3rem) 2.4rem; border-top: 1px solid var(--rule); font-size: .85em; color: var(--muted); }
+  footer.home-foot a { color: var(--accent-deep); text-decoration: none; }
+
+  @media (max-width: 760px) {
+    .dual { grid-template-columns: 1fr; }
+    .dual svg { max-width: 360px; margin: 0 auto; }
+    .layers, .use { grid-template-columns: 1fr; gap: .4rem; }
+    .units li { grid-template-columns: 2rem 1fr; }
+    .units .links { grid-row: auto; grid-column: 2; flex-direction: row; gap: 1rem; align-items: baseline; margin-top: .3rem; }
+  }
+</style>
+</head>
+<body>
+<main class="home">
+
+  <p class="eyebrow">An undergraduate course · twelve units</p>
+  <h1>Strategic Management</h1>
+  <p class="lead">An interactive textbook and a class slidebook for each unit, written together and linked section by section. Theory first, explained in plain words, with Brazilian cases and practice questions in the ENADE format.</p>
+  <p class="question">Why do some firms persistently outperform others, and what, if anything, can managers do about it?<small>The question the whole course is built around. Every unit answers part of it.</small></p>
+  <div class="doors">
+    <a class="btnlink ln" href="book/">Read the textbook</a>
+    <a class="btnlink ln" href="slides/">Open the slidebooks</a>
+    <a class="ln" href="#contents">See what the course covers</a>
+  </div>
+
+  <section id="dual">
+    <p class="eyebrow">Two formats, one structure</p>
+    <h2>Every unit is one chapter and one class</h2>
+    <div class="dual">
+      <div class="fmt">
+        <h3>The textbook</h3>
+        <p>What you read and come back to.</p>
+        <ul>
+          <li>The full argument, with sources</li>
+          <li>Cases, figures, worked numbers</li>
+          <li>"Go deeper" boxes for more</li>
+          <li>A review page with practice questions</li>
+        </ul>
+      </div>
+      <svg viewBox="0 0 340 220" role="img" aria-label="A book page and a slide, joined by links in both directions, section by section">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a6512"/></marker></defs>
+        <!-- book page -->
+        <rect x="10" y="14" width="118" height="192" rx="4" fill="#fff" stroke="#d9cfbc"/>
+        <rect x="24" y="30" width="70" height="8" rx="2" fill="#7d5009"/>
+        <g fill="#d9cfbc"><rect x="24" y="48" width="90" height="4"/><rect x="24" y="57" width="84" height="4"/><rect x="24" y="66" width="90" height="4"/>
+        <rect x="24" y="100" width="90" height="4"/><rect x="24" y="109" width="78" height="4"/><rect x="24" y="118" width="90" height="4"/>
+        <rect x="24" y="152" width="90" height="4"/><rect x="24" y="161" width="70" height="4"/><rect x="24" y="170" width="86" height="4"/></g>
+        <g fill="#9a6512"><rect x="24" y="86" width="50" height="6" rx="1"/><rect x="24" y="138" width="56" height="6" rx="1"/></g>
+        <!-- slide -->
+        <rect x="212" y="14" width="118" height="192" rx="4" fill="#fbf7ee" stroke="#d9cfbc"/>
+        <rect x="222" y="26" width="98" height="52" rx="3" fill="#fff" stroke="#e6dcc8"/>
+        <rect x="230" y="36" width="54" height="7" rx="2" fill="#7d5009"/><rect x="230" y="50" width="78" height="4" fill="#d9cfbc"/><circle cx="300" cy="66" r="5" fill="#d4a03a"/>
+        <rect x="222" y="84" width="98" height="52" rx="3" fill="#fff" stroke="#e6dcc8"/>
+        <rect x="230" y="94" width="60" height="7" rx="2" fill="#7d5009"/><rect x="230" y="110" width="40" height="16" rx="8" fill="#f1e3c4" stroke="#9a6512"/>
+        <rect x="222" y="142" width="98" height="52" rx="3" fill="#fff" stroke="#e6dcc8"/>
+        <rect x="230" y="152" width="50" height="7" rx="2" fill="#7d5009"/><path d="M232 186 L252 172 L270 178 L300 160" stroke="#6e6c2c" stroke-width="2.5" fill="none"/>
+        <!-- links -->
+        <g stroke="#9a6512" stroke-width="1.6" fill="none">
+          <path d="M80 89 C150 89 160 52 220 52" marker-end="url(#ah)" marker-start="url(#ah)"/>
+          <path d="M84 141 C150 141 160 112 220 112" marker-end="url(#ah)" marker-start="url(#ah)"/>
+        </g>
+        <text x="170" y="214" text-anchor="middle" font-size="12" fill="#7a6e5e">🔗 linked both ways</text>
+        <text x="69" y="12" text-anchor="middle" font-size="11" fill="#7a6e5e">chapter</text>
+        <text x="271" y="12" text-anchor="middle" font-size="11" fill="#7a6e5e">slidebook</text>
+      </svg>
+      <div class="fmt">
+        <h3>The slidebook</h3>
+        <p>The class itself, projected and on your own device.</p>
+        <ul>
+          <li>Think alone, then in pairs</li>
+          <li>Visuals you can move: "what if…?"</li>
+          <li>One face-to-face activity per unit</li>
+          <li>Practice questions, explained</li>
+        </ul>
+      </div>
+    </div>
+    <p class="same">Each section of a chapter has a 🔗 link to the slides that cover it, and each slide has a 🔗 link back to its section. You can start from either and never lose your place.</p>
+  </section>
+
+  <section id="contents">
+    <p class="eyebrow">What the course covers</p>
+    <h2>Twelve units, five steps</h2>
+    <p class="lead" style="font-size:1em">Each unit opens with a puzzle: a question that the obvious answer gets wrong. Units still being written are greyed out.</p>
+    <div id="arcs"><p class="muted">The list of units needs JavaScript. Open <a href="book/">the textbook</a> or <a href="slides/">the slidebooks</a> directly.</p></div>
+  </section>
+
+  <section id="inside">
+    <p class="eyebrow">Inside a unit</p>
+    <h2>What every chapter and class has</h2>
+    <div class="layers">
+      <p><b>A puzzle.</b> Every unit starts with a question and a prediction you make before any theory.</p>
+      <p><b>Core.</b> The ideas you need for class and the exams, in plain words first, then the precise term.</p>
+      <p><b>Cases and Brazil lens.</b> Brazilian firms and institutions by default, global classics when they teach better.</p>
+      <p><b>Go deeper.</b> Optional: the original papers, the debates, the formal logic.</p>
+      <p><b>Tools with their limits.</b> Every framework comes with where it breaks and who criticised it.</p>
+      <p><b>Practice.</b> Ten questions in the ENADE format per unit, with the reason each wrong option is wrong.</p>
+    </div>
+  </section>
+
+  <section id="use">
+    <p class="eyebrow">How to use it</p>
+    <h2>For students, and for instructors</h2>
+    <div class="use">
+      <div>
+        <h3>Students</h3>
+        <ol>
+          <li>Before class, read the chapter's opening page: it sets out the puzzle.</li>
+          <li>In class, follow the slidebook on your device if you like. Your answers stay on your device.</li>
+          <li>After class, read the sections the slidebook links to, then do the practice questions on the review page.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Instructors</h3>
+        <ol>
+          <li>Project the slidebook. The ☰ Index jumps to any part; the timers run the think and pair moments.</li>
+          <li>Each unit's activity runs face to face, with no screens, and has a guide with its rounds and debrief.</li>
+          <li>The Σ button on an interactive shows its calculations, ready for the board.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="home-foot">
+  English edition. A Portuguese edition is in preparation. Text licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/fellipemartins/interactive-strategic-management-textbook">Source on GitHub</a>
+</footer>
+<script>
+  (function () {
+    var box = document.getElementById("arcs");
+    if (!window.fetch || location.protocol === "file:") return;
+    fetch("units.json").then(function (r) { return r.json(); }).then(function (d) {
+      var byN = {};
+      d.units.forEach(function (u) { byN[u.n] = u; });
+      box.innerHTML = d.arcs.map(function (a) {
+        var first = a.units[0], last = a.units[a.units.length - 1];
+        return '<div class="arc"><div class="arc-head"><h3>' + a.name + '</h3><span>Unit' + (first === last ? " " + first : "s " + first + "–" + last) + " · " + a.blurb + "</span></div>" +
+          '<ol class="units">' + a.units.map(function (n) {
+            var u = byN[n], nn = (n < 10 ? "0" : "") + n, links = [];
+            if (u.book) links.push('<a class="ln" href="book/en/unit-' + nn + '/">Chapter</a>');
+            if (u.slides) links.push('<a class="ln" href="slides/unit-' + nn + '/">Slidebook</a>');
+            if (!links.length) links.push("<span>In preparation</span>");
+            return '<li' + (u.book || u.slides ? "" : ' class="soon"') + '><span class="num">' + n + '</span><span class="t">' + u.title +
+              (u.ai ? '<span class="ai" title="One of the two classes that use AI">AI class</span>' : "") + "</span>" +
+              '<div class="links">' + links.join("") + '</div><span class="pz">' + u.puzzle + "</span></li>";
+          }).join("") + "</ol></div>";
+      }).join("");
+    }).catch(function () {});
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 3 · The market game · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 0; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .slips { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .slip { border: 1px dashed var(--muted); padding: 4mm 5mm; min-height: 62mm; font-size: 10pt; }
+  .slip h3 { font-size: 11pt; margin: 0 0 2mm; color: var(--deep); }
+  .slip .line { border-bottom: 1px solid var(--rule); height: 7mm; }
+  .slip table td, .slip table th { padding: 1.2mm 2mm; font-size: 9.5pt; }
+  .tally td { height: 9mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 3 activity · instructor guide (2 pages). <b>No materials needed:</b> everything runs on the slides, or by voice and the board. The rules sheet (page 3) is optional.</span>
+  <span style="flex:1"></span>
+  <a href="../#s-act" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<!-- ============================================================ 1. INSTRUCTOR GUIDE -->
+<section class="sheet">
+  <p class="kicker">Unit 3 · Face-to-face activity · Instructor guide</p>
+  <h1>The market game: who gets the value?</h1>
+  <p class="who">About 60 minutes · any class size from 12 to 70 · no phones, no screens needed, no materials</p>
+
+  <h2>Purpose</h2>
+  <p>Students experience, before they meet the theory, that the share of value a player captures depends on <b>scarcity and alternatives</b>, not on effort or merit. The debrief introduces <b>added value</b> (Brandenburger &amp; Stuart, 1996) and connects to bargaining power (Coff, 1999). The game follows the classroom card game described by Brandenburger and Nalebuff (1996), adapted so that it needs no cards.</p>
+
+  <h2>Materials</h2>
+  <ul>
+    <li><b>None.</b> Roles come from students' birthdays; deals are agreed by talking and shaking hands.</li>
+    <li>The board, or the optional results screen in the slidebook.</li>
+    <li>A timer: the buttons on the slides, or a watch.</li>
+  </ul>
+
+  <h2>Set-up (5 min)</h2>
+  <ol>
+    <li>Students born on an <b>even</b> day of the month are <b>buyers</b>; on an <b>odd</b> day, <b>sellers</b>. Ask each side to raise hands and count them.</li>
+    <li>If the sides differ, move a few volunteers across until the numbers are equal. With an odd total, the extra student is the <b>market recorder</b> (counts deals, helps with the tally).</li>
+    <li>Ask buyers to stand on one side of the room and sellers on the other, so roles are visible. Read the rules from the slide (or from page 3). Answer questions, but never say what a "good" split is.</li>
+  </ol>
+
+  <h2>The three rounds</h2>
+  <table>
+    <tr><th>Round</th><th>What you change</th><th>Time</th></tr>
+    <tr><td><b>1 · Balanced</b></td><td>Nothing: equal numbers of buyers and sellers.</td><td>5 min trading + 3 min show of hands</td></tr>
+    <tr><td><b>2 · Scarcity</b></td><td>Name one or two <b>birth months</b>: sellers born in those months sit out and watch (aim for about 1 seller in 8; see the table below). Announce it to the room. Deals start fresh.</td><td>5 min + 3 min</td></tr>
+    <tr><td><b>3 · Association</b></td><td>Same people as Round 2. Before trading, give <b>sellers 3 minutes</b> in a corner to agree a common minimum price if they wish. Buyers may also meet. Nothing is enforced.</td><td>3 + 5 + 3 min</td></tr>
+  </table>
+  <table>
+    <tr><th>Students in class</th><td>20</td><td>30</td><td>40</td><td>50</td><td>60</td><td>70</td></tr>
+    <tr><td>Sellers to sit out in Round 2</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td></tr>
+  </table>
+  <p style="font-size:9.5pt; color: var(--muted)">If the months you name catch too many or too few sellers, adjust by asking for volunteers to sit out or come back. Say the number aloud so everyone knows sellers are now scarce.</p>
+
+  <h2>After each round: a show of hands</h2>
+  <p>Sellers with a deal: hands up if you kept <b>more than 50</b>… <b>more than 70</b>… <b>more than 90</b> points. Then: buyers <b>without</b> a deal. Write the counts on the board (or set the sliders on the results screen). Do not comment yet.</p>
+
+  <h2>What usually happens</h2>
+  <ul>
+    <li><b>Round 1:</b> splits cluster near 50–50. Fairness norms dominate.</li>
+    <li><b>Round 2:</b> sellers' typical share rises well above 50, often to 70–90. Buyers fear being left out and outbid each other.</li>
+    <li><b>Round 3:</b> the association may raise sellers' share further, or break down as individual sellers undercut it to secure a deal.</li>
+  </ul>
+  <p style="font-size:9.5pt; color: var(--muted)">If results differ, that is fine: the debrief asks <i>why</i>. A round where norms held is a good opening to discuss when bargaining power is used and when it is not.</p>
+</section>
+
+<!-- ============================================================ 1b. DEBRIEF -->
+<section class="sheet">
+  <p class="kicker">Unit 3 · Face-to-face activity · Instructor guide (continued)</p>
+  <h1>Debrief (20 min)</h1>
+  <p>Each question is on the debrief screen, one at a time, with a pair timer. Let pairs talk before anyone answers to the room.</p>
+
+  <h2>Questions, in this order</h2>
+  <ol>
+    <li><b>In which round did sellers do best? Did they work harder or negotiate better in that round?</b><br><i>Aim:</i> the change came from the market, not from the people.</li>
+    <li><b>In Round 2, what happened to buyers left without a partner? How did that fear change what other buyers accepted?</b><br><i>Aim:</i> each buyer could be replaced; each seller could not.</li>
+    <li><b>Fewer sellers meant fewer deals, so less total value. Yet sellers got more. How?</b><br><i>Aim:</i> value captured is not the same as value created; scarcity can shrink the pie and enlarge a slice.</li>
+    <li><b>Did the association in Round 3 hold? What tempted sellers to break it? Where do you see this in real business?</b><br><i>Aim:</i> collective bargaining raises power but is hard to sustain; link to cartels (Unit 4) and to employees acting together (Coff, 1999). Prompts: star employees, a unique supplier, football players and clubs.</li>
+  </ol>
+
+  <h2>The idea to land (Part 3 of the slides)</h2>
+  <p>Do <b>not</b> give it during the debrief. Part 3 opens by asking students to write their own general rule; the exposition screen that follows gives this one:</p>
+  <div class="box">
+    <p><b>Added value</b> = value created with you − value created without you.</p>
+    <p><b>No player can capture more than its added value.</b></p>
+    <p>Round 2: if one seller leaves, one deal is lost, so each seller's added value is 100. If one buyer leaves, nothing is lost (another buyer takes the place), so each buyer's added value is 0. Bargaining moved towards that limit.</p>
+  </div>
+  <p>The Σ button on those screens shows this working, ready to read out.</p>
+
+  <h2>If something goes wrong</h2>
+  <ul>
+    <li><b>Students agree 50–50 in every round "to be fair":</b> keep it; ask in the debrief whether firms behave like that, and when.</li>
+    <li><b>A few students dominate:</b> in Round 3, ask each seller to decide their own minimum price silently before the meeting.</li>
+    <li><b>Students forget their splits:</b> ask them to note the split in their notebook, or simply to remember it until the show of hands.</li>
+    <li><b>No projector:</b> nothing changes. Read the rules from page 3 and keep the tally on the board.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ 2. RULES (optional) -->
+<section class="sheet">
+  <p class="kicker">Unit 3 · The market game · Rules (optional: to read aloud or print)</p>
+  <h1>The market game</h1>
+  <p class="who">You are traders. Your goal is to end each round with as many points as you can.</p>
+
+  <h2>Your role</h2>
+  <ul>
+    <li>Born on an <b>even</b> day of the month? You are a <b>buyer</b>. On an <b>odd</b> day? A <b>seller</b>.</li>
+    <li>One buyer + one seller who agree a deal create <b>100 points</b> together.</li>
+    <li>Alone, you create <b>0 points</b>.</li>
+  </ul>
+
+  <h2>How to trade</h2>
+  <ul>
+    <li>Walk around, talk, make offers. Any split is allowed, from 0–100 to 100–0.</li>
+    <li>When you agree, shake hands and <b>both remember the split</b>. The deal is final.</li>
+    <li>Each person can make <b>one deal per round</b>.</li>
+    <li>No side payments, no promises about future rounds.</li>
+    <li>When time is up, anyone without a deal scores <b>0</b> for that round.</li>
+  </ul>
+
+  <h2>The rounds</h2>
+  <ol>
+    <li><b>Round 1:</b> as above.</li>
+    <li><b>Round 2:</b> the professor announces a change to the market.</li>
+    <li><b>Round 3:</b> the professor announces another change.</li>
+  </ol>
+</section>
+
+<!-- ============================================================ 3. BOARD TALLY -->
+<section class="sheet">
+  <p class="kicker">Unit 3 · The market game · Board tally (copy onto the board)</p>
+  <h1>Results</h1>
+  <table class="tally">
+    <tr><th></th><th>Buyers</th><th>Sellers</th><th>Sellers who kept &gt; 50 / &gt; 70 / &gt; 90</th><th>Buyers with no deal</th></tr>
+    <tr><th>Round 1 · balanced</th><td></td><td></td><td></td><td></td></tr>
+    <tr><th>Round 2 · scarcity</th><td></td><td></td><td></td><td></td></tr>
+    <tr><th>Round 3 · association</th><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="box"><b>Question for the room:</b> total value went <i>down</i> from Round 1 to Round 2 (fewer deals). Who gained, and who lost?</div>
+</section>
+
+</body>
+</html>

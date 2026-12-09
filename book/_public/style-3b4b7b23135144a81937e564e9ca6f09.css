@@ -1,0 +1,40 @@
+/* Reading style: classic serif type on a cream page (light mode). */
+:root {
+  --page-cream: #fbf7ee;
+  --panel-cream: #f4eedf;
+  --ink: #2b2620;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Charter, Georgia, "Times New Roman", serif;
+}
+
+html:not(.dark), html:not(.dark) body {
+  background-color: var(--page-cream) !important;
+  color: var(--ink);
+}
+
+/* Serif everywhere in the reading area and navigation (code stays monospace). */
+body, article, nav, aside, header, button, input {
+  font-family: var(--serif) !important;
+}
+code, pre, kbd, samp { font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important; }
+
+article { font-size: 1.075rem; line-height: 1.7; }
+article h1, article h2, article h3, article h4 { font-family: var(--serif) !important; font-weight: 600; letter-spacing: 0; }
+
+/* Replace white panels in light mode with cream tones. */
+html:not(.dark) .bg-white,
+html:not(.dark) header { background-color: var(--page-cream) !important; }
+html:not(.dark) .bg-slate-50,
+html:not(.dark) .bg-gray-50,
+html:not(.dark) .bg-gray-100 { background-color: var(--panel-cream) !important; }
+
+/* Tables and figures sit softly on the cream page. */
+html:not(.dark) table th { background-color: var(--panel-cream); }
+html:not(.dark) figure img { background-color: #ffffff; border-radius: 4px; box-shadow: 0 1px 3px rgba(60, 45, 20, 0.12); }
+
+/* Side outline and boxes on cream. */
+html:not(.dark) .myst-bg-translucent-strong { background-color: rgba(251, 247, 238, 0.95) !important; }
+html:not(.dark) .myst-admonition { background-color: #fffdf8; box-shadow: 0 1px 4px rgba(60, 45, 20, 0.14); }
+html:not(.dark) .myst-skip-to-article { background-color: var(--page-cream) !important; }
+
+/* Hide the theme's "Made with MyST" badge; credits live on the About page. */
+a[href*="mystmd.org/made-with-myst"] { display: none !important; }

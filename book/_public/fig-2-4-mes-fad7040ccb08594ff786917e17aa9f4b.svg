@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="820" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="90.0" y1="238.3" x2="730.0" y2="238.3" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="238.3" x2="90.0" y2="238.3" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="242.3" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >2.00</text>
+  <line x1="90.0" y1="155.0" x2="730.0" y2="155.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="155.0" x2="90.0" y2="155.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="159.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >2.40</text>
+  <line x1="90.0" y1="71.7" x2="730.0" y2="71.7" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="71.7" x2="90.0" y2="71.7" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="75.7" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >2.80</text>
+  <line x1="90.0" y1="280.0" x2="90.0" y2="285.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="90.0" y="300.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >0</text>
+  <line x1="250.0" y1="280.0" x2="250.0" y2="285.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="250.0" y="300.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >250</text>
+  <line x1="410.0" y1="280.0" x2="410.0" y2="285.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="410.0" y="300.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >500</text>
+  <line x1="570.0" y1="280.0" x2="570.0" y2="285.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="570.0" y="300.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >750</text>
+  <line x1="730.0" y1="280.0" x2="730.0" y2="285.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="730.0" y="300.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >1,000</text>
+  <line x1="90.0" y1="280.0" x2="740.0" y2="280.0" stroke="#2b2620" stroke-width="1.5"/>
+  <line x1="90.0" y1="280.0" x2="90.0" y2="20.0" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="410.0" y="324.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Plant size (million litres per year)</text>
+  <text x="38.0" y="155.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 38.0 155.0)">Average cost (R$/litre)</text>
+  <polyline points="109.2,61.6 115.6,69.1 122.0,76.3 128.4,83.5 134.8,90.4 141.2,97.2 147.6,103.9 154.0,110.3 160.4,116.7 166.8,122.8 173.2,128.8 179.6,134.7 186.0,140.3 192.4,145.9 198.8,151.2 205.2,156.4 211.6,161.5 218.0,166.3 224.4,171.1 230.8,175.6 237.2,180.0 243.6,184.3 250.0,188.3 256.4,192.3 262.8,196.0 269.2,199.6 275.6,203.1 282.0,206.3 288.4,209.5 294.8,212.4 301.2,215.2 307.6,217.9 314.0,220.3 320.4,222.7 326.8,224.8 333.2,226.8 339.6,228.7 346.0,230.3 352.4,231.9 358.8,233.2 365.2,234.4 371.6,235.5 378.0,236.3 384.4,237.1 390.8,237.6 397.2,238.0 403.6,238.3 410.0,238.3 416.4,238.3 422.8,238.3 429.2,238.3 435.6,238.3 442.0,238.3 448.4,238.3 454.8,238.3 461.2,238.3 467.6,238.3 474.0,238.3 480.4,238.3 486.8,238.3 493.2,238.3 499.6,238.3 506.0,238.3 512.4,238.3 518.8,238.3 525.2,238.3 531.6,238.3 538.0,238.3 544.4,238.3 550.8,238.3 557.2,238.3 563.6,238.3 570.0,238.3 576.4,238.3 582.8,238.3 589.2,238.3 595.6,238.3 602.0,238.3 608.4,238.3 614.8,238.3 621.2,238.3 627.6,238.3 634.0,238.3 640.4,238.3 646.8,238.3 653.2,238.3 659.6,238.3 666.0,238.3 672.4,238.3 678.8,238.3 685.2,238.3 691.6,238.3 698.0,238.3 704.4,238.3 710.8,238.3 717.2,238.3 723.6,238.3 730.0,238.3" fill="none" stroke="#7d5009" stroke-width="3.5" stroke-linejoin="round"/>
+  <line x1="410.0" y1="238.3" x2="410.0" y2="280.0" stroke="#7a6e5e" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="410.0" y1="238.3" x2="410.0" y2="40.4" stroke="#7a6e5e" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="418.0" y="50.8" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >MES</text>
+  <circle cx="250.0" cy="188.3" r="6" fill="#b8573a"/>
+  <text x="262.0" y="180.3" font-size="13" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >half the MES: cost +12%</text>
+  <text x="576.4" y="226.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >flat: little further saving</text>
+  <text x="90.0" y="366.0" font-size="14" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >Regional market demand: 2,000 million litres per year</text>
+  <rect x="90.0" y="380.0" width="156.0" height="34.0" rx="3" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="170.0" y="402.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >efficient plant 1 (500)</text>
+  <rect x="250.0" y="380.0" width="156.0" height="34.0" rx="3" fill="#efdfbd" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="330.0" y="402.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >efficient plant 2 (500)</text>
+  <rect x="410.0" y="380.0" width="156.0" height="34.0" rx="3" fill="#f6ecd6" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="490.0" y="402.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >efficient plant 3 (500)</text>
+  <rect x="570.0" y="380.0" width="156.0" height="34.0" rx="3" fill="#efdfbd" stroke="#7d5009" stroke-width="1.5"/>
+  <text x="650.0" y="402.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >efficient plant 4 (500)</text>
+  <text x="410.0" y="442.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >market size ÷ MES = 2,000 ÷ 500 ≈ room for 4 efficient plants</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker></defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="200" y="35" text-anchor="middle" font-size="16" font-weight="bold" fill="#7d5009">(a) Share causes profit</text>
+  <rect x="40" y="120" width="130" height="60" rx="10" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="105" y="146" text-anchor="middle" font-size="15" fill="#7d5009" font-weight="bold">Market</text><text x="105" y="166" text-anchor="middle" font-size="15" fill="#7d5009" font-weight="bold">share</text>
+  <line x1="170" y1="150" x2="238" y2="150" stroke="#7d5009" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="240" y="120" width="130" height="60" rx="10" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="305" y="156" text-anchor="middle" font-size="15" fill="#7d5009" font-weight="bold">Profitability</text>
+  <text x="205" y="215" text-anchor="middle" font-size="13" fill="#4a4136">e.g., through economies of scale</text>
+  <text x="205" y="235" text-anchor="middle" font-size="13" fill="#6e6c2c" font-weight="bold">→ buying share raises profit</text>
+  <line x1="450" y1="20" x2="450" y2="280" stroke="#d9cfbc"/>
+  <text x="680" y="35" text-anchor="middle" font-size="16" font-weight="bold" fill="#7d5009">(b) A common cause</text>
+  <rect x="600" y="60" width="160" height="56" rx="10" fill="#7d5009"/>
+  <text x="680" y="84" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">Competitive</text><text x="680" y="104" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">advantage</text>
+  <rect x="500" y="190" width="130" height="60" rx="10" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="565" y="216" text-anchor="middle" font-size="15" fill="#7d5009" font-weight="bold">Market</text><text x="565" y="236" text-anchor="middle" font-size="15" fill="#7d5009" font-weight="bold">share</text>
+  <rect x="730" y="190" width="130" height="60" rx="10" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="795" y="226" text-anchor="middle" font-size="15" fill="#7d5009" font-weight="bold">Profitability</text>
+  <line x1="650" y1="116" x2="590" y2="188" stroke="#7d5009" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="710" y1="116" x2="770" y2="188" stroke="#7d5009" stroke-width="3" marker-end="url(#a)"/>
+  <line x1="632" y1="220" x2="728" y2="220" stroke="#b8573a" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="680" y="212" text-anchor="middle" font-size="12" fill="#93412a">correlation</text>
+  <text x="680" y="285" text-anchor="middle" font-size="13" fill="#93412a" font-weight="bold">→ buying share without the advantage destroys profit</text>
+</svg>
