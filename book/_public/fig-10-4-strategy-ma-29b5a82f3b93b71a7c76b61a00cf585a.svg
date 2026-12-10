@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1000" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="20.0" y="30.0" width="960.0" height="120.0" rx="12" fill="#eeedd8" stroke="none" stroke-width="0"/>
+  <text x="115.0" y="95.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Financial</text>
+  <rect x="250.0" y="55.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="380.0" y="86.1" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Revenue from</text>
+  <text x="380.0" y="103.6" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >retained members</text>
+  <rect x="630.0" y="55.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="760.0" y="94.8" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Profit per unit</text>
+  <rect x="20.0" y="175.0" width="960.0" height="120.0" rx="12" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="115.0" y="240.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Customer</text>
+  <rect x="250.0" y="200.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="380.0" y="231.1" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Members who</text>
+  <text x="380.0" y="248.6" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >see results</text>
+  <rect x="630.0" y="200.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="760.0" y="239.8" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Members who stay</text>
+  <rect x="20.0" y="320.0" width="960.0" height="120.0" rx="12" fill="#f3e7d3" stroke="none" stroke-width="0"/>
+  <text x="115.0" y="376.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Internal</text>
+  <text x="115.0" y="394.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >processes</text>
+  <rect x="250.0" y="345.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="380.0" y="376.1" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Classes of</text>
+  <text x="380.0" y="393.6" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >consistent quality</text>
+  <rect x="630.0" y="345.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="760.0" y="376.1" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Personal follow-up</text>
+  <text x="760.0" y="393.6" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >of new members</text>
+  <rect x="20.0" y="465.0" width="960.0" height="120.0" rx="12" fill="#f3dccd" stroke="none" stroke-width="0"/>
+  <text x="115.0" y="521.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Learning</text>
+  <text x="115.0" y="539.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >and growth</text>
+  <rect x="250.0" y="490.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="380.0" y="521.1" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Trainers certified</text>
+  <text x="380.0" y="538.6" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >in the new method</text>
+  <rect x="630.0" y="490.0" width="260.0" height="70.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="760.0" y="521.1" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >A member app with</text>
+  <text x="760.0" y="538.6" font-size="14.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >workout data</text>
+  <line x1="380.0" y1="490.0" x2="380.0" y2="417.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="420.0" y1="490.0" x2="736.0" y2="417.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="760.0" y1="490.0" x2="760.0" y2="417.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="380.0" y1="345.0" x2="380.0" y2="272.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="720.0" y1="345.0" x2="404.0" y2="272.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="760.0" y1="345.0" x2="760.0" y2="272.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="510.0" y1="235.0" x2="628.0" y2="235.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="720.0" y1="200.0" x2="404.0" y2="127.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="380.0" y1="200.0" x2="380.0" y2="127.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <line x1="510.0" y1="90.0" x2="628.0" y2="90.0" stroke="#7d5009" stroke-width="1.8" marker-end="url(#ahu)"/>
+  <text x="500.0" y="628.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Academia Movimento worked example. Illustrative. Based on Kaplan and Norton (2004).</text>
+</svg>

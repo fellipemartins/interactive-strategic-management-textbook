@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="760" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="100.0" y1="430.0" x2="710.0" y2="430.0" stroke="#2b2620" stroke-width="1.5"/>
+  <line x1="100.0" y1="430.0" x2="100.0" y2="40.0" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="400.0" y="454.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Reliance on physical branches  →</text>
+  <text x="78.0" y="240.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 78.0 240.0)">Breadth of products and services  →</text>
+  <ellipse cx="568.0" cy="133.6" rx="102.0" ry="49.4" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="568.0" y="131.6" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Large multiservice banks</text>
+  <text x="568.0" y="148.6" font-size="11" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >national branch networks</text>
+  <ellipse cx="232.0" cy="198.2" rx="102.0" ry="60.8" fill="#eeedd8" stroke="#6e6c2c" stroke-width="2"/>
+  <text x="232.0" y="196.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Digital banks</text>
+  <text x="232.0" y="213.2" font-size="11" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >app first, range widening</text>
+  <ellipse cx="436.0" cy="270.4" rx="90.0" ry="41.8" fill="#f6ecd6" stroke="#7d5009" stroke-width="2"/>
+  <text x="436.0" y="268.4" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Credit cooperatives</text>
+  <text x="436.0" y="285.4" font-size="11" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >regional, member-owned</text>
+  <ellipse cx="238.0" cy="338.8" rx="96.0" ry="38.0" fill="#f3d9cf" stroke="#b8573a" stroke-width="2"/>
+  <text x="238.0" y="336.8" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Specialist platforms</text>
+  <text x="238.0" y="353.8" font-size="11" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >investments, payments</text>
+  <line x1="340.0" y1="65.2" x2="376.0" y2="407.2" stroke="#b8573a" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="358.0" y="57.6" font-size="12" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="italic" >mobility barrier?</text>
+  <line x1="304.0" y1="156.4" x2="460.0" y2="141.2" stroke="#6e6c2c" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#aho)"/>
+  <text x="382.0" y="101.2" font-size="11" fill="#6e6c2c" text-anchor="start" font-weight="normal" font-style="normal" ></text>
+  <text x="604.0" y="354.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >empty space:</text>
+  <text x="604.0" y="369.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >why is no one here?</text>
+  <text x="400.0" y="500.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Illustrative positions, not measured data</text>
+</svg>

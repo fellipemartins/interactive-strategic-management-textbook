@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1040" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="110.0" y1="390.0" x2="970.0" y2="390.0" stroke="#2b2620" stroke-width="1.5"/>
+  <line x1="110.0" y1="390.0" x2="110.0" y2="60.0" stroke="#2b2620" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="98.0" y="73.2" font-size="13" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="italic" >high</text>
+  <text x="98.0" y="380.1" font-size="13" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="italic" >low</text>
+  <text x="48.0" y="225.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 48 225.0)">Offering level</text>
+  <line x1="163.8" y1="390.0" x2="163.8" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="163.8" y="426.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Price</text>
+  <line x1="271.2" y1="390.0" x2="271.2" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="271.2" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Speed of</text>
+  <text x="271.2" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >appointment</text>
+  <line x1="378.8" y1="390.0" x2="378.8" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="378.8" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Range of</text>
+  <text x="378.8" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >specialties</text>
+  <line x1="486.2" y1="390.0" x2="486.2" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="486.2" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Comfort of</text>
+  <text x="486.2" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >premises</text>
+  <line x1="593.8" y1="390.0" x2="593.8" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="593.8" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Same-day</text>
+  <text x="593.8" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >tests</text>
+  <line x1="701.2" y1="390.0" x2="701.2" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="701.2" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Price</text>
+  <text x="701.2" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >transparency</text>
+  <line x1="808.8" y1="390.0" x2="808.8" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="808.8" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Online</text>
+  <text x="808.8" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >booking</text>
+  <line x1="916.2" y1="390.0" x2="916.2" y2="60.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="916.2" y="418.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Packages for</text>
+  <text x="916.2" y="434.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >chronic care</text>
+  <polyline points="163.8,126.0 271.2,192.0 378.8,93.0 486.2,126.0 593.8,225.0 701.2,324.0 808.8,258.0 916.2,324.0" fill="none" stroke="#7d5009" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="163.8" cy="126.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="271.2" cy="192.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="378.8" cy="93.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="486.2" cy="126.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="593.8" cy="225.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="701.2" cy="324.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="808.8" cy="258.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="916.2" cy="324.0" r="5.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <polyline points="163.8,357.0 271.2,340.5 378.8,192.0 486.2,291.0 593.8,324.0 701.2,225.0 808.8,357.0 916.2,291.0" fill="none" stroke="#7a6e5e" stroke-width="3.2" stroke-dasharray="6 5" stroke-linejoin="round"/>
+  <circle cx="163.8" cy="357.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="271.2" cy="340.5" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="378.8" cy="192.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="486.2" cy="291.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="593.8" cy="324.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="701.2" cy="225.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="808.8" cy="357.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="916.2" cy="291.0" r="5.5" fill="#7a6e5e" stroke="#ffffff" stroke-width="1.5"/>
+  <polyline points="163.8,291.0 271.2,109.5 378.8,258.0 486.2,291.0 593.8,93.0 701.2,93.0 808.8,126.0 916.2,126.0" fill="none" stroke="#6e6c2c" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="163.8" cy="291.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="271.2" cy="109.5" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="378.8" cy="258.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="486.2" cy="291.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="593.8" cy="93.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="701.2" cy="93.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="808.8" cy="126.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="916.2" cy="126.0" r="5.5" fill="#6e6c2c" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="150.0" y1="500.0" x2="192.0" y2="500.0" stroke="#7d5009" stroke-width="3.2"/>
+  <text x="202.0" y="505.0" font-size="14.5" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Traditional private clinic</text>
+  <line x1="440.0" y1="500.0" x2="482.0" y2="500.0" stroke="#7a6e5e" stroke-width="3.2" stroke-dasharray="6 5"/>
+  <text x="492.0" y="505.0" font-size="14.5" fill="#7a6e5e" text-anchor="start" font-weight="bold" font-style="normal" >Public system</text>
+  <line x1="730.0" y1="500.0" x2="772.0" y2="500.0" stroke="#6e6c2c" stroke-width="3.2"/>
+  <text x="782.0" y="505.0" font-size="14.5" fill="#6e6c2c" text-anchor="start" font-weight="bold" font-style="normal" >Clínica Já</text>
+  <text x="520.0" y="540.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Illustrative levels. For price, a high point means a high price. Style based on Kim and Mauborgne (2005).</text>
+</svg>

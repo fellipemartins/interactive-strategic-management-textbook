@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="880" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="236.0" y="106.0" width="298.0" height="188.0" rx="14" fill="#efdfbd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="385.0" y="140.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Incremental</text>
+  <text x="385.0" y="205.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >refine components</text>
+  <text x="385.0" y="222.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >within the same design</text>
+  <text x="385.0" y="240.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >(a better drum surface)</text>
+  <rect x="546.0" y="106.0" width="298.0" height="188.0" rx="14" fill="#eeedd8" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="695.0" y="140.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Modular</text>
+  <text x="695.0" y="205.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >new component concept,</text>
+  <text x="695.0" y="222.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >same architecture</text>
+  <text x="695.0" y="240.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >(a new kind of motor)</text>
+  <rect x="236.0" y="306.0" width="298.0" height="188.0" rx="14" fill="#f3dccd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="385.0" y="340.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Architectural</text>
+  <text x="385.0" y="405.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >familiar components</text>
+  <text x="385.0" y="422.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >linked in a new way</text>
+  <text x="385.0" y="440.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >(a compact washer-dryer)</text>
+  <rect x="546.0" y="306.0" width="298.0" height="188.0" rx="14" fill="#efe0c4" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="695.0" y="340.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Radical</text>
+  <text x="695.0" y="405.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >new components</text>
+  <text x="695.0" y="422.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >and new architecture</text>
+  <text x="695.0" y="440.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >(a laundry service by app)</text>
+  <text x="385.0" y="86.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Reinforced</text>
+  <text x="695.0" y="86.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Overturned</text>
+  <text x="540.0" y="56.0" font-size="15" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Core concepts of the components</text>
+  <text x="212.0" y="205.0" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Unchanged</text>
+  <text x="212.0" y="405.0" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Changed</text>
+  <text x="80.0" y="300.0" font-size="15" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" transform="rotate(-90 80 300)">Linkages between concepts and components</text>
+  <text x="440.0" y="545.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Examples from the Lar Forte worked example (illustrative). Based on Henderson and Clark (1990).</text>
+</svg>

@@ -1,0 +1,6 @@
+/* Shared by the course home (/) and the slides home (/slides/):
+   page basics and the EN/PT text switch. The top bar itself is topbar.js. */
+html { scroll-snap-type: none; scroll-behavior: smooth; scroll-padding-top: 90px; }
+:root { --bar: 64px; --wide: 1180px; --gut: clamp(1.2rem, 4vw, 3.5rem); --sans: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+:root[data-lang="en"] .pt, :root[data-lang="pt"] .en { display: none !important; }
+

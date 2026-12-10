@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1040" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <polygon points="330.0,70.0 570.0,70.0 630.0,140.0 270.0,140.0" fill="#efdfbd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="450.0" y="93.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Artefacts</text>
+  <text x="450.0" y="115.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >what you see and hear</text>
+  <text x="650.0" y="101.3" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >offices, dress, rituals,</text>
+  <text x="650.0" y="117.3" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >stories, reports, meetings</text>
+  <polygon points="250.0,190.0 650.0,190.0 710.0,260.0 190.0,260.0" fill="#f3e7d3" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="450.0" y="213.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Espoused values</text>
+  <text x="450.0" y="235.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >what people say they believe</text>
+  <text x="730.0" y="221.3" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >mission statements,</text>
+  <text x="730.0" y="237.3" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >codes, stated priorities</text>
+  <polygon points="170.0,310.0 730.0,310.0 790.0,430.0 110.0,430.0" fill="#efd9c6" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="450.0" y="358.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Basic assumptions</text>
+  <text x="450.0" y="380.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >what people take for granted</text>
+  <text x="810.0" y="366.3" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >beliefs about customers, people,</text>
+  <text x="810.0" y="382.3" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >success and how to decide</text>
+  <line x1="40.0" y1="165.0" x2="1000.0" y2="165.0" stroke="#6f8fa6" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="48.0" y="158.0" font-size="12.5" fill="#6f8fa6" text-anchor="start" font-weight="normal" font-style="italic" >visible</text>
+  <text x="48.0" y="184.0" font-size="12.5" fill="#6f8fa6" text-anchor="start" font-weight="normal" font-style="italic" >hidden</text>
+  <line x1="70.0" y1="200.0" x2="70.0" y2="420.0" stroke="#7a6e5e" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="80.0" y="292.4" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >harder</text>
+  <text x="80.0" y="306.9" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >to see</text>
+  <text x="80.0" y="321.4" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >and to</text>
+  <text x="80.0" y="335.9" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >change</text>
+  <text x="520.0" y="505.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Schein (2010).</text>
+</svg>

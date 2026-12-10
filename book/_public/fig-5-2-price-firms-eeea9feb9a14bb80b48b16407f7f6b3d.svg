@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="760" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="100.0" y1="370.0" x2="700.0" y2="370.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="370.0" x2="100.0" y2="370.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="374.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >0</text>
+  <line x1="100.0" y1="315.0" x2="700.0" y2="315.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="315.0" x2="100.0" y2="315.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="319.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >10</text>
+  <line x1="100.0" y1="260.0" x2="700.0" y2="260.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="260.0" x2="100.0" y2="260.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="264.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >20</text>
+  <line x1="100.0" y1="205.0" x2="700.0" y2="205.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="205.0" x2="100.0" y2="205.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="209.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >30</text>
+  <line x1="100.0" y1="150.0" x2="700.0" y2="150.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="150.0" x2="100.0" y2="150.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="154.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >40</text>
+  <line x1="100.0" y1="95.0" x2="700.0" y2="95.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="95.0" x2="100.0" y2="95.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="99.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >50</text>
+  <line x1="100.0" y1="40.0" x2="700.0" y2="40.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="95.0" y1="40.0" x2="100.0" y2="40.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="91.0" y="44.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >60</text>
+  <line x1="100.0" y1="370.0" x2="100.0" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="100.0" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >1</text>
+  <line x1="166.7" y1="370.0" x2="166.7" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="166.7" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >2</text>
+  <line x1="233.3" y1="370.0" x2="233.3" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="233.3" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >3</text>
+  <line x1="300.0" y1="370.0" x2="300.0" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="300.0" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >4</text>
+  <line x1="366.7" y1="370.0" x2="366.7" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="366.7" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >5</text>
+  <line x1="433.3" y1="370.0" x2="433.3" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="433.3" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >6</text>
+  <line x1="500.0" y1="370.0" x2="500.0" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="500.0" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >7</text>
+  <line x1="566.7" y1="370.0" x2="566.7" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="566.7" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >8</text>
+  <line x1="633.3" y1="370.0" x2="633.3" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="633.3" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >9</text>
+  <line x1="700.0" y1="370.0" x2="700.0" y2="375.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="700.0" y="390.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >10</text>
+  <line x1="100.0" y1="370.0" x2="710.0" y2="370.0" stroke="#2b2620" stroke-width="1.5"/>
+  <line x1="100.0" y1="370.0" x2="100.0" y2="30.0" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="400.0" y="414.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Number of identical firms</text>
+  <text x="48.0" y="205.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 48.0 205.0)">Market price (R$)</text>
+  <line x1="100.0" y1="315.0" x2="706.0" y2="315.0" stroke="#7a6e5e" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="700.0" y="333.0" font-size="12.5" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="italic" >unit cost = 10</text>
+  <polyline points="100.0,67.5 166.7,150.0 233.3,191.2 300.0,216.0 366.7,232.5 433.3,244.3 500.0,253.1 566.7,260.0 633.3,265.5 700.0,270.0" fill="none" stroke="#7d5009" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="100.0" cy="67.5" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="166.7" cy="150.0" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="233.3" cy="191.2" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="300.0" cy="216.0" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="366.7" cy="232.5" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="433.3" cy="244.3" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="500.0" cy="253.1" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="566.7" cy="260.0" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="633.3" cy="265.5" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="700.0" cy="270.0" r="4.5" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <polyline points="100.0,67.5 166.7,315.0 233.3,315.0 300.0,315.0 366.7,315.0 433.3,315.0 500.0,315.0 566.7,315.0 633.3,315.0 700.0,315.0" fill="none" stroke="#b8573a" stroke-width="3" stroke-dasharray="2 0" stroke-linejoin="round"/>
+  <rect x="96.0" y="63.5" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="162.7" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="229.3" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="296.0" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="362.7" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="429.3" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="496.0" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="562.7" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="629.3" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <rect x="696.0" y="311.0" width="8.0" height="8.0" rx="0" fill="#b8573a" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="112.0" y="59.5" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >monopoly: 55</text>
+  <text x="246.7" y="172.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Cournot (quantity)</text>
+  <text x="246.7" y="190.0" font-size="12.5" fill="#7d5009" text-anchor="start" font-weight="normal" font-style="italic" >price falls gradually</text>
+  <text x="183.3" y="301.0" font-size="14" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >Bertrand (price): two firms are enough</text>
+</svg>

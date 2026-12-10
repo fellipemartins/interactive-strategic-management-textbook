@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="120.0" y1="420.0" x2="812.0" y2="420.0" stroke="#2b2620" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="120.0" y1="420.0" x2="120.0" y2="42.0" stroke="#2b2620" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="70.0" y="235.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 70.0 235.0)">Performance</text>
+  <line x1="205.0" y1="420.0" x2="205.0" y2="426.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="205.0" y="446.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Single</text>
+  <text x="205.0" y="462.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >business</text>
+  <line x1="375.0" y1="420.0" x2="375.0" y2="426.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="375.0" y="446.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Dominant</text>
+  <text x="375.0" y="462.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >business</text>
+  <line x1="545.0" y1="420.0" x2="545.0" y2="426.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="545.0" y="446.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Related</text>
+  <text x="545.0" y="462.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >diversified</text>
+  <line x1="715.0" y1="420.0" x2="715.0" y2="426.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="715.0" y="446.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Unrelated</text>
+  <text x="715.0" y="462.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >diversified</text>
+  <text x="460.0" y="494.0" font-size="15" fill="#9a6512" text-anchor="middle" font-weight="bold" font-style="normal" >Extent of diversification →</text>
+  <polyline points="154.0,359.8 157.4,355.5 160.8,351.2 164.2,347.0 167.6,342.8 171.0,338.6 174.4,334.5 177.8,330.4 181.2,326.4 184.6,322.4 188.0,318.4 191.4,314.5 194.8,310.6 198.2,306.8 201.6,303.0 205.0,299.2 208.4,295.5 211.8,291.9 215.2,288.2 218.6,284.6 222.0,281.1 225.4,277.6 228.8,274.1 232.2,270.7 235.6,267.3 239.0,264.0 242.4,260.7 245.8,257.5 249.2,254.2 252.6,251.1 256.0,247.9 259.4,244.9 262.8,241.8 266.2,238.8 269.6,235.8 273.0,232.9 276.4,230.0 279.8,227.2 283.2,224.4 286.6,221.7 290.0,218.9 293.4,216.3 296.8,213.6 300.2,211.0 303.6,208.5 307.0,206.0 310.4,203.5 313.8,201.1 317.2,198.7 320.6,196.4 324.0,194.1 327.4,191.8 330.8,189.6 334.2,187.4 337.6,185.3 341.0,183.2 344.4,181.1 347.8,179.1 351.2,177.2 354.6,175.2 358.0,173.4 361.4,171.5 364.8,169.7 368.2,168.0 371.6,166.2 375.0,164.6 378.4,162.9 381.8,161.3 385.2,159.8 388.6,158.3 392.0,156.8 395.4,155.4 398.8,154.0 402.2,152.6 405.6,151.3 409.0,150.0 412.4,148.8 415.8,147.6 419.2,146.5 422.6,145.4 426.0,144.4 429.4,143.3 432.8,142.4 436.2,141.4 439.6,140.5 443.0,139.7 446.4,138.9 449.8,138.1 453.2,137.4 456.6,136.7 460.0,136.1 463.4,135.5 466.8,134.9 470.2,134.4 473.6,133.9 477.0,133.5 480.4,133.1 483.8,132.7 487.2,132.4 490.6,132.1 494.0,131.9 497.4,131.7 500.8,131.6 504.2,131.5 507.6,131.4 511.0,131.4 514.4,131.4 517.8,131.5 521.2,131.6 524.6,131.7 528.0,131.9 531.4,132.1 534.8,132.4 538.2,132.7 541.6,133.1 545.0,133.5 548.4,133.9 551.8,134.4 555.2,134.9 558.6,135.5 562.0,136.1 565.4,136.7 568.8,137.4 572.2,138.1 575.6,138.9 579.0,139.7 582.4,140.5 585.8,141.4 589.2,142.4 592.6,143.3 596.0,144.4 599.4,145.4 602.8,146.5 606.2,147.6 609.6,148.8 613.0,150.0 616.4,151.3 619.8,152.6 623.2,154.0 626.6,155.4 630.0,156.8 633.4,158.3 636.8,159.8 640.2,161.3 643.6,162.9 647.0,164.6 650.4,166.2 653.8,168.0 657.2,169.7 660.6,171.5 664.0,173.4 667.4,175.2 670.8,177.2 674.2,179.1 677.6,181.1 681.0,183.2 684.4,185.3 687.8,187.4 691.2,189.6 694.6,191.8 698.0,194.1 701.4,196.4 704.8,198.7 708.2,201.1 711.6,203.5 715.0,206.0 718.4,208.5 721.8,211.0 725.2,213.6 728.6,216.3 732.0,218.9 735.4,221.7 738.8,224.4 742.2,227.2 745.6,230.0 749.0,232.9 752.4,235.8 755.8,238.8 759.2,241.8 762.6,244.9 766.0,247.9 769.4,251.1 772.8,254.2 776.2,257.5 779.6,260.7 783.0,264.0" fill="none" stroke="#7d5009" stroke-width="3.4" stroke-linejoin="round"/>
+  <circle cx="511.0" cy="131.4" r="6.0" fill="#7d5009" fill-opacity="1.0" stroke="#ffffff" stroke-width="2"/>
+  <text x="511.0" y="115.4" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >peak: related diversification</text>
+  <text x="281.5" y="85.8" font-size="14" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >Rising benefits:</text>
+  <text x="281.5" y="102.8" font-size="14" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >sharing and transferring</text>
+  <text x="281.5" y="119.8" font-size="14" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >strategic assets</text>
+  <text x="706.5" y="85.8" font-size="14" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="normal" >Rising costs:</text>
+  <text x="706.5" y="102.8" font-size="14" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="normal" >coordination, weak dominant</text>
+  <text x="706.5" y="119.8" font-size="14" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="normal" >logic, information overload</text>
+  <line x1="332.5" y1="161.0" x2="383.5" y2="205.4" stroke="#6e6c2c" stroke-width="1.4" marker-end="url(#aho)"/>
+  <line x1="655.5" y1="161.0" x2="638.5" y2="205.4" stroke="#b8573a" stroke-width="1.4" marker-end="url(#aht)"/>
+  <text x="450.0" y="546.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Illustrative shape, after the meta-analysis of Palich, Cardinal and Miller (2000).</text>
+</svg>

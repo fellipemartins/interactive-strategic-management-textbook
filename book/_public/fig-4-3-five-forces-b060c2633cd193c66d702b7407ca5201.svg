@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="840" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="420.0" y1="110.0" x2="420.0" y2="196.0" stroke="#7d5009" stroke-width="2.5" marker-end="url(#ahu)"/>
+  <line x1="420.0" y1="450.0" x2="420.0" y2="364.0" stroke="#7d5009" stroke-width="2.5" marker-end="url(#ahu)"/>
+  <line x1="226.0" y1="280.0" x2="281.0" y2="280.0" stroke="#7d5009" stroke-width="2.5" marker-end="url(#ahu)"/>
+  <line x1="614.0" y1="280.0" x2="559.0" y2="280.0" stroke="#7d5009" stroke-width="2.5" marker-end="url(#ahu)"/>
+  <rect x="270.0" y="18.0" width="300.0" height="92.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="420.0" y="46.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Threat of</text>
+  <text x="420.0" y="65.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >new entrants</text>
+  <text x="420.0" y="86.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >barriers to entry</text>
+  <text x="420.0" y="101.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >expected retaliation</text>
+  <rect x="270.0" y="450.0" width="300.0" height="92.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="420.0" y="478.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Threat of</text>
+  <text x="420.0" y="497.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >substitutes</text>
+  <text x="420.0" y="518.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >price–performance of alternatives</text>
+  <text x="420.0" y="533.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >switching costs</text>
+  <rect x="10.0" y="234.0" width="216.0" height="92.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="118.0" y="262.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Bargaining power of</text>
+  <text x="118.0" y="281.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >suppliers</text>
+  <text x="118.0" y="302.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >concentration · switching costs</text>
+  <text x="118.0" y="317.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >threat of forward integration</text>
+  <rect x="614.0" y="234.0" width="216.0" height="92.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="722.0" y="262.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Bargaining power of</text>
+  <text x="722.0" y="281.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >buyers</text>
+  <text x="722.0" y="302.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >leverage (size, information)</text>
+  <text x="722.0" y="317.0" font-size="11.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >price sensitivity</text>
+  <rect x="285.0" y="200.0" width="270.0" height="160.0" rx="12" fill="#7d5009" stroke="none" stroke-width="2"/>
+  <text x="420.0" y="246.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Rivalry among</text>
+  <text x="420.0" y="268.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >existing competitors</text>
+  <text x="420.0" y="302.0" font-size="12" fill="#f6ecd6" text-anchor="middle" font-weight="normal" font-style="italic" >concentration · growth · fixed costs</text>
+  <text x="420.0" y="320.0" font-size="12" fill="#f6ecd6" text-anchor="middle" font-weight="normal" font-style="italic" >differentiation · exit barriers</text>
+</svg>

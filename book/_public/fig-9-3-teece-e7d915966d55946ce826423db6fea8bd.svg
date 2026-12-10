@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="900" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="256.0" y="106.0" width="298.0" height="188.0" rx="14" fill="#efdfbd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="405.0" y="140.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Innovator should win</text>
+  <text x="405.0" y="205.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >imitation is hard and</text>
+  <text x="405.0" y="222.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >the assets it needs are</text>
+  <text x="405.0" y="240.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >easy to obtain</text>
+  <rect x="566.0" y="106.0" width="298.0" height="188.0" rx="14" fill="#eeedd8" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="715.0" y="140.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Hard for anyone to profit</text>
+  <text x="715.0" y="205.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >imitation is easy;</text>
+  <text x="715.0" y="222.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >competition passes</text>
+  <text x="715.0" y="240.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >value to customers</text>
+  <rect x="256.0" y="306.0" width="298.0" height="188.0" rx="14" fill="#efe0c4" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="405.0" y="340.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Innovator can win</text>
+  <text x="405.0" y="405.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >but must bargain for, contract</text>
+  <text x="405.0" y="422.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >or integrate into the</text>
+  <text x="405.0" y="440.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >specialised assets</text>
+  <rect x="566.0" y="306.0" width="298.0" height="188.0" rx="14" fill="#f3dccd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="715.0" y="340.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Asset holders likely win</text>
+  <text x="715.0" y="405.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >imitators that own the</text>
+  <text x="715.0" y="422.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >specialised assets capture</text>
+  <text x="715.0" y="440.0" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >the value; innovator at risk</text>
+  <text x="405.0" y="86.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Tight</text>
+  <text x="715.0" y="86.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Weak</text>
+  <text x="560.0" y="56.0" font-size="15" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Appropriability regime</text>
+  <text x="232.0" y="196.5" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Generic</text>
+  <text x="232.0" y="213.5" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >(freely available)</text>
+  <text x="232.0" y="388.0" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Specialised</text>
+  <text x="232.0" y="405.0" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >(scarce, owned</text>
+  <text x="232.0" y="422.0" font-size="15" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >by others)</text>
+  <text x="100.0" y="300.0" font-size="15" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" transform="rotate(-90 100 300)">Complementary assets</text>
+  <text x="450.0" y="545.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Teece (1986, 2006).</text>
+</svg>

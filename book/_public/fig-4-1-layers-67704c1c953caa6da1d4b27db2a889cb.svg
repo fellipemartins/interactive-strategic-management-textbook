@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="760" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <ellipse cx="380.0" cy="285.0" rx="350.0" ry="225.0" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="380.0" y="86.0" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >The common (macro) environment</text>
+  <text x="380.0" y="104.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >political · economic · social · technological · ecological · legal</text>
+  <ellipse cx="380.0" cy="285.0" rx="262.0" ry="168.0" fill="#efdfbd" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="380.0" y="143.0" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >The industry</text>
+  <text x="380.0" y="161.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >rivals · entrants · substitutes · buyers · suppliers</text>
+  <ellipse cx="380.0" cy="285.0" rx="172.0" ry="110.0" fill="#eeedd8" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="380.0" y="201.0" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >The strategic group</text>
+  <text x="380.0" y="219.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the firms that compete most like you</text>
+  <ellipse cx="380.0" cy="305.0" rx="92.0" ry="52.0" fill="#7d5009" stroke="#7d5009" stroke-width="2"/>
+  <text x="380.0" y="301.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >The firm and its</text>
+  <text x="380.0" y="320.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >business environment</text>
+  <text x="380.0" y="546.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Wider, slower, shared by all firms  →  narrower, faster, specific to the firm</text>
+</svg>

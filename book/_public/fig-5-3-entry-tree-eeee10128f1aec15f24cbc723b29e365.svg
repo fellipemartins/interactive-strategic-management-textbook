@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1000" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <text x="245.0" y="34.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Without commitment</text>
+  <text x="245.0" y="56.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the threat to fight is empty</text>
+  <line x1="160.0" y1="110.0" x2="70.0" y2="250.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="103.0" y="176.0" font-size="14" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Stay out</text>
+  <line x1="160.0" y1="110.0" x2="330.0" y2="250.0" stroke="#7d5009" stroke-width="5"/>
+  <text x="257.0" y="176.0" font-size="14" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >Enter</text>
+  <line x1="330.0" y1="250.0" x2="240.0" y2="390.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="273.0" y="316.0" font-size="14" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Fight</text>
+  <line x1="330.0" y1="250.0" x2="420.0" y2="390.0" stroke="#7d5009" stroke-width="5"/>
+  <text x="387.0" y="316.0" font-size="14" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >Accommodate</text>
+  <circle cx="160.0" cy="110.0" r="9" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="176.0" y="98.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Entrant</text>
+  <circle cx="330.0" cy="250.0" r="9" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="346.0" y="238.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Incumbent</text>
+  <circle cx="70.0" cy="250.0" r="5" fill="#2b2620" stroke="#2b2620" stroke-width="1"/>
+  <text x="70.0" y="276.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >0, 100</text>
+  <circle cx="240.0" cy="390.0" r="5" fill="#2b2620" stroke="#2b2620" stroke-width="1"/>
+  <text x="240.0" y="416.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >−20, 30</text>
+  <circle cx="420.0" cy="390.0" r="5" fill="#2b2620" stroke="#2b2620" stroke-width="1"/>
+  <text x="420.0" y="416.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >30, 50</text>
+  <line x1="500.0" y1="30.0" x2="500.0" y2="440.0" stroke="#a89c88" stroke-width="1" stroke-dasharray="4 6"/>
+  <text x="755.0" y="34.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >After investing 15 in capacity</text>
+  <text x="755.0" y="56.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >fighting is now the incumbent's best reply</text>
+  <line x1="670.0" y1="110.0" x2="580.0" y2="250.0" stroke="#7d5009" stroke-width="5"/>
+  <text x="613.0" y="176.0" font-size="14" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Stay out</text>
+  <line x1="670.0" y1="110.0" x2="840.0" y2="250.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="767.0" y="176.0" font-size="14" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >Enter</text>
+  <line x1="840.0" y1="250.0" x2="750.0" y2="390.0" stroke="#7d5009" stroke-width="5"/>
+  <text x="783.0" y="316.0" font-size="14" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Fight</text>
+  <line x1="840.0" y1="250.0" x2="930.0" y2="390.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="897.0" y="316.0" font-size="14" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >Accommodate</text>
+  <circle cx="670.0" cy="110.0" r="9" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="686.0" y="98.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Entrant</text>
+  <circle cx="840.0" cy="250.0" r="9" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="856.0" y="238.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Incumbent</text>
+  <circle cx="580.0" cy="250.0" r="5" fill="#2b2620" stroke="#2b2620" stroke-width="1"/>
+  <text x="580.0" y="276.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >0, 85</text>
+  <circle cx="750.0" cy="390.0" r="5" fill="#2b2620" stroke="#2b2620" stroke-width="1"/>
+  <text x="750.0" y="416.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >−20, 45</text>
+  <circle cx="930.0" cy="390.0" r="5" fill="#2b2620" stroke="#2b2620" stroke-width="1"/>
+  <text x="930.0" y="416.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >30, 35</text>
+  <text x="500.0" y="478.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Payoffs: (entrant, incumbent), R$ million. Thick branches: choices found by backward induction. Illustrative.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="920" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="340.0" y="140.0" width="240.0" height="120.0" rx="18" fill="#efdfbd" stroke="#7d5009" stroke-width="2.2"/>
+  <text x="460.0" y="196.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >PLATFORM</text>
+  <text x="460.0" y="218.8" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >matches, sets rules,</text>
+  <text x="460.0" y="234.2" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >takes a share</text>
+  <circle cx="120.0" cy="200.0" r="78" fill="#ffffff" stroke="#6e6c2c" stroke-width="2.2"/>
+  <text x="120.0" y="197.0" font-size="15" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Side A: diners</text>
+  <text x="120.0" y="220.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the subsidy side</text>
+  <text x="269.0" y="186.0" font-size="13.5" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >low or zero price</text>
+  <circle cx="800.0" cy="200.0" r="78" fill="#ffffff" stroke="#b8573a" stroke-width="2.2"/>
+  <text x="800.0" y="197.0" font-size="15" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >Side B: restaurants</text>
+  <text x="800.0" y="220.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the money side</text>
+  <text x="651.0" y="186.0" font-size="13.5" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >pays a commission</text>
+  <line x1="198.0" y1="200.0" x2="338.0" y2="200.0" stroke="#6e6c2c" stroke-width="2.2" marker-end="url(#aho)"/>
+  <line x1="722.0" y1="200.0" x2="582.0" y2="200.0" stroke="#b8573a" stroke-width="2.2" marker-end="url(#aht)"/>
+  <path d="M140,118 Q460,-30 780,118" fill="none" stroke="#7d5009" stroke-width="2.2" marker-end="url(#ahu)" />
+  <text x="460.0" y="32.0" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >more diners attract more restaurants</text>
+  <path d="M780,282 Q460,420 140,282" fill="none" stroke="#7d5009" stroke-width="2.2" marker-end="url(#ahu)" />
+  <text x="460.0" y="378.0" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >more restaurants attract more diners</text>
+  <text x="460.0" y="485.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Cross-side network effects. Illustrative, after the Prato Já worked example.</text>
+</svg>

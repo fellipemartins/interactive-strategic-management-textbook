@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="110.0" y1="406.2" x2="910.0" y2="406.2" stroke="#efe7d6" stroke-width="1"/>
+  <text x="100.0" y="410.2" font-size="12.5" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >0</text>
+  <line x1="110.0" y1="287.5" x2="910.0" y2="287.5" stroke="#efe7d6" stroke-width="1"/>
+  <text x="100.0" y="291.5" font-size="12.5" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >500</text>
+  <line x1="110.0" y1="168.8" x2="910.0" y2="168.8" stroke="#efe7d6" stroke-width="1"/>
+  <text x="100.0" y="172.8" font-size="12.5" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >1,000</text>
+  <line x1="110.0" y1="50.0" x2="910.0" y2="50.0" stroke="#efe7d6" stroke-width="1"/>
+  <text x="100.0" y="54.0" font-size="12.5" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >1,500</text>
+  <line x1="110.0" y1="406.2" x2="910.0" y2="406.2" stroke="#2b2620" stroke-width="1.5"/>
+  <rect x="128.7" y="168.8" width="96.0" height="237.5" rx="3" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="176.7" y="158.8" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >1,000</text>
+  <text x="176.7" y="460.8" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Target's</text>
+  <text x="176.7" y="476.2" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >market value</text>
+  <rect x="288.7" y="73.8" width="96.0" height="95.0" rx="3" fill="#6e6c2c" stroke="none" stroke-width="0"/>
+  <text x="336.7" y="63.8" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >+400</text>
+  <text x="336.7" y="468.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Synergies</text>
+  <rect x="448.7" y="73.8" width="96.0" height="320.6" rx="3" fill="#e9c9bb" stroke="none" stroke-width="0"/>
+  <text x="496.7" y="63.8" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >−1,350</text>
+  <text x="496.7" y="468.5" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Price paid</text>
+  <rect x="608.7" y="394.4" width="96.0" height="19.0" rx="3" fill="#b8573a" stroke="none" stroke-width="0"/>
+  <text x="656.7" y="384.4" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >−80</text>
+  <text x="656.7" y="460.8" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Integration</text>
+  <text x="656.7" y="476.2" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >costs</text>
+  <rect x="768.7" y="406.2" width="96.0" height="7.1" rx="3" fill="#b8573a" stroke="none" stroke-width="0"/>
+  <text x="816.7" y="396.2" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >−30</text>
+  <text x="816.7" y="460.8" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Value for buyer's</text>
+  <text x="816.7" y="476.2" font-size="13.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >shareholders</text>
+  <line x1="224.7" y1="168.8" x2="288.7" y2="168.8" stroke="#7a6e5e" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="384.7" y1="73.8" x2="448.7" y2="73.8" stroke="#7a6e5e" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="544.7" y1="394.4" x2="608.7" y2="394.4" stroke="#7a6e5e" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="704.7" y1="413.4" x2="768.7" y2="413.4" stroke="#7a6e5e" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="448.7" y1="156.9" x2="544.7" y2="156.9" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="496.7" y="120.3" font-size="13" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="italic" >premium 350</text>
+  <text x="496.7" y="280.6" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >market value</text>
+  <text x="496.7" y="297.6" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="italic" >1,000</text>
+  <text x="752.7" y="133.1" font-size="15" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >400 − 350 − 80 = −30</text>
+  <text x="752.7" y="155.1" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the target's shareholders keep the premium;</text>
+  <text x="752.7" y="173.1" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the buyer's are left with a loss</text>
+  <text x="52.0" y="240.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 52.0 240.0)">R$ million</text>
+  <text x="480.0" y="548.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Drogaria Central buys Farma Norte (illustrative).</text>
+</svg>

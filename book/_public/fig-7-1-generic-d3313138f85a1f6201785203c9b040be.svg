@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="860" height="540" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <text x="510.0" y="34.0" font-size="15" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Type of competitive advantage</text>
+  <text x="360.0" y="70.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Lower cost</text>
+  <text x="660.0" y="70.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Differentiation</text>
+  <text x="60.0" y="260.0" font-size="15" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" transform="rotate(-90 60 260)">Competitive scope</text>
+  <text x="150.0" y="170.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Broad</text>
+  <text x="150.0" y="190.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >target</text>
+  <text x="150.0" y="340.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Narrow</text>
+  <text x="150.0" y="360.3" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >target</text>
+  <rect x="216.0" y="96.0" width="288.0" height="158.0" rx="14" fill="#efdfbd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="360.0" y="157.0" font-size="19" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >1. Cost leadership</text>
+  <text x="360.0" y="192.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >lowest cost in the industry,</text>
+  <text x="360.0" y="210.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >acceptable quality</text>
+  <rect x="516.0" y="96.0" width="288.0" height="158.0" rx="14" fill="#efdfbd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="660.0" y="157.0" font-size="19" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >2. Differentiation</text>
+  <text x="660.0" y="192.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >unique in ways buyers value,</text>
+  <text x="660.0" y="210.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >premium above extra cost</text>
+  <rect x="216.0" y="266.0" width="288.0" height="158.0" rx="14" fill="#eeedd8" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="360.0" y="327.0" font-size="19" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >3a. Cost focus</text>
+  <text x="360.0" y="362.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >lowest cost for one segment</text>
+  <text x="360.0" y="380.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >that broad rivals over-serve</text>
+  <rect x="516.0" y="266.0" width="288.0" height="158.0" rx="14" fill="#eeedd8" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="660.0" y="327.0" font-size="19" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >3b. Differentiation focus</text>
+  <text x="660.0" y="362.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >special needs of one segment</text>
+  <text x="660.0" y="380.7" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >that broad rivals under-serve</text>
+  <circle cx="510.0" cy="260.0" r="44" fill="#ffffff" stroke="#b8573a" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="510.0" y="256.8" font-size="13" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >stuck in</text>
+  <text x="510.0" y="271.8" font-size="13" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >the middle</text>
+  <text x="430.0" y="520.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Porter (1985).</text>
+</svg>

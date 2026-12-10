@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="680" height="450" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <text x="440.0" y="40.0" font-size="17" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Station B</text>
+  <text x="335.0" y="92.0" font-size="15" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >High price</text>
+  <text x="545.0" y="92.0" font-size="15" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >Low price</text>
+  <text x="70.0" y="240.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" transform="rotate(-90 70 240)">Station A</text>
+  <text x="214.0" y="180.0" font-size="15" fill="#7d5009" text-anchor="end" font-weight="normal" font-style="normal" >High price</text>
+  <text x="214.0" y="310.0" font-size="15" fill="#7d5009" text-anchor="end" font-weight="normal" font-style="normal" >Low price</text>
+  <rect x="230.0" y="110.0" width="210.0" height="130.0" rx="0" fill="#ffffff" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="295.0" y="185.0" font-size="30" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >10</text>
+  <text x="335.0" y="183.0" font-size="26" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >,</text>
+  <text x="375.0" y="185.0" font-size="30" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >10</text>
+  <rect x="440.0" y="110.0" width="210.0" height="130.0" rx="0" fill="#ffffff" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="505.0" y="185.0" font-size="30" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >4</text>
+  <text x="545.0" y="183.0" font-size="26" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >,</text>
+  <text x="585.0" y="185.0" font-size="30" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >14</text>
+  <rect x="230.0" y="240.0" width="210.0" height="130.0" rx="0" fill="#ffffff" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="295.0" y="315.0" font-size="30" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >14</text>
+  <text x="335.0" y="313.0" font-size="26" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >,</text>
+  <text x="375.0" y="315.0" font-size="30" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >4</text>
+  <rect x="440.0" y="240.0" width="210.0" height="130.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="505.0" y="315.0" font-size="30" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >6</text>
+  <text x="545.0" y="313.0" font-size="26" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >,</text>
+  <text x="585.0" y="315.0" font-size="30" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >6</text>
+  <rect x="236.0" y="116.0" width="198.0" height="118.0" rx="4" fill="none" stroke="#b8573a" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="335.0" y="224.0" font-size="13" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="italic" >better for both</text>
+  <text x="545.0" y="354.0" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Nash equilibrium</text>
+  <text x="340.0" y="418.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Weekly profit, R$ thousand (Station A, Station B). Illustrative.</text>
+</svg>

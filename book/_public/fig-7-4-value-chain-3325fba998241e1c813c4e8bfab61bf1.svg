@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <path d="M 90 60 L 830 60 L 950 265.0 L 830 470 L 90 470 Z" fill="#f6ecd6" stroke="#9a6512" stroke-width="2"/>
+  <text x="460.0" y="91.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Firm infrastructure</text>
+  <line x1="90.0" y1="110.0" x2="830.0" y2="110.0" stroke="#9a6512" stroke-width="1"/>
+  <text x="460.0" y="141.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Human resource management</text>
+  <line x1="90.0" y1="160.0" x2="830.0" y2="160.0" stroke="#9a6512" stroke-width="1"/>
+  <text x="460.0" y="191.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Technology development</text>
+  <line x1="90.0" y1="210.0" x2="830.0" y2="210.0" stroke="#9a6512" stroke-width="1"/>
+  <text x="460.0" y="241.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Procurement</text>
+  <line x1="90.0" y1="260.0" x2="830.0" y2="260.0" stroke="#9a6512" stroke-width="2"/>
+  <rect x="98.0" y="274.0" width="132.0" height="182.0" rx="8" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="164.0" y="360.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Inbound</text>
+  <text x="164.0" y="380.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >logistics</text>
+  <line x1="238.0" y1="260.0" x2="238.0" y2="470.0" stroke="#9a6512" stroke-width="1"/>
+  <rect x="246.0" y="274.0" width="132.0" height="182.0" rx="8" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="312.0" y="370.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Operations</text>
+  <line x1="386.0" y1="260.0" x2="386.0" y2="470.0" stroke="#9a6512" stroke-width="1"/>
+  <rect x="394.0" y="274.0" width="132.0" height="182.0" rx="8" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="460.0" y="360.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Outbound</text>
+  <text x="460.0" y="380.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >logistics</text>
+  <line x1="534.0" y1="260.0" x2="534.0" y2="470.0" stroke="#9a6512" stroke-width="1"/>
+  <rect x="542.0" y="274.0" width="132.0" height="182.0" rx="8" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="608.0" y="360.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Marketing</text>
+  <text x="608.0" y="380.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >and sales</text>
+  <line x1="682.0" y1="260.0" x2="682.0" y2="470.0" stroke="#9a6512" stroke-width="1"/>
+  <rect x="690.0" y="274.0" width="132.0" height="182.0" rx="8" fill="#efdfbd" stroke="none" stroke-width="0"/>
+  <text x="756.0" y="370.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Service</text>
+  <line x1="830.0" y1="60.0" x2="830.0" y2="470.0" stroke="#9a6512" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="890.0" y="271.0" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Margin</text>
+  <text x="48.0" y="160.0" font-size="15" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" transform="rotate(-90 48 160.0)">Support activities</text>
+  <text x="48.0" y="365.0" font-size="15" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" transform="rotate(-90 48 365.0)">Primary activities</text>
+  <text x="500.0" y="520.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Porter (1985).</text>
+</svg>

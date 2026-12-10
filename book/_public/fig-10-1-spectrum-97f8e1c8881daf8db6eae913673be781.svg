@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1100" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="70.0" y1="170.0" x2="1030.0" y2="170.0" stroke="#2b2620" stroke-width="2.2" marker-end="url(#ah)"/>
+  <line x1="1030.0" y1="170.0" x2="70.0" y2="170.0" stroke="#2b2620" stroke-width="2.2" marker-end="url(#ah)"/>
+  <text x="70.0" y="78.0" font-size="16" fill="#6e6c2c" text-anchor="start" font-weight="bold" font-style="normal" >MARKET</text>
+  <text x="1030.0" y="78.0" font-size="16" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >HIERARCHY</text>
+  <text x="70.0" y="100.0" font-size="13" fill="#6e6c2c" text-anchor="start" font-weight="normal" font-style="italic" >prices and competition coordinate</text>
+  <text x="1030.0" y="100.0" font-size="13" fill="#7d5009" text-anchor="end" font-weight="normal" font-style="italic" >authority and ownership coordinate</text>
+  <circle cx="130.0" cy="170" r="9" fill="#6e6c2c" stroke="#ffffff" stroke-width="2"/>
+  <text x="130.0" y="134.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Spot</text>
+  <text x="130.0" y="151.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >purchase</text>
+  <text x="130.0" y="214.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >each deal separate,</text>
+  <text x="130.0" y="230.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >at market price</text>
+  <circle cx="298.0" cy="170" r="9" fill="#7d7a3a" stroke="#ffffff" stroke-width="2"/>
+  <text x="298.0" y="134.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Long-term</text>
+  <text x="298.0" y="151.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >contract</text>
+  <text x="298.0" y="214.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >commitment over</text>
+  <text x="298.0" y="230.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >years, price formulas</text>
+  <circle cx="466.0" cy="170" r="9" fill="#8f7a33" stroke="#ffffff" stroke-width="2"/>
+  <text x="466.0" y="134.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Franchising,</text>
+  <text x="466.0" y="151.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >licensing</text>
+  <text x="466.0" y="214.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >rights to a brand</text>
+  <text x="466.0" y="230.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >or format, with rules</text>
+  <circle cx="634.0" cy="170" r="9" fill="#d4a03a" stroke="#ffffff" stroke-width="2"/>
+  <text x="634.0" y="134.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Strategic</text>
+  <text x="634.0" y="151.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >alliance</text>
+  <text x="634.0" y="214.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >cooperation between</text>
+  <text x="634.0" y="230.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >independent firms</text>
+  <circle cx="802.0" cy="170" r="9" fill="#9a6512" stroke="#ffffff" stroke-width="2"/>
+  <text x="802.0" y="134.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Joint</text>
+  <text x="802.0" y="151.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >venture</text>
+  <text x="802.0" y="214.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >a new entity</text>
+  <text x="802.0" y="230.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >owned together</text>
+  <circle cx="970.0" cy="170" r="9" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="970.0" y="134.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Vertical</text>
+  <text x="970.0" y="151.5" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >integration</text>
+  <text x="970.0" y="214.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >the firm owns</text>
+  <text x="970.0" y="230.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >and runs it</text>
+  <text x="550.0" y="300.0" font-size="15" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >Hybrids</text>
+  <line x1="258.0" y1="285.0" x2="842.0" y2="285.0" stroke="#b8573a" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="550.0" y="380.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Williamson (1991) and Besanko et al. (2013).</text>
+</svg>

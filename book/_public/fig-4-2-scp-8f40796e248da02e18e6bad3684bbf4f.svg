@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="820" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="20.0" y="70.0" width="180.0" height="46.0" rx="8" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="110.0" y="100.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Basic conditions</text>
+  <rect x="20.0" y="122.0" width="180.0" height="178.0" rx="8" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.2"/>
+  <text x="32.0" y="152.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· technology</text>
+  <text x="32.0" y="176.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· demand and its growth</text>
+  <text x="32.0" y="200.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· inputs and their prices</text>
+  <text x="32.0" y="224.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· regulation</text>
+  <rect x="220.0" y="70.0" width="180.0" height="46.0" rx="8" fill="#7d5009" stroke="#9a6512" stroke-width="2"/>
+  <text x="310.0" y="100.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Structure</text>
+  <rect x="220.0" y="122.0" width="180.0" height="178.0" rx="8" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.2"/>
+  <text x="232.0" y="152.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· number and size of firms</text>
+  <text x="232.0" y="176.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· entry and exit barriers</text>
+  <text x="232.0" y="200.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· differentiation</text>
+  <text x="232.0" y="224.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· vertical integration</text>
+  <text x="232.0" y="248.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· cost structure</text>
+  <rect x="420.0" y="70.0" width="180.0" height="46.0" rx="8" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="510.0" y="100.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Conduct</text>
+  <rect x="420.0" y="122.0" width="180.0" height="178.0" rx="8" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.2"/>
+  <text x="432.0" y="152.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· pricing</text>
+  <text x="432.0" y="176.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· advertising and R&amp;D</text>
+  <text x="432.0" y="200.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· capacity investment</text>
+  <text x="432.0" y="224.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· mergers and alliances</text>
+  <text x="432.0" y="248.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· legal tactics</text>
+  <rect x="620.0" y="70.0" width="180.0" height="46.0" rx="8" fill="#efdfbd" stroke="#9a6512" stroke-width="2"/>
+  <text x="710.0" y="100.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Performance</text>
+  <rect x="620.0" y="122.0" width="180.0" height="178.0" rx="8" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.2"/>
+  <text x="632.0" y="152.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· profitability</text>
+  <text x="632.0" y="176.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· efficiency</text>
+  <text x="632.0" y="200.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· quality</text>
+  <text x="632.0" y="224.0" font-size="13" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >· technical progress</text>
+  <line x1="202.0" y1="93.0" x2="217.0" y2="93.0" stroke="#2b2620" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="402.0" y1="93.0" x2="417.0" y2="93.0" stroke="#2b2620" stroke-width="2.5" marker-end="url(#ah)"/>
+  <line x1="602.0" y1="93.0" x2="617.0" y2="93.0" stroke="#2b2620" stroke-width="2.5" marker-end="url(#ah)"/>
+  <path d="M 710.0 304 C 710.0 388, 510.0 388, 510.0 308" fill="none" stroke="#b8573a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aht)"/>
+  <path d="M 510.0 304 C 510.0 428, 310.0 428, 310.0 308" fill="none" stroke="#b8573a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aht)"/>
+  <text x="610.0" y="386.0" font-size="12" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="italic" >profits fund new conduct</text>
+  <text x="410.0" y="426.0" font-size="12" fill="#b8573a" text-anchor="middle" font-weight="normal" font-style="italic" >conduct reshapes structure (entry deterrence, mergers, innovation)</text>
+  <text x="410.0" y="36.0" font-size="15" fill="#9a6512" text-anchor="middle" font-weight="bold" font-style="normal" >The classic SCP chain (solid) and the feedback that strategy adds (dashed)</text>
+</svg>

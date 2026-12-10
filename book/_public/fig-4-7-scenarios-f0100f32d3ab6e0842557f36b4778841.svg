@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 580" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="740" height="580" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="150.0" y="60.0" width="210.0" height="210.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="255.0" y="159.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Walled garden</text>
+  <text x="255.0" y="181.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >fast growth, regulation closes</text>
+  <rect x="360.0" y="60.0" width="210.0" height="210.0" rx="0" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="465.0" y="159.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Fast lane</text>
+  <text x="465.0" y="181.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >fast growth, regulation opens</text>
+  <rect x="150.0" y="270.0" width="210.0" height="210.0" rx="0" fill="#f3d9cf" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="255.0" y="369.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Stuck</text>
+  <text x="255.0" y="391.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >stagnation, regulation closes</text>
+  <rect x="360.0" y="270.0" width="210.0" height="210.0" rx="0" fill="#eeedd8" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="465.0" y="369.0" font-size="17" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Slow and open</text>
+  <text x="465.0" y="391.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >stagnation, regulation opens</text>
+  <line x1="140.0" y1="270.0" x2="584.0" y2="270.0" stroke="#7d5009" stroke-width="2.5" marker-end="url(#ahu)"/>
+  <line x1="360.0" y1="490.0" x2="360.0" y2="46.0" stroke="#7d5009" stroke-width="2.5" marker-end="url(#ahu)"/>
+  <text x="590.0" y="262.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Regulation</text>
+  <text x="590.0" y="280.0" font-size="12" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >closes ↔ opens</text>
+  <text x="360.0" y="38.0" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Economic growth: fast</text>
+  <text x="360.0" y="514.0" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Economic growth: stagnation</text>
+  <text x="370.0" y="566.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Two critical uncertainties, four stories about the future. Each strategy is then tested in all four.</text>
+</svg>

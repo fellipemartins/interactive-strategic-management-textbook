@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 540" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="840" height="540" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="190.0" y="70.0" width="270.0" height="180.0" rx="0" fill="#eeedd8" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="325.0" y="146.0" font-size="19" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Tuning</text>
+  <text x="325.0" y="172.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >small adjustments made ahead</text>
+  <text x="325.0" y="190.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >of pressure, continuously</text>
+  <rect x="460.0" y="70.0" width="270.0" height="180.0" rx="0" fill="#f6ecd6" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="595.0" y="146.0" font-size="19" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Adaptation</text>
+  <text x="595.0" y="172.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >incremental change forced</text>
+  <text x="595.0" y="190.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >by an external pressure</text>
+  <rect x="190.0" y="250.0" width="270.0" height="180.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="325.0" y="326.0" font-size="19" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Reorientation</text>
+  <text x="325.0" y="352.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >fundamental change before a crisis</text>
+  <text x="325.0" y="370.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >frame-bending: keeps some continuity</text>
+  <rect x="460.0" y="250.0" width="270.0" height="180.0" rx="0" fill="#f3d9cf" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="595.0" y="326.0" font-size="19" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >Re-creation</text>
+  <text x="595.0" y="352.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >fundamental change under pressure</text>
+  <text x="595.0" y="370.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >frame-breaking: a break with the past</text>
+  <text x="325.0" y="52.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Anticipatory</text>
+  <text x="595.0" y="52.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Reactive</text>
+  <text x="174.0" y="165.0" font-size="16" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Incremental</text>
+  <text x="174.0" y="345.0" font-size="16" fill="#2b2620" text-anchor="end" font-weight="bold" font-style="normal" >Strategic</text>
+  <line x1="190.0" y1="460.0" x2="730.0" y2="460.0" stroke="#7a6e5e" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="460.0" y="482.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >more pressure, less time to manage the change</text>
+  <line x1="756.0" y1="70.0" x2="756.0" y2="430.0" stroke="#7a6e5e" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="778.0" y="250.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" transform="rotate(90 778 250)">deeper change, more risk</text>
+  <text x="460.0" y="528.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Nadler and Tushman (1989) and Whipp (2006).</text>
+</svg>

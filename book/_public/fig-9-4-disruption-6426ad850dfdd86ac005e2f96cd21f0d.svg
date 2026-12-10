@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="900" height="540" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="110.0" y1="420.0" x2="760.0" y2="420.0" stroke="#2b2620" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="110.0" y1="420.0" x2="110.0" y2="46.0" stroke="#2b2620" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="430.0" y="452.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Time</text>
+  <text x="62.0" y="230.0" font-size="15" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 62 230.0)">Performance</text>
+  <line x1="110.0" y1="222.4" x2="750.0" y2="154.0" stroke="#7a6e5e" stroke-width="7"/>
+  <text x="756.0" y="158.0" font-size="12" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="normal" ></text>
+  <text x="756.4" y="143.8" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >performance the</text>
+  <text x="756.4" y="157.3" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >mainstream can use</text>
+  <line x1="110.0" y1="336.4" x2="750.0" y2="275.6" stroke="#a89c88" stroke-width="7"/>
+  <text x="756.4" y="273.0" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >performance the</text>
+  <text x="756.4" y="286.5" font-size="12.5" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >low end can use</text>
+  <line x1="110.0" y1="211.0" x2="673.2" y2="47.6" stroke="#7d5009" stroke-width="3.2" marker-end="url(#ahu)"/>
+  <text x="302.0" y="143.3" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" transform="rotate(-16.2 302.0 143.3)">incumbent's sustaining innovations</text>
+  <text x="647.6" y="51.6" font-size="13" fill="#7d5009" text-anchor="end" font-weight="normal" font-style="italic" >overshooting</text>
+  <line x1="238.0" y1="401.0" x2="698.8" y2="97.0" stroke="#6e6c2c" stroke-width="3.2" marker-end="url(#aho)"/>
+  <text x="471.2" y="228.6" font-size="14" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" transform="rotate(-33.4 471.2 228.6)">disruptive entrant</text>
+  <circle cx="373.9" cy="311.3" r="7" fill="#b8573a" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="387.9" y="335.3" font-size="13.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >foothold at the low end</text>
+  <circle cx="585.8" cy="171.5" r="7" fill="#b8573a" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="599.8" y="197.5" font-size="13.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >good enough for</text>
+  <text x="599.8" y="214.5" font-size="13.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >the mainstream</text>
+  <text x="450.0" y="528.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Christensen (1997) and Christensen, Raynor and McDonald (2015).</text>
+</svg>

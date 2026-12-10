@@ -3,90 +3,156 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Strategic Management · Slidebooks</title>
+<title>Class slides · Strategic Management</title>
 <link rel="stylesheet" href="assets/slidebook.css">
+<link rel="stylesheet" href="../site.css">
 <style>
-  html { scroll-snap-type: none; scroll-behavior: smooth; }
-  .home { max-width: 880px; margin: 0 auto; padding: 3rem clamp(1.2rem, 5vw, 3rem) 4rem; }
-  .home h1 { margin-bottom: .3rem; }
-  .home a { color: var(--accent-deep); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
-  .home a:hover { border-bottom-color: var(--accent); }
-  .home .ln::before { content: "🔗 "; }
-  .how { display: grid; grid-template-columns: 1fr 1fr; gap: .2rem 2rem; margin: 1.2rem 0 .4rem; font-size: .92em; color: var(--ink-2); }
-  .how p { margin: .3rem 0; }
-  .how b { color: var(--ink); }
-  .nav { display: flex; gap: 1.4rem; }
-  @media (max-width: 640px) { .how { grid-template-columns: 1fr; } }
+  a { color: var(--accent-deep); }
+  .page { max-width: var(--wide); margin: 0 auto; padding: 0 var(--gut); }
+  .page section { padding: 5.5rem 0 0; }
+  .page h2 { font-size: 1.9em; margin: 0 0 1.4rem; }
+  .page p { max-width: 52em; }
+  .muted { color: var(--muted); }
 
-  /* the index: one row per unit, separated by rules */
-  .toc { list-style: none; padding: 0; margin: 2rem 0 0; border-top: 2px solid var(--ink); }
-  .toc > li { display: grid; grid-template-columns: 3.2rem 1fr auto; gap: 0 1rem; align-items: baseline; padding: 1rem 0 1.1rem; border-bottom: 1px solid var(--rule); }
-  .toc .num { font-size: 1.9em; font-weight: bold; color: var(--accent); line-height: 1; text-align: right; }
-  .toc li.soon .num, .toc li.soon h2 { color: var(--muted); }
-  .toc h2 { font-size: 1.2em; margin: 0; }
-  .toc .links { display: flex; gap: .3rem 1.1rem; flex-wrap: wrap; justify-content: flex-end; font-size: .9em; white-space: nowrap; }
+  .hero { padding-top: 5rem; }
+  .hero h1 { font-size: clamp(2.8em, 6vw, 4.4em); line-height: 1.02; margin: 0; }
+  .hero .sub { font-size: 1.5em; color: var(--ink-2); margin: .6rem 0 0; font-style: italic; }
+  .hero .desc { font-size: 1.12em; color: var(--ink-2); margin: 3rem 0 0; }
+  .doors { display: flex; flex-wrap: wrap; gap: .9rem 1.2rem; margin-top: 3.2rem; }
+  .doors a { text-decoration: none; border: 1px solid var(--accent) !important; border-radius: 999px; padding: .5rem 1.25rem; background: #fff; }
+  .doors a::before { content: "🔗 "; }
+  .doors a:hover { background: var(--accent-soft); }
+  .doors a.plain { border-color: transparent !important; background: none; }
+
+  .how { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.8rem 3.5rem; }
+  .how p { margin: 0; color: var(--ink-2); }
+  .how b { display: block; color: var(--ink); margin-bottom: .2rem; }
+
+  .arc { margin-top: 3.4rem; }
+  .arc-head { border-bottom: 2px solid var(--ink); padding-bottom: .45rem; }
+  .arc-head h3 { margin: 0; font-size: 1.05em; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .arc-head span { color: var(--muted); font-size: .92em; }
+  .toc { list-style: none; margin: 0; padding: 0; }
+  .toc > li { display: grid; grid-template-columns: 2.8rem 1fr auto; gap: .2rem 1.2rem; padding: 1.1rem 0 1.2rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
+  .toc .num { font-size: 1.7em; font-weight: bold; color: var(--accent); text-align: right; line-height: 1; }
+  .toc li.soon .num, .toc li.soon .t { color: var(--muted); }
+  .toc .t { font-weight: bold; font-size: 1.08em; }
+  .toc .links { grid-column: 3; grid-row: 1; display: flex; gap: 1.2rem; font-size: .9em; white-space: nowrap; }
+  .toc .links a { text-decoration: none; }
+  .toc .links a::before { content: "🔗 "; }
   .toc .links span { color: var(--muted); }
-  .toc .parts { grid-column: 2 / 4; margin: .5rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .15rem 0; font-size: .9em; color: var(--ink-2); }
-  .toc .parts li:not(:last-child)::after { content: "·"; margin: 0 .55rem; color: var(--muted); }
-  .toc .parts a { border-bottom: none; color: var(--ink-2); }
-  .toc .parts a:hover { color: var(--accent-deep); border-bottom: 1px solid var(--accent); }
+  .toc .parts { grid-column: 2 / 4; margin: .7rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .35rem 0; font-size: .92em; }
+  .toc .parts li:not(:last-child)::after { content: "·"; margin: 0 .7rem; color: var(--muted); }
+  .toc .parts a { text-decoration: none; color: var(--ink-2); }
+  .toc .parts a:hover { color: var(--accent-deep); text-decoration: underline; }
   .toc .parts .act a { color: var(--olive); }
+  .toc .parts a::before { content: none !important; }
+
+  footer.foot { max-width: var(--wide); margin: 6rem auto 0; padding: 1.4rem var(--gut) 2.6rem; border-top: 1px solid var(--rule); font-size: .85em; color: var(--muted); }
+  @media (max-width: 900px) { .how { grid-template-columns: 1fr; gap: 1.4rem; } }
   @media (max-width: 640px) {
-    .toc > li { grid-template-columns: 2.4rem 1fr; }
-    .toc .links { grid-column: 2; justify-content: flex-start; margin-top: .4rem; }
+    .page section { padding-top: 4rem; }
+    .toc > li { grid-template-columns: 2rem 1fr; }
+    .toc .links { grid-column: 2; grid-row: auto; margin-top: .3rem; }
     .toc .parts { grid-column: 2; }
   }
 </style>
 </head>
 <body>
-<div class="home">
-  <p class="eyebrow">Strategic Management · An Interactive Textbook</p>
-  <h1>Class slidebooks</h1>
-  <p class="lead">One slidebook per unit: the class itself, projected in the room and open on your own device if you like. Each one links to its chapter in the textbook, and every section of the textbook links back.</p>
-  <div class="how">
-    <p><b>Think, then talk.</b> Questions come before answers: think alone, discuss in pairs, then the class compares.</p>
-    <p><b>Move it.</b> Visuals you can change to ask "what if…?", with Σ for the calculations behind them.</p>
-    <p><b>One activity per unit.</b> Played face to face, with no screens.</p>
-    <p><b>Your answers stay with you.</b> Predictions and notes are saved on your device only.</p>
-  </div>
-  <p class="nav"><a class="ln" href="../">Course home</a> <a class="ln" href="../book/">The textbook</a></p>
-  <ol class="toc" id="toc"></ol>
-</div>
+<script src="../topbar.js" data-root="../" data-i18n="page" data-title-en="Class slides · Strategic Management" data-title-pt="Slides das aulas · Gestão Estratégica"></script>
+
+<main class="page" id="top">
+
+  <section class="hero">
+    <h1><span class="en">Class slides</span><span class="pt">Slides das aulas</span></h1>
+    <p class="sub"><span class="en">Strategic Management, one set per unit</span><span class="pt">Gestão Estratégica, um conjunto por unidade</span></p>
+    <p class="desc en">The slides are the class itself: projected in the room, and open on your own device if you like. Each set goes with one chapter of the textbook. Every slide links to the section of the chapter it comes from, and every section of the chapter links back.</p>
+    <p class="desc pt">Os slides são a própria aula: projetados na sala, e abertos no seu dispositivo, se você quiser. Cada conjunto acompanha um capítulo do livro. Cada slide aponta para a seção do capítulo de onde vem, e cada seção do capítulo aponta de volta.</p>
+    <div class="doors">
+      <a href="../book/"><span class="en">Read the textbook</span><span class="pt">Ler o livro</span></a>
+      <a href="../"><span class="en">Course home</span><span class="pt">Início da disciplina</span></a>
+      <a class="plain" href="#units"><span class="en">Go to the units</span><span class="pt">Ir para as unidades</span></a>
+    </div>
+    <p class="muted pt" style="margin-top:1.6rem;font-size:.9em">Os slides estão, por enquanto, em inglês. A edição em português está em preparação.</p>
+  </section>
+
+  <section id="class">
+    <h2><span class="en">How a class runs</span><span class="pt">Como uma aula funciona</span></h2>
+    <div class="how en">
+      <p><b>Think, then talk</b>Questions come before answers: think alone, discuss in pairs, then the class compares.</p>
+      <p><b>Move it</b>Visuals you can change to ask "what if…?". The Σ button shows the calculations behind them.</p>
+      <p><b>One activity per unit</b>Played face to face, with no screens. Each has a guide with its rounds and debrief.</p>
+      <p><b>Your answers stay with you</b>Predictions and notes are saved on your own device only. The ☰ Index jumps to any part.</p>
+    </div>
+    <div class="how pt">
+      <p><b>Pense, depois converse</b>As perguntas vêm antes das respostas: pense sozinho, discuta em duplas, e depois a turma compara.</p>
+      <p><b>Mexa</b>Visualizações que você altera para perguntar "e se…?". O botão Σ mostra as contas por trás delas.</p>
+      <p><b>Uma atividade por unidade</b>Feita presencialmente, sem telas. Cada uma tem um guia com as rodadas e o fechamento.</p>
+      <p><b>Suas respostas ficam com você</b>Previsões e anotações ficam salvas só no seu dispositivo. O ☰ Índice leva a qualquer parte.</p>
+    </div>
+  </section>
+
+  <section id="units">
+    <h2><span class="en">The units</span><span class="pt">As unidades</span></h2>
+    <p class="en">Under each unit, jump straight to any of its parts. Units still being written are in grey.</p>
+    <p class="pt">Em cada unidade, vá direto a qualquer uma de suas partes (os nomes das partes estão em inglês). As unidades ainda em elaboração aparecem em cinza.</p>
+    <div id="arcs"><p class="muted"><span class="en">The list of units needs JavaScript and a web server.</span><span class="pt">A lista de unidades precisa de JavaScript e de um servidor web.</span></p></div>
+  </section>
+
+</main>
+<footer class="foot">
+  <span class="en">A project of the</span><span class="pt">Um projeto do</span> <a href="https://ai-lab-mackenzie.github.io/" target="_blank" rel="noopener"><span class="en">Laboratory of AI + Strategy</span><span class="pt">Laboratório de IA + Estratégia</span></a> · <span class="en">Text licensed</span><span class="pt">Texto sob a licença</span> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+</footer>
 <script>
-  /* The list of units lives in ../units.json (home/units.json in the repo), shared with the course home. */
-  var toc = document.getElementById("toc");
-  if (window.fetch && location.protocol !== "file:") fetch("../units.json").then(function (r) { return r.json(); }).then(function (d) { d.units.forEach(row); }).catch(function () {});
-  function row(u) {
-    var nn = (u.n < 10 ? "0" : "") + u.n, li = document.createElement("li");
-    if (!u.slides) li.className = "soon";
-    var links = [];
-    if (u.slides) links.push('<a class="ln" href="unit-' + nn + '/">Slidebook</a>');
-    if (u.book) links.push('<a class="ln" href="../book/en/unit-' + nn + '/">Chapter</a>');
-    if (!links.length) links.push("<span>In preparation</span>");
-    else if (!u.slides) links.push("<span>Slidebook in preparation</span>");
-    li.innerHTML = '<span class="num">' + u.n + '</span><h2>' + u.title + '</h2><div class="links">' + links.join("") + "</div>";
-    toc.appendChild(li);
-    if (u.slides) addParts(li, "unit-" + nn + "/");
-  }
-  /* read the slidebook itself, so the index of parts never goes out of date */
-  function addParts(li, href) {
+  (function () {
+
+    /* The list of units lives in ../units.json (home/units.json in the repo), shared with the course home. */
+    var box = document.getElementById("arcs");
     if (!window.fetch || location.protocol === "file:") return;
-    fetch(href).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
-      if (!html) return;
-      var doc = new DOMParser().parseFromString(html, "text/html");
-      var items = Array.prototype.filter.call(doc.querySelectorAll("section.screen"), function (s) {
-        return (s.classList.contains("part") || s.classList.contains("opener")) && s.id && s.dataset.title;
+    function both(en, pt) { return '<span class="en">' + en + '</span><span class="pt">' + (pt || en) + "</span>"; }
+    fetch("../units.json").then(function (r) { return r.json(); }).then(function (d) {
+      var byN = {};
+      d.units.forEach(function (u) { byN[u.n] = u; });
+      box.innerHTML = "";
+      d.arcs.forEach(function (a) {
+        var first = a.units[0], last = a.units[a.units.length - 1];
+        var range = first === last ? both("Unit " + first, "Unidade " + first) : both("Units " + first + "–" + last, "Unidades " + first + "–" + last);
+        var arc = document.createElement("div");
+        arc.className = "arc";
+        arc.innerHTML = '<div class="arc-head"><h3>' + both(a.name, a.name_pt) + "</h3><span>" + range + " · " + both(a.blurb, a.blurb_pt) + '</span></div><ol class="toc"></ol>';
+        var ol = arc.querySelector("ol");
+        a.units.forEach(function (n) {
+          var u = byN[n], nn = (n < 10 ? "0" : "") + n, li = document.createElement("li"), links = [];
+          if (!u.slides) li.className = "soon";
+          if (u.slides) links.push('<a href="unit-' + nn + '/">' + both("Slides", "Slides") + "</a>");
+          if (u.book) links.push('<a href="../book/en/unit-' + nn + '/">' + both("Chapter", "Capítulo") + "</a>");
+          if (!links.length) links.push("<span>" + both("In preparation", "Em preparação") + "</span>");
+          li.innerHTML = '<span class="num">' + n + '</span><span class="t">' + both(u.title, u.title_pt) + '</span><div class="links">' + links.join("") + "</div>";
+          ol.appendChild(li);
+          if (u.slides) addParts(li, "unit-" + nn + "/");
+        });
+        box.appendChild(arc);
       });
-      if (!items.length) return;
-      var ul = document.createElement("ul");
-      ul.className = "parts";
-      ul.innerHTML = items.map(function (s) {
-        var t = s.dataset.title.replace(/^Part (\d+) · /, "$1 · ").replace(/^Activity · /, "Activity: ");
-        return '<li' + (s.classList.contains("activity") ? ' class="act"' : "") + '><a href="' + href + "#" + s.id + '">' + t + "</a></li>";
-      }).join("");
-      li.appendChild(ul);
     }).catch(function () {});
-  }
+    /* read each slidebook itself, so the list of parts never goes out of date */
+    function addParts(li, href) {
+      fetch(href).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+        if (!html) return;
+        var doc = new DOMParser().parseFromString(html, "text/html");
+        var items = Array.prototype.filter.call(doc.querySelectorAll("section.screen"), function (s) {
+          return (s.classList.contains("part") || s.classList.contains("opener")) && s.id && s.dataset.title;
+        });
+        if (!items.length) return;
+        var ul = document.createElement("ul");
+        ul.className = "parts";
+        ul.innerHTML = items.map(function (s) {
+          var t = s.dataset.title.replace(/^Part (\d+) · /, "$1 · ").replace(/^Activity · /, "Activity: ");
+          return "<li" + (s.classList.contains("activity") ? ' class="act"' : "") + '><a href="' + href + "#" + s.id + '">' + t + "</a></li>";
+        }).join("");
+        li.appendChild(ul);
+      }).catch(function () {});
+    }
+  })();
 </script>
 </body>
 </html>

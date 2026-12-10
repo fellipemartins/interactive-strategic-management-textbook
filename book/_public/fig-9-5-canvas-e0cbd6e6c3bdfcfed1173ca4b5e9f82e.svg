@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1100" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="23.0" y="23.0" width="206.0" height="414.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="36.0" y="50.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Key partners</text>
+  <text x="126.0" y="203.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >card brands</text>
+  <text x="126.0" y="222.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >makers of chips</text>
+  <text x="126.0" y="241.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >and readers</text>
+  <text x="126.0" y="260.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >a payment licence</text>
+  <text x="126.0" y="279.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >or partner bank</text>
+  <text x="126.0" y="298.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >mobile carriers</text>
+  <rect x="235.0" y="23.0" width="206.0" height="204.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="248.0" y="50.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Key activities</text>
+  <text x="338.0" y="117.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >risk and fraud</text>
+  <text x="338.0" y="136.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >control</text>
+  <text x="338.0" y="155.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >software</text>
+  <text x="338.0" y="174.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >mass marketing</text>
+  <rect x="235.0" y="233.0" width="206.0" height="204.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="248.0" y="260.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Key resources</text>
+  <text x="338.0" y="336.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >licence, platform,</text>
+  <text x="338.0" y="355.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >brand, data on</text>
+  <text x="338.0" y="374.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >transactions</text>
+  <rect x="447.0" y="23.0" width="206.0" height="414.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="460.0" y="50.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Value proposition</text>
+  <text x="550.0" y="203.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >accept cards</text>
+  <text x="550.0" y="222.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >from today</text>
+  <text x="550.0" y="241.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >no monthly rent</text>
+  <text x="550.0" y="260.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >sign up in minutes</text>
+  <text x="550.0" y="279.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >money in your</text>
+  <text x="550.0" y="298.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >account fast</text>
+  <rect x="659.0" y="23.0" width="206.0" height="204.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="672.0" y="50.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Customer relationships</text>
+  <text x="762.0" y="126.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >self-service</text>
+  <text x="762.0" y="145.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >by app</text>
+  <text x="762.0" y="164.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >online support</text>
+  <rect x="659.0" y="233.0" width="206.0" height="204.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="672.0" y="260.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Channels</text>
+  <text x="762.0" y="336.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >online sales, retail</text>
+  <text x="762.0" y="355.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >stores, resellers in</text>
+  <text x="762.0" y="374.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >neighbourhoods</text>
+  <rect x="871.0" y="23.0" width="206.0" height="414.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="884.0" y="50.0" font-size="15" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >Customer segments</text>
+  <text x="974.0" y="212.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >micro-entrepreneurs</text>
+  <text x="974.0" y="231.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >informal and</text>
+  <text x="974.0" y="250.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >small sellers</text>
+  <text x="974.0" y="269.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >(later: larger</text>
+  <text x="974.0" y="288.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >merchants)</text>
+  <rect x="23.0" y="443.0" width="524.0" height="164.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="36.0" y="470.0" font-size="15" fill="#6e6c2c" text-anchor="start" font-weight="bold" font-style="normal" >Cost structure</text>
+  <text x="285.0" y="533.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >readers sold near cost; technology; marketing;</text>
+  <text x="285.0" y="553.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >card-brand fees; credit and fraud losses</text>
+  <rect x="553.0" y="443.0" width="524.0" height="164.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="566.0" y="470.0" font-size="15" fill="#6e6c2c" text-anchor="start" font-weight="bold" font-style="normal" >Revenue streams</text>
+  <text x="815.0" y="533.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >fee on each sale; fee for early payment;</text>
+  <text x="815.0" y="553.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >later: accounts, credit, other services</text>
+  <text x="550.0" y="625.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Simplified and illustrative. Based on Osterwalder and Pigneur (2010).</text>
+</svg>

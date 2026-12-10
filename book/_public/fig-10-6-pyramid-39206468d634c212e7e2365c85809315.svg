@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="980" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="330.0" y="30.0" width="220.0" height="56.0" rx="10" fill="#efdfbd" stroke="#7d5009" stroke-width="1.6"/>
+  <text x="440.0" y="63.7" font-size="17" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >The family</text>
+  <line x1="440.0" y1="86.0" x2="440.0" y2="150.0" stroke="#7d5009" stroke-width="2.2" marker-end="url(#ahu)"/>
+  <text x="452.0" y="124.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >51% of shares</text>
+  <rect x="330.0" y="152.0" width="220.0" height="56.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="440.0" y="185.3" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Holding Ipê</text>
+  <line x1="440.0" y1="208.0" x2="440.0" y2="290.0" stroke="#7d5009" stroke-width="2.2" marker-end="url(#ahu)"/>
+  <text x="452.0" y="244.7" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >51% of voting shares</text>
+  <text x="452.0" y="260.7" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >= 25.5% of capital</text>
+  <rect x="250.0" y="292.0" width="380.0" height="120.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="440.0" y="318.0" font-size="16" fill="#2b2620" text-anchor="middle" font-weight="bold" font-style="normal" >Ipê Industrial (listed)</text>
+  <rect x="266.0" y="334.0" width="166.0" height="62.0" rx="8" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.4"/>
+  <text x="349.0" y="361.8" font-size="13" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >voting shares</text>
+  <text x="349.0" y="376.8" font-size="13" fill="#6e6c2c" text-anchor="middle" font-weight="normal" font-style="normal" >50% of capital</text>
+  <rect x="448.0" y="334.0" width="166.0" height="62.0" rx="8" fill="#f3e7d3" stroke="#9a6512" stroke-width="1.4"/>
+  <text x="531.0" y="361.8" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="normal" font-style="normal" >preferred shares</text>
+  <text x="531.0" y="376.8" font-size="13" fill="#7d5009" text-anchor="middle" font-weight="normal" font-style="normal" >50%, no vote</text>
+  <rect x="40.0" y="320.0" width="160.0" height="64.0" rx="10" fill="#ffffff" stroke="#7a6e5e" stroke-width="1.6"/>
+  <text x="120.0" y="348.2" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >Minority</text>
+  <text x="120.0" y="365.2" font-size="14" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >shareholders</text>
+  <line x1="200.0" y1="352.0" x2="248.0" y2="352.0" stroke="#7a6e5e" stroke-width="1.8" marker-end="url(#ah)"/>
+  <rect x="720.0" y="152.0" width="220.0" height="64.0" rx="10" fill="#efdfbd" stroke="#7d5009" stroke-width="1.6"/>
+  <text x="830.0" y="180.0" font-size="15" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Transportes Ipê</text>
+  <text x="830.0" y="198.0" font-size="15" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >100% family</text>
+  <line x1="550.0" y1="58.0" x2="830.0" y2="58.0" stroke="#7d5009" stroke-width="1.6"/>
+  <line x1="830.0" y1="58.0" x2="830.0" y2="150.0" stroke="#7d5009" stroke-width="1.6" marker-end="url(#ahu)"/>
+  <line x1="632.0" y1="350.0" x2="830.0" y2="350.0" stroke="#b8573a" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <line x1="830.0" y1="350.0" x2="830.0" y2="218.0" stroke="#b8573a" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#aht)"/>
+  <text x="840.0" y="279.3" font-size="13" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >related-party</text>
+  <text x="840.0" y="294.3" font-size="13" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >contract above</text>
+  <text x="840.0" y="309.3" font-size="13" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >market price</text>
+  <rect x="150.0" y="440.0" width="680.0" height="64.0" rx="10" fill="#fbf4e8" stroke="#9a6512" stroke-width="1.2"/>
+  <text x="490.0" y="467.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >The family controls Ipê Industrial but owns about 13% of its cash flows</text>
+  <text x="490.0" y="486.2" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >(51% × 51% × 50%). The other 87% belongs to other shareholders.</text>
+  <text x="490.0" y="540.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Illustrative.</text>
+</svg>

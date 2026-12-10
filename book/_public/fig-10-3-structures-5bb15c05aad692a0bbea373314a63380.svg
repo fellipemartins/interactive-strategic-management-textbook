@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 470" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1180" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <text x="215.0" y="40.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Functional</text>
+  <rect x="135.0" y="70.0" width="160.0" height="44.0" rx="10" fill="#efdfbd" stroke="#7d5009" stroke-width="1.6"/>
+  <text x="215.0" y="96.7" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Chief executive</text>
+  <line x1="215.0" y1="114.0" x2="215.0" y2="150.0" stroke="#2b2620" stroke-width="1.4"/>
+  <line x1="80.0" y1="150.0" x2="350.0" y2="150.0" stroke="#2b2620" stroke-width="1.4"/>
+  <line x1="80.0" y1="150.0" x2="80.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="38.0" y="175.0" width="84.0" height="40.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="80.0" y="199.2" font-size="12.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Operations</text>
+  <line x1="170.0" y1="150.0" x2="170.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="128.0" y="175.0" width="84.0" height="40.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="170.0" y="199.2" font-size="12.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Marketing</text>
+  <line x1="260.0" y1="150.0" x2="260.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="218.0" y="175.0" width="84.0" height="40.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="260.0" y="199.2" font-size="12.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Finance</text>
+  <line x1="350.0" y1="150.0" x2="350.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="308.0" y="175.0" width="84.0" height="40.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="350.0" y="199.2" font-size="12.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >R&amp;D</text>
+  <text x="215.0" y="268.8" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >grouped by activity</text>
+  <text x="215.0" y="285.8" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >depth and scale in each function;</text>
+  <text x="215.0" y="302.8" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >coordination goes</text>
+  <text x="215.0" y="319.8" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >through the top</text>
+  <text x="590.0" y="40.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Divisional</text>
+  <rect x="510.0" y="70.0" width="160.0" height="44.0" rx="10" fill="#efdfbd" stroke="#7d5009" stroke-width="1.6"/>
+  <text x="590.0" y="96.7" font-size="14" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Chief executive</text>
+  <rect x="685.0" y="78.0" width="110.0" height="30.0" rx="10" fill="#ffffff" stroke="#7a6e5e" stroke-width="1.6"/>
+  <text x="740.0" y="97.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >corporate office</text>
+  <line x1="670.0" y1="92.0" x2="685.0" y2="92.0" stroke="#7a6e5e" stroke-width="1.2"/>
+  <line x1="590.0" y1="114.0" x2="590.0" y2="150.0" stroke="#2b2620" stroke-width="1.4"/>
+  <line x1="465.0" y1="150.0" x2="715.0" y2="150.0" stroke="#2b2620" stroke-width="1.4"/>
+  <line x1="465.0" y1="150.0" x2="465.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="410.0" y="175.0" width="110.0" height="40.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="465.0" y="199.3" font-size="13" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Division A</text>
+  <line x1="465.0" y1="215.0" x2="465.0" y2="232.0" stroke="#2b2620" stroke-width="1.2"/>
+  <rect x="413.0" y="232.0" width="50.0" height="28.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="438.0" y="249.8" font-size="11.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Ops</text>
+  <rect x="467.0" y="232.0" width="50.0" height="28.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="492.0" y="249.8" font-size="11.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sales</text>
+  <line x1="590.0" y1="150.0" x2="590.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="535.0" y="175.0" width="110.0" height="40.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="590.0" y="199.3" font-size="13" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Division B</text>
+  <line x1="590.0" y1="215.0" x2="590.0" y2="232.0" stroke="#2b2620" stroke-width="1.2"/>
+  <rect x="538.0" y="232.0" width="50.0" height="28.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="563.0" y="249.8" font-size="11.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Ops</text>
+  <rect x="592.0" y="232.0" width="50.0" height="28.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="617.0" y="249.8" font-size="11.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sales</text>
+  <line x1="715.0" y1="150.0" x2="715.0" y2="175.0" stroke="#2b2620" stroke-width="1.4"/>
+  <rect x="660.0" y="175.0" width="110.0" height="40.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="715.0" y="199.3" font-size="13" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Division C</text>
+  <line x1="715.0" y1="215.0" x2="715.0" y2="232.0" stroke="#2b2620" stroke-width="1.2"/>
+  <rect x="663.0" y="232.0" width="50.0" height="28.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="688.0" y="249.8" font-size="11.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Ops</text>
+  <rect x="717.0" y="232.0" width="50.0" height="28.0" rx="10" fill="#ffffff" stroke="#9a6512" stroke-width="1.6"/>
+  <text x="742.0" y="249.8" font-size="11.5" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sales</text>
+  <text x="590.0" y="302.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >grouped by output (product, region, customer)</text>
+  <text x="590.0" y="319.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >clear profit responsibility;</text>
+  <text x="590.0" y="336.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >duplication and rivalry</text>
+  <text x="1020.0" y="40.0" font-size="18" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >Matrix</text>
+  <rect x="914.0" y="70.0" width="74.0" height="32.0" rx="8" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="951.0" y="90.0" font-size="12" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Product 1</text>
+  <rect x="996.0" y="70.0" width="74.0" height="32.0" rx="8" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="1033.0" y="90.0" font-size="12" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Product 2</text>
+  <rect x="1078.0" y="70.0" width="74.0" height="32.0" rx="8" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.6"/>
+  <text x="1115.0" y="90.0" font-size="12" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >Product 3</text>
+  <text x="904.0" y="121.6" font-size="11.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >Function</text>
+  <text x="904.0" y="134.1" font-size="11.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >/ region X</text>
+  <circle cx="951.0" cy="124.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <circle cx="1033.0" cy="124.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <circle cx="1115.0" cy="124.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <text x="904.0" y="171.6" font-size="11.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >Function</text>
+  <text x="904.0" y="184.1" font-size="11.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >/ region Y</text>
+  <circle cx="951.0" cy="174.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <circle cx="1033.0" cy="174.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <circle cx="1115.0" cy="174.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <text x="904.0" y="221.6" font-size="11.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >Function</text>
+  <text x="904.0" y="234.1" font-size="11.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >/ region Z</text>
+  <circle cx="951.0" cy="224.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <circle cx="1033.0" cy="224.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <circle cx="1115.0" cy="224.0" r="9" fill="#efdfbd" stroke="#7d5009" stroke-width="1.4"/>
+  <line x1="951.0" y1="102.0" x2="951.0" y2="234.0" stroke="#6e6c2c" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="1033.0" y1="102.0" x2="1033.0" y2="234.0" stroke="#6e6c2c" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="1115.0" y1="102.0" x2="1115.0" y2="234.0" stroke="#6e6c2c" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="910.0" y1="124.0" x2="1156.0" y2="124.0" stroke="#7d5009" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="910.0" y1="174.0" x2="1156.0" y2="174.0" stroke="#7d5009" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="910.0" y1="224.0" x2="1156.0" y2="224.0" stroke="#7d5009" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="1020.0" y="302.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >each person reports to two managers</text>
+  <text x="1020.0" y="319.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >product focus and functional depth;</text>
+  <text x="1020.0" y="336.3" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >conflict and slow decisions</text>
+  <text x="590.0" y="450.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Simplified. Based on Chandler (1962) and Whittington (2006).</text>
+</svg>

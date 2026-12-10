@@ -1,36 +1,215 @@
 {
-  "_note": "The one list of units for the course home and the slidebook home. When a unit's book chapter or slidebook is ready, set book or slides to true here. The book's own table of contents is in book/myst.yml.",
+  "_note": "The one list of units for the course home and the slidebook home. When a unit's book chapter or slidebook is ready, set book or slides to true here. The book's own table of contents is in book/myst.yml. Fields ending in _pt are the Portuguese text for the course home's language toggle.",
   "arcs": [
-    { "name": "Foundations", "units": [1, 2, 3], "blurb": "What strategy is, where cost advantages come from, and who gets the value a firm creates." },
-    { "name": "Industries and rivals", "units": [4, 5], "blurb": "Why some industries pay better than others, and how rivals move and respond." },
-    { "name": "How decisions are made", "units": [6], "blurb": "Real managers, real biases: strategy as it is actually decided." },
-    { "name": "Advantage inside a business", "units": [7, 8, 9], "blurb": "Positioning and fit, resources that resist copying, and innovation and platforms." },
-    { "name": "Scope and growth", "units": [10, 11, 12], "blurb": "Where the firm's boundaries lie, which businesses to own, and how to grow." }
+    {
+      "name": "Foundations",
+      "units": [
+        1,
+        2,
+        3
+      ],
+      "blurb": "What strategy is, where cost advantages come from, and who gets the value a firm creates.",
+      "name_pt": "Fundamentos",
+      "blurb_pt": "O que é estratégia, de onde vêm as vantagens de custo e quem fica com o valor que a empresa cria."
+    },
+    {
+      "name": "Industries and rivals",
+      "units": [
+        4,
+        5
+      ],
+      "blurb": "Why some industries pay better than others, and how rivals move and respond.",
+      "name_pt": "Setores e rivais",
+      "blurb_pt": "Por que alguns setores remuneram melhor que outros, e como os rivais agem e reagem."
+    },
+    {
+      "name": "How decisions are made",
+      "units": [
+        6
+      ],
+      "blurb": "Real managers, real biases: strategy as it is actually decided.",
+      "name_pt": "Como as decisões são tomadas",
+      "blurb_pt": "Gestores reais, vieses reais: a estratégia como ela é de fato decidida."
+    },
+    {
+      "name": "Advantage inside a business",
+      "units": [
+        7,
+        8,
+        9
+      ],
+      "blurb": "Positioning and fit, resources that resist copying, and innovation and platforms.",
+      "name_pt": "Vantagem dentro de um negócio",
+      "blurb_pt": "Posicionamento e coerência, recursos difíceis de copiar, inovação e plataformas."
+    },
+    {
+      "name": "Scope and growth",
+      "units": [
+        10,
+        11,
+        12
+      ],
+      "blurb": "Where the firm's boundaries lie, which businesses to own, and how to grow.",
+      "name_pt": "Escopo e crescimento",
+      "blurb_pt": "Onde ficam as fronteiras da empresa, quais negócios possuir e como crescer."
+    }
   ],
   "units": [
-    { "n": 1, "title": "What strategy is", "book": true, "slides": true,
-      "puzzle": "Why do some firms persistently outperform others, and what, if anything, can managers do about it?" },
-    { "n": 2, "title": "The economics of the firm", "book": true, "slides": true,
-      "puzzle": "When does being bigger, broader or older make a firm better, and why are not all industries dominated by a few giants?" },
-    { "n": 3, "title": "Value and competitive advantage", "book": true, "slides": true,
-      "puzzle": "What does it actually mean to have a competitive advantage, and who ends up with the value a firm creates?" },
-    { "n": 4, "title": "Industry analysis", "book": false, "slides": false, "ai": true,
-      "puzzle": "Why are some industries so much more profitable than others?" },
-    { "n": 5, "title": "Competitive dynamics and game theory", "book": false, "slides": false,
-      "puzzle": "When should you fight a rival, and when should you hold back?" },
-    { "n": 6, "title": "Behavioral strategy: how strategic decisions are made", "book": false, "slides": false,
-      "puzzle": "If managers are smart and well informed, why do firms keep making the same predictable strategic mistakes?" },
-    { "n": 7, "title": "Positioning, the value chain and fit", "book": false, "slides": false,
-      "puzzle": "Why does trying to be everything to everyone fail?" },
-    { "n": 8, "title": "Resources, capabilities and sustained advantage", "book": false, "slides": false,
-      "puzzle": "Why can't competitors simply copy the leader?" },
-    { "n": 9, "title": "Innovation, disruption and platforms", "book": false, "slides": false,
-      "puzzle": "Why do strong incumbents lose to weaker newcomers, and why do some markets end with one winner?" },
-    { "n": 10, "title": "Boundaries of the firm, agency and governance", "book": false, "slides": false,
-      "puzzle": "What should a firm do itself, what should it buy, and who makes sure managers serve the firm?" },
-    { "n": 11, "title": "Corporate scope and portfolio", "book": false, "slides": false,
-      "puzzle": "When does owning more businesses create value, and when does it destroy it?" },
-    { "n": 12, "title": "Growth: alliances, M&A and going global", "book": false, "slides": false, "ai": true,
-      "puzzle": "Why do so many acquisitions disappoint the buyer, and how far can a firm's advantage travel abroad?" }
-  ]
+    {
+      "n": 1,
+      "title": "What strategy is",
+      "book": true,
+      "slides": true,
+      "puzzle": "Why do some firms persistently outperform others, and what, if anything, can managers do about it?",
+      "title_pt": "O que é estratégia",
+      "puzzle_pt": "Por que algumas empresas têm desempenho superior de forma persistente, e o que, se é que algo, os gestores podem fazer a respeito?"
+    },
+    {
+      "n": 2,
+      "title": "The economics of the firm",
+      "book": true,
+      "slides": true,
+      "puzzle": "When does being bigger, broader or older make a firm better, and why are not all industries dominated by a few giants?",
+      "title_pt": "A economia da firma",
+      "puzzle_pt": "Quando ser maior, mais ampla ou mais experiente torna uma empresa melhor, e por que nem todos os setores são dominados por poucos gigantes?"
+    },
+    {
+      "n": 3,
+      "title": "Value and competitive advantage",
+      "book": true,
+      "slides": true,
+      "puzzle": "What does it actually mean to have a competitive advantage, and who ends up with the value a firm creates?",
+      "title_pt": "Valor e vantagem competitiva",
+      "puzzle_pt": "O que significa, de fato, ter uma vantagem competitiva, e quem fica com o valor que uma empresa cria?"
+    },
+    {
+      "n": 4,
+      "title": "Industry analysis",
+      "book": true,
+      "slides": false,
+      "ai": true,
+      "puzzle": "Why are some industries so much more profitable than others?",
+      "title_pt": "Análise setorial",
+      "puzzle_pt": "Por que alguns setores são muito mais lucrativos que outros?"
+    },
+    {
+      "n": 5,
+      "title": "Competitive dynamics and game theory",
+      "book": true,
+      "slides": false,
+      "puzzle": "When should you fight a rival, and when should you hold back?",
+      "title_pt": "Dinâmica competitiva e teoria dos jogos",
+      "puzzle_pt": "Quando vale a pena enfrentar um rival, e quando é melhor se conter?"
+    },
+    {
+      "n": 6,
+      "title": "Behavioral strategy: how strategic decisions are made",
+      "book": true,
+      "slides": false,
+      "puzzle": "If managers are smart and well informed, why do firms keep making the same predictable strategic mistakes?",
+      "title_pt": "Estratégia comportamental: como as decisões estratégicas são tomadas",
+      "puzzle_pt": "Se os gestores são inteligentes e bem informados, por que as empresas repetem os mesmos erros estratégicos previsíveis?"
+    },
+    {
+      "n": 7,
+      "title": "Positioning, the value chain and fit",
+      "book": true,
+      "slides": false,
+      "puzzle": "Why does trying to be everything to everyone fail?",
+      "title_pt": "Posicionamento, cadeia de valor e coerência",
+      "puzzle_pt": "Por que tentar ser tudo para todos dá errado?"
+    },
+    {
+      "n": 8,
+      "title": "Resources, capabilities and sustained advantage",
+      "book": true,
+      "slides": false,
+      "puzzle": "Why can't competitors simply copy the leader?",
+      "title_pt": "Recursos, capacidades e vantagem sustentável",
+      "puzzle_pt": "Por que os concorrentes não conseguem simplesmente copiar o líder?"
+    },
+    {
+      "n": 9,
+      "title": "Innovation, disruption and platforms",
+      "book": true,
+      "slides": false,
+      "puzzle": "Why do strong incumbents lose to weaker newcomers, and why do some markets end with one winner?",
+      "title_pt": "Inovação, disrupção e plataformas",
+      "puzzle_pt": "Por que empresas estabelecidas e fortes perdem para entrantes mais fracos, e por que alguns mercados terminam com um só vencedor?"
+    },
+    {
+      "n": 10,
+      "title": "Boundaries of the firm, agency and governance",
+      "book": true,
+      "slides": false,
+      "puzzle": "What should a firm do itself, what should it buy, and who makes sure managers serve the firm?",
+      "title_pt": "Fronteiras da firma, agência e governança",
+      "puzzle_pt": "O que a empresa deve fazer por conta própria, o que deve comprar, e quem garante que os gestores sirvam à empresa?"
+    },
+    {
+      "n": 11,
+      "title": "Corporate scope and portfolio",
+      "book": true,
+      "slides": false,
+      "puzzle": "When does owning more businesses create value, and when does it destroy it?",
+      "title_pt": "Escopo corporativo e portfólio",
+      "puzzle_pt": "Quando possuir mais negócios cria valor, e quando destrói valor?"
+    },
+    {
+      "n": 12,
+      "title": "Growth: alliances, M&A and going global",
+      "book": true,
+      "slides": false,
+      "ai": true,
+      "puzzle": "Why do so many acquisitions disappoint the buyer, and how far can a firm's advantage travel abroad?",
+      "title_pt": "Crescimento: alianças, fusões e aquisições e internacionalização",
+      "puzzle_pt": "Por que tantas aquisições decepcionam o comprador, e até onde a vantagem de uma empresa consegue ir em outros países?"
+    }
+  ],
+  "before": {
+    "name": "Before you start",
+    "name_pt": "Antes de começar",
+    "blurb": "Why the course is built the way it is.",
+    "blurb_pt": "Por que a disciplina é construída assim.",
+    "items": [
+      {
+        "mark": "·",
+        "title": "Introduction",
+        "title_pt": "Introdução",
+        "href": "book/en/intro/",
+        "link": "Chapter",
+        "link_pt": "Capítulo",
+        "text": "Why a new textbook? Is strategy still worth learning? Can what you learn here travel to other fields, and lead on to research? Why Brazil?",
+        "text_pt": "Por que um novo livro? Ainda vale a pena estudar estratégia? O que se aprende aqui serve em outros campos e leva à pesquisa? Por que o Brasil?"
+      }
+    ]
+  },
+  "after": {
+    "name": "After the course",
+    "name_pt": "Depois da disciplina",
+    "blurb": "Where to go next, and how to teach with this material.",
+    "blurb_pt": "Para onde seguir, e como ensinar com este material.",
+    "items": [
+      {
+        "mark": "·",
+        "title": "Moving on",
+        "title_pt": "Seguindo em frente",
+        "href": "book/en/moving-on/",
+        "link": "Chapter",
+        "link_pt": "Capítulo",
+        "text": "What to read next, where strategy research is heading, and how to prepare for a master's or a doctorate.",
+        "text_pt": "O que ler a seguir, para onde caminha a pesquisa em estratégia e como se preparar para o mestrado ou o doutorado."
+      },
+      {
+        "mark": "·",
+        "title": "Guide for lecturers",
+        "title_pt": "Guia para professores",
+        "href": "book/en/lecturers/",
+        "link": "Guide",
+        "link_pt": "Guia",
+        "text": "The reasoning behind the course, how to teach it, how to use parts of it, and how to adapt and reuse the material.",
+        "text_pt": "A lógica da disciplina, como ensiná-la, como usar partes dela e como adaptar e reutilizar o material."
+      }
+    ]
+  }
 }

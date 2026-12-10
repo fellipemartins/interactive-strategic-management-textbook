@@ -4,203 +4,318 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Strategic Management · An Interactive Textbook</title>
-<meta name="description" content="An undergraduate course in strategic management: a textbook and a class slidebook for each of twelve units, linked section by section.">
+<meta name="description" content="An undergraduate course in strategic management in which students play with the concepts: each unit pairs a textbook chapter with class slides full of interactive visuals and activities.">
 <link rel="stylesheet" href="slides/assets/slidebook.css">
+<link rel="stylesheet" href="site.css">
 <style>
-  html { scroll-snap-type: none; scroll-behavior: smooth; }
-  .home { max-width: 960px; margin: 0 auto; padding: 3.2rem clamp(1.2rem, 5vw, 3rem) 3rem; }
-  .home a { color: var(--accent-deep); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
-  .home a:hover { border-bottom-color: var(--accent); }
-  .home .ln::before { content: "🔗 "; }
-  .home section { margin: 3.4rem 0 0; }
-  .home h1 { font-size: 2.9em; margin-bottom: .4rem; }
-  .home h2 { font-size: 1.55em; margin-bottom: .5rem; }
-  .home h3 { font-size: 1.1em; margin-bottom: .3rem; }
-  .question { font-size: 1.35em; line-height: 1.35; color: var(--ink); border-left: 4px solid var(--accent); padding: .2rem 0 .2rem 1.1rem; margin: 1.6rem 0 .6rem; max-width: 34em; }
-  .question small { display: block; font-size: .62em; color: var(--muted); margin-top: .4rem; }
-  .doors { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 1.4rem; font-size: 1.05em; }
-  .doors a.btnlink { border: 1px solid var(--accent); border-radius: 999px; padding: .35rem 1.05rem; background: #fff; }
-  .doors a.btnlink:hover { background: var(--accent-soft); }
+  a { color: var(--accent-deep); }
 
-  /* two formats, one structure */
-  .dual { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 1.4rem; align-items: center; margin-top: 1rem; }
-  .dual .fmt h3 { color: var(--accent-deep); }
-  .dual .fmt p { margin: .2rem 0 .5rem; color: var(--ink-2); font-size: .95em; }
-  .dual .fmt ul { margin: 0; padding-left: 1.1em; font-size: .92em; color: var(--ink-2); }
-  .dual svg { width: 100%; height: auto; display: block; }
-  .same { margin-top: 1.2rem; font-size: .95em; color: var(--ink-2); max-width: 46em; }
+  /* page */
+  .page { max-width: var(--wide); margin: 0 auto; padding: 0 var(--gut); }
+  .page section { padding: 5.5rem 0 0; }
+  .page h2 { font-size: 1.9em; margin: 0 0 1.4rem; }
+  .page h3 { font-size: 1.15em; margin: 0 0 .5rem; }
+  .page p { max-width: 52em; }
+  .muted { color: var(--muted); }
 
-  /* contents */
-  .arc { margin-top: 1.8rem; }
-  .arc-head { display: flex; align-items: baseline; gap: .8rem; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: .3rem; }
+  .hero { padding-top: 5rem; }
+  .hero h1 { font-size: clamp(2.8em, 6vw, 4.4em); line-height: 1.02; margin: 0; }
+  .hero .sub { font-size: 1.5em; color: var(--ink-2); margin: .6rem 0 0; font-style: italic; }
+  .hero .desc { font-size: 1.12em; color: var(--ink-2); margin: 3rem 0 0; }
+  .question { font-size: 1.45em; line-height: 1.4; color: var(--ink); border-left: 4px solid var(--accent); padding: .3rem 0 .3rem 1.3rem; margin: 3.2rem 0 0; max-width: 36em; }
+  .question small { display: block; font-size: .6em; color: var(--muted); margin-top: .6rem; }
+  .doors { display: flex; flex-wrap: wrap; gap: .9rem 1.2rem; margin-top: 3.2rem; }
+  .doors a { text-decoration: none; border: 1px solid var(--accent) !important; border-radius: 999px; padding: .5rem 1.25rem; background: #fff; }
+  .doors a::before { content: "🔗 "; }
+  .doors a:hover { background: var(--accent-soft); }
+  .doors a.plain { border-color: transparent !important; background: none; }
+
+  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: start; }
+  .about p { margin: 0 0 1rem; color: var(--ink-2); }
+  .cite { background: #fff; border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; font-size: .9em; }
+  .cite h3 { font-size: 1em; }
+  .cite p { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+
+  .figure { margin: 1rem 0 0; }
+  .figure svg { width: 100%; height: auto; display: block; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; margin-top: 2.8rem; }
+  .two p { color: var(--ink-2); margin: .2rem 0 .7rem; }
+  .two ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); }
+  .two li { margin: .35rem 0; }
+  .closing { margin-top: 3rem; font-size: 1.08em; }
+
+  .arc { margin-top: 3.4rem; }
+  .arc-head { border-bottom: 2px solid var(--ink); padding-bottom: .45rem; }
   .arc-head h3 { margin: 0; font-size: 1.05em; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
-  .arc-head span { color: var(--muted); font-size: .9em; }
+  .arc-head span { color: var(--muted); font-size: .92em; }
   .units { list-style: none; margin: 0; padding: 0; }
-  .units li { display: grid; grid-template-columns: 2.6rem 1fr auto; gap: .1rem 1rem; padding: .75rem 0 .8rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
-  .units .num { font-size: 1.6em; font-weight: bold; color: var(--accent); text-align: right; line-height: 1; }
+  .units li { display: grid; grid-template-columns: 2.8rem 1fr auto; gap: .2rem 1.2rem; padding: 1rem 0 1.05rem; border-bottom: 1px solid var(--rule); align-items: baseline; }
+  .units .num { font-size: 1.7em; font-weight: bold; color: var(--accent); text-align: right; line-height: 1; }
   .units li.soon .num, .units li.soon .t { color: var(--muted); }
-  .units .t { font-weight: bold; color: var(--ink); }
-  .units .pz { grid-column: 2; color: var(--ink-2); font-style: italic; font-size: .93em; }
-  .units .links { grid-row: 1 / 3; grid-column: 3; display: flex; flex-direction: column; align-items: flex-end; gap: .15rem; font-size: .88em; white-space: nowrap; }
+  .units .t { font-weight: bold; }
+  .units .pz { grid-column: 2; color: var(--ink-2); font-style: italic; font-size: .94em; }
+  .units .links { grid-row: 1 / 3; grid-column: 3; display: flex; gap: 1.2rem; font-size: .9em; white-space: nowrap; }
+  .units .links a { text-decoration: none; }
+  .units .links a::before { content: "🔗 "; }
   .units .links span { color: var(--muted); }
-  .units .ai { font-size: .72em; letter-spacing: .08em; text-transform: uppercase; color: var(--olive); border: 1px solid var(--olive); border-radius: 4px; padding: 0 .35em; margin-left: .5em; vertical-align: .15em; font-style: normal; }
+  .units .ai { font-size: .7em; letter-spacing: .08em; text-transform: uppercase; color: var(--olive); border: 1px solid var(--olive); border-radius: 4px; padding: 0 .35em; margin-left: .6em; vertical-align: .15em; }
 
-  /* inside a unit */
-  .layers { display: grid; grid-template-columns: repeat(2, 1fr); gap: .3rem 2.2rem; margin-top: .8rem; }
-  .layers p { margin: .35rem 0; font-size: .95em; color: var(--ink-2); }
-  .layers b { color: var(--ink); }
+  .layers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem 3rem; }
+  .layers p { margin: 0; color: var(--ink-2); }
+  .layers b { display: block; color: var(--ink); margin-bottom: .2rem; }
+  .use { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; }
+  .use ol { margin: 0; padding-left: 1.2em; color: var(--ink-2); }
+  .use li { margin: .5rem 0; }
 
-  /* how to use */
-  .use { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem; margin-top: .8rem; }
-  .use ol { margin: .2rem 0 0; padding-left: 1.2em; color: var(--ink-2); font-size: .95em; }
-  .use li { margin: .35rem 0; }
+  .why-lead { font-size: 1.22em; line-height: 1.55; color: var(--ink); max-width: 46em; }
+  .why-lead em { color: var(--accent-deep); font-style: italic; }
+  .loop { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; margin: 2.4rem 0 0; font-size: 1.12em; }
+  .loop span.step { color: var(--accent-deep); font-weight: bold; }
+  .loop span.step small { display: block; font-weight: normal; color: var(--muted); font-size: .78em; }
+  .loop span.arrow { color: var(--accent); font-size: 1.4em; }
+  .plays { list-style: none; margin: 2.6rem 0 0; padding: 0; max-width: 52em; }
+  .plays li { border-left: 3px solid var(--accent); padding: .15rem 0 .15rem 1.2rem; margin: 0 0 1.5rem; color: var(--ink-2); }
+  .plays li b { color: var(--ink); }
+  .plays li .u { display: inline-block; font-size: .78em; letter-spacing: .06em; text-transform: uppercase; color: var(--olive); margin-right: .5em; }
+  .contrast { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; margin-top: 2.4rem; }
+  .contrast h3 { font-size: 1.02em; color: var(--muted); }
+  .contrast .ours h3 { color: var(--accent-deep); }
+  .contrast p { color: var(--ink-2); margin: .2rem 0 0; }
+  .wip { margin-top: 2.6rem; color: var(--ink-2); max-width: 52em; font-style: italic; }
+  @media (max-width: 900px) { .contrast { grid-template-columns: 1fr; gap: 1.6rem; } }
+  footer.foot { max-width: var(--wide); margin: 6rem auto 0; padding: 1.4rem var(--gut) 2.6rem; border-top: 1px solid var(--rule); font-size: .85em; color: var(--muted); }
 
-  footer.home-foot { max-width: 960px; margin: 3rem auto 0; padding: 1.2rem clamp(1.2rem, 5vw, 3rem) 2.4rem; border-top: 1px solid var(--rule); font-size: .85em; color: var(--muted); }
-  footer.home-foot a { color: var(--accent-deep); text-decoration: none; }
-
-  @media (max-width: 760px) {
-    .dual { grid-template-columns: 1fr; }
-    .dual svg { max-width: 360px; margin: 0 auto; }
-    .layers, .use { grid-template-columns: 1fr; gap: .4rem; }
+  @media (max-width: 900px) {
+    .about, .two, .use { grid-template-columns: 1fr; gap: 2rem; }
+    .layers { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    .page section { padding-top: 4rem; }
+    .layers { grid-template-columns: 1fr; }
     .units li { grid-template-columns: 2rem 1fr; }
-    .units .links { grid-row: auto; grid-column: 2; flex-direction: row; gap: 1rem; align-items: baseline; margin-top: .3rem; }
+    .units .links { grid-row: auto; grid-column: 2; margin-top: .3rem; }
   }
 </style>
 </head>
 <body>
-<main class="home">
+<script src="topbar.js" data-root="" data-i18n="page" data-title-en="Strategic Management · An Interactive Textbook" data-title-pt="Gestão Estratégica · Um livro-texto interativo"></script>
 
-  <p class="eyebrow">An undergraduate course · twelve units</p>
-  <h1>Strategic Management</h1>
-  <p class="lead">An interactive textbook and a class slidebook for each unit, written together and linked section by section. Theory first, explained in plain words, with Brazilian cases and practice questions in the ENADE format.</p>
-  <p class="question">Why do some firms persistently outperform others, and what, if anything, can managers do about it?<small>The question the whole course is built around. Every unit answers part of it.</small></p>
-  <div class="doors">
-    <a class="btnlink ln" href="book/">Read the textbook</a>
-    <a class="btnlink ln" href="slides/">Open the slidebooks</a>
-    <a class="ln" href="#contents">See what the course covers</a>
-  </div>
+<main class="page" id="top">
 
-  <section id="dual">
-    <p class="eyebrow">Two formats, one structure</p>
-    <h2>Every unit is one chapter and one class</h2>
-    <div class="dual">
-      <div class="fmt">
-        <h3>The textbook</h3>
-        <p>What you read and come back to.</p>
-        <ul>
-          <li>The full argument, with sources</li>
-          <li>Cases, figures, worked numbers</li>
-          <li>"Go deeper" boxes for more</li>
-          <li>A review page with practice questions</li>
-        </ul>
+  <section class="hero">
+    <h1><span class="en">Strategic Management</span><span class="pt">Gestão Estratégica</span></h1>
+    <p class="sub"><span class="en">An interactive textbook</span><span class="pt">Um livro-texto interativo</span></p>
+    <p class="desc en">A course for undergraduates in twelve units, built so that students do not only read about strategy but <b>play with it</b>. Each unit pairs a textbook chapter with class slides full of visuals you can move, games you play in the room and predictions you test, so that the ideas are understood, not just memorised.</p>
+    <p class="desc pt">Uma disciplina de graduação em doze unidades, feita para que os estudantes não apenas leiam sobre estratégia, mas <b>brinquem com ela</b>. Cada unidade junta um capítulo do livro a slides de aula cheios de visualizações que você mexe, jogos feitos na sala e previsões que você testa, para que as ideias sejam compreendidas, e não só memorizadas.</p>
+    <p class="question"><span class="en">Why do some firms persistently outperform others, and what, if anything, can managers do about it?<small>The question the whole course is built around. Every unit answers part of it.</small></span><span class="pt">Por que algumas empresas têm desempenho superior de forma persistente, e o que, se é que algo, os gestores podem fazer a respeito?<small>A pergunta em torno da qual a disciplina inteira é construída. Cada unidade responde a uma parte dela.</small></span></p>
+    <div class="doors">
+      <a href="book/"><span class="en">Read the textbook</span><span class="pt">Ler o livro</span></a>
+      <a href="slides/"><span class="en">Play with the slides</span><span class="pt">Experimentar os slides</span></a>
+      <a class="plain" href="#contents"><span class="en">See what the course covers</span><span class="pt">Ver o que a disciplina cobre</span></a>
+    </div>
+    <p class="muted pt" style="margin-top:1.6rem;font-size:.9em">O livro e os slides estão, por enquanto, em inglês. A edição em português está em preparação.</p>
+  </section>
+
+  <section id="interactive">
+    <h2><span class="en">Why "interactive"?</span><span class="pt">Por que "interativo"?</span></h2>
+    <p class="why-lead en">Most textbooks come with slides that repeat the book in bullet points. Here the slides do something the page cannot: they let you <em>change an assumption and watch what happens</em>. Move the size of a plant and see when a small brewery can no longer survive. Raise a customer's willingness to pay and see who ends up with the extra value. Trade in a market run in the classroom and discover, from your own results, why some players capture more than others. The goal is the moment of <em>"ah, so that is how it works"</em>: an intuition you built yourself, which the chapter then puts into words and evidence.</p>
+    <p class="why-lead pt">A maioria dos livros vem com slides que repetem o livro em tópicos. Aqui os slides fazem algo que a página não consegue: deixam você <em>mudar uma premissa e ver o que acontece</em>. Mude o tamanho de uma fábrica e veja quando uma cervejaria pequena deixa de sobreviver. Aumente a disposição a pagar de um cliente e veja quem fica com o valor extra. Negocie num mercado montado na sala e descubra, pelos seus próprios resultados, por que alguns ficam com mais do que outros. O objetivo é o momento do <em>"ah, então é assim que funciona"</em>: uma intuição que você mesmo construiu e que o capítulo depois coloca em palavras e evidências.</p>
+    <div class="loop en"><span class="step">Predict<small>before any theory</small></span><span class="arrow">→</span><span class="step">Play<small>move it, run it, argue it</small></span><span class="arrow">→</span><span class="step">Understand<small>the "ah, that's why" moment</small></span><span class="arrow">→</span><span class="step">Read<small>the argument and its evidence</small></span></div>
+    <div class="loop pt"><span class="step">Prever<small>antes de qualquer teoria</small></span><span class="arrow">→</span><span class="step">Experimentar<small>mexer, jogar, discutir</small></span><span class="arrow">→</span><span class="step">Entender<small>o momento do "ah, é por isso"</small></span><span class="arrow">→</span><span class="step">Ler<small>o argumento e as evidências</small></span></div>
+    <ul class="plays en">
+      <li><span class="u">Unit 1</span><b>Rank farm plots by cost and let the price settle</b>: the rents that the best land keeps earning are the oldest story of lasting advantage.</li>
+      <li><span class="u">Unit 2</span><b>Grow a cube and compare its surface with its volume.</b> Surface grows more slowly than volume: that is why refineries and breweries are huge. Then fill a market with plants of efficient size and see how many fit, and where a newcomer is left.</li>
+      <li><span class="u">Unit 2</span><b>Walk down the learning curve one doubling at a time</b>, and see why learning is not the same thing as scale.</li>
+      <li><span class="u">Unit 3</span><b>Pull the four points of a value stick</b> (willingness to pay, price, cost, supplier's minimum) and watch value being created, captured or simply moved from one party to another.</li>
+      <li><span class="u">Unit 3</span><b>Play the market game:</b> three rounds of trading in the room, then the results on screen. The rule that "you can only take what would be lost without you" stops being abstract.</li>
+    </ul>
+    <ul class="plays pt">
+      <li><span class="u">Unidade 1</span><b>Ordene terrenos por custo e deixe o preço se formar</b>: a renda que a terra melhor continua ganhando é a história mais antiga de vantagem duradoura.</li>
+      <li><span class="u">Unidade 2</span><b>Faça um cubo crescer e compare a superfície com o volume.</b> A superfície cresce mais devagar que o volume: é por isso que refinarias e cervejarias são enormes. Depois encha um mercado com fábricas de tamanho eficiente e veja quantas cabem, e onde fica quem entra.</li>
+      <li><span class="u">Unidade 2</span><b>Desça a curva de aprendizagem, uma duplicação de cada vez</b>, e veja por que aprender não é o mesmo que ganhar escala.</li>
+      <li><span class="u">Unidade 3</span><b>Puxe os quatro pontos de um bastão de valor</b> (disposição a pagar, preço, custo, mínimo do fornecedor) e veja o valor sendo criado, capturado ou apenas transferido de um lado para outro.</li>
+      <li><span class="u">Unidade 3</span><b>Jogue o jogo do mercado:</b> três rodadas de negociação na sala e, depois, os resultados na tela. A regra de que "só se leva o que se perderia sem você" deixa de ser abstrata.</li>
+    </ul>
+    <div class="contrast en">
+      <div><h3>A textbook with slides</h3><p>The slides summarise the chapter. Students listen, copy and memorise the conclusions.</p></div>
+      <div class="ours"><h3>This interactive textbook</h3><p>The slides are where the concepts are explored: predicted, played with and argued over. The chapter is where they are explained in full, with sources, cases and practice. Each links to the other, section by section.</p></div>
+    </div>
+    <div class="contrast pt">
+      <div><h3>Um livro com slides</h3><p>Os slides resumem o capítulo. Os estudantes ouvem, copiam e decoram as conclusões.</p></div>
+      <div class="ours"><h3>Este livro-texto interativo</h3><p>Os slides são onde os conceitos são explorados: previstos, manipulados e discutidos. O capítulo é onde eles são explicados por inteiro, com fontes, casos e prática. Um aponta para o outro, seção por seção.</p></div>
+    </div>
+    <p class="wip en">This is a work in progress, refined in real classes. The chapters come first; the slides for each unit are built and tuned slowly, as they are tried with students, because an interactive only earns its place when it produces understanding in a real room.</p>
+    <p class="wip pt">Este é um trabalho em andamento, ajustado em aulas reais. Os capítulos vêm primeiro; os slides de cada unidade são construídos e afinados com calma, à medida que são testados com estudantes, porque uma visualização interativa só merece seu lugar quando produz entendimento numa sala de verdade.</p>
+  </section>
+  <section id="about">
+    <h2><span class="en">About this project</span><span class="pt">Sobre o projeto</span></h2>
+    <div class="about">
+      <div>
+        <p class="en">This course is a project of the <a href="https://ai-lab-mackenzie.github.io/" target="_blank" rel="noopener">Laboratory of AI + Strategy</a> at Mackenzie. It is written by Fellipe Martins for undergraduate students of strategic management, and it is open: anyone can read it, teach with it and adapt it.</p>
+        <p class="en">The English edition comes first; a Portuguese edition is in preparation. The chapters of all twelve units are written, and the slides of Units 1 to 3 are ready; the other slides are being written and tested in class.</p>
+        <p class="pt">Esta disciplina é um projeto do <a href="https://ai-lab-mackenzie.github.io/" target="_blank" rel="noopener">Laboratório de IA + Estratégia</a> do Mackenzie. É escrita por Fellipe Martins para estudantes de graduação em gestão estratégica, e é aberta: qualquer pessoa pode ler, usar em aula e adaptar.</p>
+        <p class="pt">A edição em inglês vem primeiro; a edição em português está em preparação. Os capítulos das doze unidades estão escritos, e os slides das unidades 1 a 3 estão prontos; os demais slides estão sendo escritos e testados em aula.</p>
       </div>
-      <svg viewBox="0 0 340 220" role="img" aria-label="A book page and a slide, joined by links in both directions, section by section">
-        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a6512"/></marker></defs>
-        <!-- book page -->
-        <rect x="10" y="14" width="118" height="192" rx="4" fill="#fff" stroke="#d9cfbc"/>
-        <rect x="24" y="30" width="70" height="8" rx="2" fill="#7d5009"/>
-        <g fill="#d9cfbc"><rect x="24" y="48" width="90" height="4"/><rect x="24" y="57" width="84" height="4"/><rect x="24" y="66" width="90" height="4"/>
-        <rect x="24" y="100" width="90" height="4"/><rect x="24" y="109" width="78" height="4"/><rect x="24" y="118" width="90" height="4"/>
-        <rect x="24" y="152" width="90" height="4"/><rect x="24" y="161" width="70" height="4"/><rect x="24" y="170" width="86" height="4"/></g>
-        <g fill="#9a6512"><rect x="24" y="86" width="50" height="6" rx="1"/><rect x="24" y="138" width="56" height="6" rx="1"/></g>
-        <!-- slide -->
-        <rect x="212" y="14" width="118" height="192" rx="4" fill="#fbf7ee" stroke="#d9cfbc"/>
-        <rect x="222" y="26" width="98" height="52" rx="3" fill="#fff" stroke="#e6dcc8"/>
-        <rect x="230" y="36" width="54" height="7" rx="2" fill="#7d5009"/><rect x="230" y="50" width="78" height="4" fill="#d9cfbc"/><circle cx="300" cy="66" r="5" fill="#d4a03a"/>
-        <rect x="222" y="84" width="98" height="52" rx="3" fill="#fff" stroke="#e6dcc8"/>
-        <rect x="230" y="94" width="60" height="7" rx="2" fill="#7d5009"/><rect x="230" y="110" width="40" height="16" rx="8" fill="#f1e3c4" stroke="#9a6512"/>
-        <rect x="222" y="142" width="98" height="52" rx="3" fill="#fff" stroke="#e6dcc8"/>
-        <rect x="230" y="152" width="50" height="7" rx="2" fill="#7d5009"/><path d="M232 186 L252 172 L270 178 L300 160" stroke="#6e6c2c" stroke-width="2.5" fill="none"/>
-        <!-- links -->
-        <g stroke="#9a6512" stroke-width="1.6" fill="none">
-          <path d="M80 89 C150 89 160 52 220 52" marker-end="url(#ah)" marker-start="url(#ah)"/>
-          <path d="M84 141 C150 141 160 112 220 112" marker-end="url(#ah)" marker-start="url(#ah)"/>
-        </g>
-        <text x="170" y="214" text-anchor="middle" font-size="12" fill="#7a6e5e">🔗 linked both ways</text>
-        <text x="69" y="12" text-anchor="middle" font-size="11" fill="#7a6e5e">chapter</text>
-        <text x="271" y="12" text-anchor="middle" font-size="11" fill="#7a6e5e">slidebook</text>
-      </svg>
-      <div class="fmt">
-        <h3>The slidebook</h3>
-        <p>The class itself, projected and on your own device.</p>
-        <ul>
-          <li>Think alone, then in pairs</li>
-          <li>Visuals you can move: "what if…?"</li>
-          <li>One face-to-face activity per unit</li>
-          <li>Practice questions, explained</li>
-        </ul>
+      <div class="cite">
+        <h3><span class="en">How to cite</span><span class="pt">Como citar</span></h3>
+        <p>Martins, F. (2026). <i>Strategic management: An interactive textbook</i>. Laboratory of AI + Strategy, Mackenzie. https://fellipemartins.github.io/interactive-strategic-management-textbook/</p>
+        <p class="muted" style="margin-top:.7rem"><span class="en">Text licensed</span><span class="pt">Texto sob a licença</span> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
       </div>
     </div>
-    <p class="same">Each section of a chapter has a 🔗 link to the slides that cover it, and each slide has a 🔗 link back to its section. You can start from either and never lose your place.</p>
+  </section>
+
+  <section id="dual">
+    <h2><span class="en">How the chapter and the slides work together</span><span class="pt">Como o capítulo e os slides funcionam juntos</span></h2>
+    <div class="figure">
+      <svg viewBox="0 0 1000 420" role="img" aria-label="A textbook chapter and the class slides side by side; each section of the chapter is linked to its slides, and each slide back to its section.">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9a6512"/></marker></defs>
+        <g font-family="Iowan Old Style, Palatino, Georgia, serif">
+        <text x="190" y="30" text-anchor="middle" font-size="22" fill="#7d5009" font-weight="bold"><tspan class="en">The textbook chapter</tspan><tspan class="pt">O capítulo do livro</tspan></text>
+        <rect x="40" y="48" width="300" height="352" rx="6" fill="#fff" stroke="#d9cfbc" stroke-width="1.5"/>
+        <rect x="64" y="72" width="170" height="14" rx="3" fill="#7d5009"/>
+        <g fill="#e2d8c4"><rect x="64" y="100" width="250" height="7"/><rect x="64" y="114" width="236" height="7"/><rect x="64" y="128" width="250" height="7"/></g>
+        <text x="64" y="172" font-size="18" fill="#9a6512" font-weight="bold">1.1 <tspan class="en">A section</tspan><tspan class="pt">Uma seção</tspan></text>
+        <g fill="#e2d8c4"><rect x="64" y="184" width="250" height="7"/><rect x="64" y="198" width="220" height="7"/><rect x="64" y="212" width="250" height="7"/><rect x="64" y="226" width="200" height="7"/></g>
+        <text x="64" y="272" font-size="18" fill="#9a6512" font-weight="bold">1.2 <tspan class="en">The next section</tspan><tspan class="pt">A seção seguinte</tspan></text>
+        <g fill="#e2d8c4"><rect x="64" y="284" width="250" height="7"/><rect x="64" y="298" width="236" height="7"/><rect x="64" y="312" width="250" height="7"/></g>
+        <rect x="64" y="334" width="250" height="44" rx="4" fill="#efe6d0"/>
+        <text x="78" y="362" font-size="16" fill="#4a4136"><tspan class="en">Case · Go deeper · Questions</tspan><tspan class="pt">Caso · Aprofunde · Questões</tspan></text>
+        <text x="810" y="30" text-anchor="middle" font-size="22" fill="#7d5009" font-weight="bold"><tspan class="en">The class slides</tspan><tspan class="pt">Os slides da aula</tspan></text>
+        <rect x="660" y="48" width="300" height="100" rx="6" fill="#fff" stroke="#d9cfbc" stroke-width="1.5"/>
+        <text x="680" y="82" font-size="18" fill="#7d5009" font-weight="bold"><tspan class="en">Think first</tspan><tspan class="pt">Pense primeiro</tspan></text>
+        <text x="680" y="110" font-size="15" fill="#4a4136"><tspan class="en">alone, then in pairs</tspan><tspan class="pt">sozinho, depois em duplas</tspan></text>
+        <rect x="860" y="96" width="76" height="28" rx="14" fill="#f1e3c4" stroke="#9a6512"/><text x="898" y="115" text-anchor="middle" font-size="13" fill="#7d5009">3 min</text>
+        <rect x="660" y="174" width="300" height="100" rx="6" fill="#fff" stroke="#d9cfbc" stroke-width="1.5"/>
+        <text x="680" y="208" font-size="18" fill="#7d5009" font-weight="bold"><tspan class="en">Try it: what if…?</tspan><tspan class="pt">Experimente: e se…?</tspan></text>
+        <line x1="682" y1="246" x2="800" y2="246" stroke="#d9cfbc" stroke-width="4" stroke-linecap="round"/><circle cx="748" cy="246" r="9" fill="#9a6512"/>
+        <path d="M830 258 L862 236 L890 244 L934 214" stroke="#6e6c2c" stroke-width="3.5" fill="none"/>
+        <rect x="660" y="300" width="300" height="100" rx="6" fill="#fff" stroke="#d9cfbc" stroke-width="1.5"/>
+        <text x="680" y="334" font-size="18" fill="#7d5009" font-weight="bold"><tspan class="en">Check: A to E</tspan><tspan class="pt">Verifique: A a E</tspan></text>
+        <g font-size="14" fill="#4a4136"><rect x="680" y="352" width="34" height="30" rx="4" fill="#efe6d0"/><text x="697" y="372" text-anchor="middle">A</text><rect x="722" y="352" width="34" height="30" rx="4" fill="#efe6d0"/><text x="739" y="372" text-anchor="middle">B</text><rect x="764" y="352" width="34" height="30" rx="4" fill="#d4a03a"/><text x="781" y="372" text-anchor="middle">C</text><rect x="806" y="352" width="34" height="30" rx="4" fill="#efe6d0"/><text x="823" y="372" text-anchor="middle">D</text><rect x="848" y="352" width="34" height="30" rx="4" fill="#efe6d0"/><text x="865" y="372" text-anchor="middle">E</text></g>
+        <g stroke="#9a6512" stroke-width="2.4" fill="none">
+          <path d="M318 166 C480 166 500 98 652 98" marker-start="url(#ah)" marker-end="url(#ah)"/>
+          <path d="M318 166 C480 166 500 224 652 224" marker-start="url(#ah)" marker-end="url(#ah)"/>
+          <path d="M318 266 C480 266 500 350 652 350" marker-start="url(#ah)" marker-end="url(#ah)"/>
+        </g>
+        <rect x="365" y="196" width="270" height="36" rx="18" fill="#fbf7ee" stroke="#9a6512"/>
+        <text x="500" y="220" text-anchor="middle" font-size="17" fill="#7d5009">🔗 <tspan class="en">linked both ways</tspan><tspan class="pt">ligados nos dois sentidos</tspan></text>
+        </g>
+      </svg>
+    </div>
+    <div class="two">
+      <div>
+        <h3><span class="en">The textbook</span><span class="pt">O livro</span></h3>
+        <p class="en">What you read before and after class, and come back to.</p>
+        <p class="pt">O que você lê antes e depois da aula, e ao qual volta sempre.</p>
+        <ul class="en"><li>The full argument, with its sources</li><li>Cases, figures and worked numbers</li><li>"Go deeper" boxes for those who want more</li><li>A review page with practice questions</li></ul>
+        <ul class="pt"><li>O argumento completo, com as fontes</li><li>Casos, figuras e contas resolvidas</li><li>Quadros "Aprofunde" para quem quer ir além</li><li>Uma página de revisão com questões</li></ul>
+      </div>
+      <div>
+        <h3>Slides</h3>
+        <p class="en">The class itself: projected in the room, and open on your own device if you like.</p>
+        <p class="pt">A própria aula: projetada na sala, e aberta no seu dispositivo, se você quiser.</p>
+        <ul class="en"><li>Think alone, then discuss in pairs</li><li>Visuals you can move to ask "what if…?"</li><li>One face-to-face activity per unit</li><li>Practice questions, with every option explained</li></ul>
+        <ul class="pt"><li>Pense sozinho, depois discuta em duplas</li><li>Visualizações que você mexe para perguntar "e se…?"</li><li>Uma atividade presencial por unidade</li><li>Questões de prática, com cada alternativa explicada</li></ul>
+      </div>
+    </div>
+    <p class="closing en">Each section of a chapter has a 🔗 link to the slides that cover it, and each slide has a 🔗 link back to its section. You can start from either and never lose your place.</p>
+    <p class="closing pt">Cada seção de um capítulo tem um 🔗 link para os slides que a cobrem, e cada slide tem um 🔗 link de volta para a sua seção. Dá para começar por qualquer um dos dois sem se perder.</p>
   </section>
 
   <section id="contents">
-    <p class="eyebrow">What the course covers</p>
-    <h2>Twelve units, five steps</h2>
-    <p class="lead" style="font-size:1em">Each unit opens with a puzzle: a question that the obvious answer gets wrong. Units still being written are greyed out.</p>
-    <div id="arcs"><p class="muted">The list of units needs JavaScript. Open <a href="book/">the textbook</a> or <a href="slides/">the slidebooks</a> directly.</p></div>
+    <h2><span class="en">What the course covers</span><span class="pt">O que a disciplina cobre</span></h2>
+    <p class="en">Twelve units in five groups, with an introduction before them and, after them, a guide to what comes next. The course starts with the foundations: what strategy is, where cost advantages come from, and who gets the value a firm creates. It then looks at industries and rivals, at how decisions are really made, at advantage inside a single business, and finally at the scope and growth of the whole firm. Each unit opens with a puzzle, a question the obvious answer gets wrong.</p>
+    <p class="pt">Doze unidades em cinco blocos, com uma introdução antes delas e, depois, um guia do que vem a seguir. A disciplina começa pelos fundamentos: o que é estratégia, de onde vêm as vantagens de custo e quem fica com o valor que a empresa cria. Depois trata dos setores e dos rivais, de como as decisões são de fato tomadas, da vantagem dentro de um negócio e, por fim, do escopo e do crescimento da empresa como um todo. Cada unidade abre com um enigma, uma pergunta que a resposta óbvia erra.</p>
+    <div id="arcs"><p class="muted"><span class="en">The list of units needs JavaScript. Open</span><span class="pt">A lista de unidades precisa de JavaScript. Abra</span> <a href="book/">book/</a> · <a href="slides/">slides/</a>.</p></div>
   </section>
 
   <section id="inside">
-    <p class="eyebrow">Inside a unit</p>
-    <h2>What every chapter and class has</h2>
-    <div class="layers">
-      <p><b>A puzzle.</b> Every unit starts with a question and a prediction you make before any theory.</p>
-      <p><b>Core.</b> The ideas you need for class and the exams, in plain words first, then the precise term.</p>
-      <p><b>Cases and Brazil lens.</b> Brazilian firms and institutions by default, global classics when they teach better.</p>
-      <p><b>Go deeper.</b> Optional: the original papers, the debates, the formal logic.</p>
-      <p><b>Tools with their limits.</b> Every framework comes with where it breaks and who criticised it.</p>
-      <p><b>Practice.</b> Ten questions in the ENADE format per unit, with the reason each wrong option is wrong.</p>
+    <h2><span class="en">What every chapter and class has</span><span class="pt">O que todo capítulo e toda aula têm</span></h2>
+    <div class="layers en">
+      <p><b>A puzzle</b>Every unit starts with a question, and a prediction you make before any theory.</p>
+      <p><b>Core</b>The ideas you need for class and the exams, in plain words first, then the precise term.</p>
+      <p><b>Cases and Brazil lens</b>Brazilian firms and institutions by default, global classics when they teach better.</p>
+      <p><b>Go deeper</b>Optional: the original papers, the debates, the formal logic.</p>
+      <p><b>Tools with their limits</b>Every framework comes with where it breaks and who criticised it.</p>
+      <p><b>Practice</b>Ten questions in the ENADE format per unit, with the reason each wrong option is wrong.</p>
+    </div>
+    <div class="layers pt">
+      <p><b>Um enigma</b>Toda unidade começa com uma pergunta, e com uma previsão que você faz antes de qualquer teoria.</p>
+      <p><b>Essencial</b>As ideias necessárias para a aula e as provas, primeiro em palavras simples, depois o termo preciso.</p>
+      <p><b>Casos e Olhar Brasil</b>Empresas e instituições brasileiras por padrão; clássicos globais quando ensinam melhor.</p>
+      <p><b>Aprofunde</b>Opcional: os artigos originais, os debates, a lógica formal.</p>
+      <p><b>Ferramentas e seus limites</b>Todo modelo vem com os pontos em que falha e quem o criticou.</p>
+      <p><b>Prática</b>Dez questões no formato do ENADE por unidade, com o motivo de cada alternativa errada estar errada.</p>
     </div>
   </section>
 
   <section id="use">
-    <p class="eyebrow">How to use it</p>
-    <h2>For students, and for instructors</h2>
+    <h2><span class="en">How to use it</span><span class="pt">Como usar</span></h2>
     <div class="use">
       <div>
-        <h3>Students</h3>
-        <ol>
+        <h3><span class="en">Students</span><span class="pt">Estudantes</span></h3>
+        <ol class="en">
           <li>Before class, read the chapter's opening page: it sets out the puzzle.</li>
-          <li>In class, follow the slidebook on your device if you like. Your answers stay on your device.</li>
-          <li>After class, read the sections the slidebook links to, then do the practice questions on the review page.</li>
+          <li>In class, follow the slides on your device if you like. Your answers stay on your device.</li>
+          <li>After class, read the sections the slides link to, then do the practice questions on the review page.</li>
+        </ol>
+        <ol class="pt">
+          <li>Antes da aula, leia a página de abertura do capítulo: ela apresenta o enigma.</li>
+          <li>Na aula, acompanhe os slides no seu dispositivo, se quiser. Suas respostas ficam só no seu dispositivo.</li>
+          <li>Depois da aula, leia as seções para as quais os slides apontam e faça as questões da página de revisão.</li>
         </ol>
       </div>
       <div>
-        <h3>Instructors</h3>
-        <ol>
-          <li>Project the slidebook. The ☰ Index jumps to any part; the timers run the think and pair moments.</li>
+        <h3><span class="en">Instructors</span><span class="pt">Professores</span></h3>
+        <ol class="en">
+          <li>Project the slides. The ☰ Index jumps to any part; the timers run the think and pair moments.</li>
           <li>Each unit's activity runs face to face, with no screens, and has a guide with its rounds and debrief.</li>
           <li>The Σ button on an interactive shows its calculations, ready for the board.</li>
+        </ol>
+        <ol class="pt">
+          <li>Projete os slides. O ☰ Índice leva a qualquer parte; os cronômetros marcam os momentos de pensar e de discutir em duplas.</li>
+          <li>A atividade de cada unidade é presencial, sem telas, e tem um guia com as rodadas e o fechamento.</li>
+          <li>O botão Σ de cada visualização mostra as contas, prontas para o quadro.</li>
         </ol>
       </div>
     </div>
   </section>
 
 </main>
-<footer class="home-foot">
-  English edition. A Portuguese edition is in preparation. Text licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/fellipemartins/interactive-strategic-management-textbook">Source on GitHub</a>
+<footer class="foot">
+  <span class="en">A project of the</span><span class="pt">Um projeto do</span> <a href="https://ai-lab-mackenzie.github.io/" target="_blank" rel="noopener"><span class="en">Laboratory of AI + Strategy</span><span class="pt">Laboratório de IA + Estratégia</span></a> · <span class="en">Text licensed</span><span class="pt">Texto sob a licença</span> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
 </footer>
 <script>
   (function () {
+
     var box = document.getElementById("arcs");
     if (!window.fetch || location.protocol === "file:") return;
+    function both(en, pt) { return '<span class="en">' + en + '</span><span class="pt">' + (pt || en) + "</span>"; }
     fetch("units.json").then(function (r) { return r.json(); }).then(function (d) {
       var byN = {};
       d.units.forEach(function (u) { byN[u.n] = u; });
-      box.innerHTML = d.arcs.map(function (a) {
+      function extra(x) {
+        if (!x) return "";
+        return '<div class="arc"><div class="arc-head"><h3>' + both(x.name, x.name_pt) + "</h3><span>" + both(x.blurb, x.blurb_pt) + "</span></div>" +
+          '<ol class="units">' + x.items.map(function (i) {
+            return '<li><span class="num">' + i.mark + '</span><span class="t">' + both(i.title, i.title_pt) + "</span>" +
+              '<div class="links"><a href="' + i.href + '">' + both(i.link, i.link_pt) + '</a></div><span class="pz">' + both(i.text, i.text_pt) + "</span></li>";
+          }).join("") + "</ol></div>";
+      }
+      box.innerHTML = extra(d.before) + d.arcs.map(function (a) {
         var first = a.units[0], last = a.units[a.units.length - 1];
-        return '<div class="arc"><div class="arc-head"><h3>' + a.name + '</h3><span>Unit' + (first === last ? " " + first : "s " + first + "–" + last) + " · " + a.blurb + "</span></div>" +
+        var range = first === last ? both("Unit " + first, "Unidade " + first) : both("Units " + first + "–" + last, "Unidades " + first + "–" + last);
+        return '<div class="arc"><div class="arc-head"><h3>' + both(a.name, a.name_pt) + "</h3><span>" + range + " · " + both(a.blurb, a.blurb_pt) + "</span></div>" +
           '<ol class="units">' + a.units.map(function (n) {
             var u = byN[n], nn = (n < 10 ? "0" : "") + n, links = [];
-            if (u.book) links.push('<a class="ln" href="book/en/unit-' + nn + '/">Chapter</a>');
-            if (u.slides) links.push('<a class="ln" href="slides/unit-' + nn + '/">Slidebook</a>');
-            if (!links.length) links.push("<span>In preparation</span>");
-            return '<li' + (u.book || u.slides ? "" : ' class="soon"') + '><span class="num">' + n + '</span><span class="t">' + u.title +
-              (u.ai ? '<span class="ai" title="One of the two classes that use AI">AI class</span>' : "") + "</span>" +
-              '<div class="links">' + links.join("") + '</div><span class="pz">' + u.puzzle + "</span></li>";
+            if (u.book) links.push('<a href="book/en/unit-' + nn + '/">' + both("Chapter", "Capítulo") + "</a>");
+            if (u.slides) links.push('<a href="slides/unit-' + nn + '/">Slides</a>');
+            if (!links.length) links.push("<span>" + both("In preparation", "Em preparação") + "</span>");
+            return "<li" + (u.book || u.slides ? "" : ' class="soon"') + '><span class="num">' + n + '</span><span class="t">' + both(u.title, u.title_pt) +
+              (u.ai ? '<span class="ai">' + both("AI class", "Aula com IA") + "</span>" : "") + "</span>" +
+              '<div class="links">' + links.join("") + '</div><span class="pz">' + both(u.puzzle, u.puzzle_pt) + "</span></li>";
           }).join("") + "</ol></div>";
-      }).join("");
+      }).join("") + extra(d.after);
     }).catch(function () {});
   })();
 </script>

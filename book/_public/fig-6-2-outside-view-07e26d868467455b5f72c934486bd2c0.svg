@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="800" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <rect x="141.2" y="310.0" width="45.2" height="50.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="190.5" y="247.5" width="45.2" height="112.5" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="239.7" y="185.0" width="45.2" height="175.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="288.9" y="122.5" width="45.2" height="237.5" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="338.2" y="97.5" width="45.2" height="262.5" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="387.4" y="160.0" width="45.2" height="200.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="436.6" y="222.5" width="45.2" height="137.5" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="485.8" y="260.0" width="45.2" height="100.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="535.1" y="297.5" width="45.2" height="62.5" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="584.3" y="322.5" width="45.2" height="37.5" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <rect x="633.5" y="335.0" width="45.2" height="25.0" rx="0" fill="#efdfbd" stroke="#9a6512" stroke-width="1"/>
+  <line x1="90.0" y1="360.0" x2="730.0" y2="360.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="360.0" x2="90.0" y2="360.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="364.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >0</text>
+  <line x1="90.0" y1="297.5" x2="730.0" y2="297.5" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="297.5" x2="90.0" y2="297.5" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="301.5" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >5</text>
+  <line x1="90.0" y1="235.0" x2="730.0" y2="235.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="235.0" x2="90.0" y2="235.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="239.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >10</text>
+  <line x1="90.0" y1="172.5" x2="730.0" y2="172.5" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="172.5" x2="90.0" y2="172.5" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="176.5" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >15</text>
+  <line x1="90.0" y1="110.0" x2="730.0" y2="110.0" stroke="#efe7d6" stroke-width="1"/>
+  <line x1="85.0" y1="110.0" x2="90.0" y2="110.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="81.0" y="114.0" font-size="12" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="normal" >20</text>
+  <line x1="90.0" y1="360.0" x2="90.0" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="90.0" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >−20</text>
+  <line x1="139.2" y1="360.0" x2="139.2" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="139.2" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >−10</text>
+  <line x1="188.5" y1="360.0" x2="188.5" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="188.5" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >0</text>
+  <line x1="237.7" y1="360.0" x2="237.7" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="237.7" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+10</text>
+  <line x1="286.9" y1="360.0" x2="286.9" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="286.9" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+20</text>
+  <line x1="336.2" y1="360.0" x2="336.2" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="336.2" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+30</text>
+  <line x1="385.4" y1="360.0" x2="385.4" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="385.4" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+40</text>
+  <line x1="434.6" y1="360.0" x2="434.6" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="434.6" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+50</text>
+  <line x1="483.8" y1="360.0" x2="483.8" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="483.8" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+60</text>
+  <line x1="533.1" y1="360.0" x2="533.1" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="533.1" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+70</text>
+  <line x1="582.3" y1="360.0" x2="582.3" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="582.3" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+80</text>
+  <line x1="631.5" y1="360.0" x2="631.5" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="631.5" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+90</text>
+  <line x1="680.8" y1="360.0" x2="680.8" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="680.8" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+100</text>
+  <line x1="730.0" y1="360.0" x2="730.0" y2="365.0" stroke="#2b2620" stroke-width="1"/>
+  <text x="730.0" y="380.0" font-size="12" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="normal" >+110</text>
+  <line x1="90.0" y1="360.0" x2="740.0" y2="360.0" stroke="#2b2620" stroke-width="1.5"/>
+  <line x1="90.0" y1="360.0" x2="90.0" y2="50.0" stroke="#2b2620" stroke-width="1.5"/>
+  <text x="410.0" y="404.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Cost overrun in similar past projects (%)</text>
+  <text x="38.0" y="210.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" transform="rotate(-90 38.0 210.0)">Number of projects</text>
+  <line x1="188.5" y1="360.0" x2="188.5" y2="60.0" stroke="#b8573a" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="182.5" y="52.0" font-size="14" fill="#b8573a" text-anchor="end" font-weight="bold" font-style="normal" >inside view: our plan, 0%</text>
+  <line x1="360.8" y1="360.0" x2="360.8" y2="60.0" stroke="#7d5009" stroke-width="3"/>
+  <text x="368.8" y="52.0" font-size="14" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >outside view: median +35%</text>
+  <line x1="193.4" y1="78.8" x2="353.4" y2="78.8" stroke="#2b2620" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="513.4" y="122.5" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >start from the reference class,</text>
+  <text x="513.4" y="139.5" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >then adjust for real differences</text>
+</svg>

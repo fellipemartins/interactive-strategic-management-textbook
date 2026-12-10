@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="880" height="600" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="140.0" y1="290.0" x2="760.0" y2="290.0" stroke="#a89c88" stroke-width="1.5"/>
+  <line x1="440.0" y1="560.0" x2="440.0" y2="30.0" stroke="#a89c88" stroke-width="1.5"/>
+  <text x="760.0" y="312.0" font-size="13" fill="#7a6e5e" text-anchor="end" font-weight="normal" font-style="italic" >high</text>
+  <text x="140.0" y="312.0" font-size="13" fill="#7a6e5e" text-anchor="start" font-weight="normal" font-style="italic" >low</text>
+  <text x="760.0" y="334.0" font-size="15" fill="#2b2620" text-anchor="end" font-weight="normal" font-style="normal" >Perceived price</text>
+  <text x="450.0" y="40.0" font-size="15" fill="#2b2620" text-anchor="start" font-weight="normal" font-style="normal" >Perceived use value</text>
+  <path d="M 440 290 L 655 290 A 215 215 0 0 1 440 505 Z" fill="#f3d9cf" fill-opacity="0.55" stroke="none"/>
+  <text x="536.0" y="334.0" font-size="14" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="italic" >likely failure</text>
+  <line x1="440.0" y1="290.0" x2="316.3" y2="413.7" stroke="#7d5009" stroke-width="3" marker-end="url(#ahu)"/>
+  <text x="295.0" y="431.0" font-size="14.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >1. Low price,</text>
+  <text x="295.0" y="448.5" font-size="14.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >low value</text>
+  <line x1="440.0" y1="290.0" x2="265.0" y2="290.0" stroke="#7d5009" stroke-width="3" marker-end="url(#ahu)"/>
+  <text x="251.0" y="260.8" font-size="14.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >2. Low price</text>
+  <line x1="440.0" y1="290.0" x2="316.3" y2="166.3" stroke="#7d5009" stroke-width="3" marker-end="url(#ahu)"/>
+  <text x="295.0" y="149.9" font-size="14.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >3. Hybrid</text>
+  <line x1="440.0" y1="290.0" x2="440.0" y2="115.0" stroke="#7d5009" stroke-width="3" marker-end="url(#ahu)"/>
+  <text x="440.0" y="89.8" font-size="14.5" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >4. Differentiation</text>
+  <line x1="440.0" y1="290.0" x2="563.7" y2="166.3" stroke="#7d5009" stroke-width="3" marker-end="url(#ahu)"/>
+  <text x="585.0" y="141.1" font-size="14.5" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >5. Focused</text>
+  <text x="585.0" y="158.6" font-size="14.5" fill="#7d5009" text-anchor="start" font-weight="bold" font-style="normal" >differentiation</text>
+  <line x1="440.0" y1="290.0" x2="615.0" y2="290.0" stroke="#b8573a" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#aht)"/>
+  <text x="629.0" y="252.1" font-size="14.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >6. Higher price,</text>
+  <text x="629.0" y="269.6" font-size="14.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >standard value</text>
+  <line x1="440.0" y1="290.0" x2="563.7" y2="413.7" stroke="#b8573a" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#aht)"/>
+  <text x="585.0" y="431.0" font-size="14.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >7. Higher price,</text>
+  <text x="585.0" y="448.5" font-size="14.5" fill="#b8573a" text-anchor="start" font-weight="bold" font-style="normal" >low value</text>
+  <line x1="440.0" y1="290.0" x2="440.0" y2="465.0" stroke="#b8573a" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#aht)"/>
+  <text x="440.0" y="491.1" font-size="14.5" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >8. Low value,</text>
+  <text x="440.0" y="508.6" font-size="14.5" fill="#b8573a" text-anchor="middle" font-weight="bold" font-style="normal" >standard price</text>
+  <circle cx="440.0" cy="290.0" r="7" fill="#2b2620" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="440.0" y="590.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Based on Faulkner and Bowman (1995) and Bowman (2006).</text>
+</svg>

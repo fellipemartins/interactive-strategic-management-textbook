@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1000" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <line x1="130.0" y1="80.0" x2="330.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="130.0" y1="80.0" x2="670.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="500.0" y1="62.0" x2="670.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="500.0" y1="62.0" x2="130.0" y2="80.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="870.0" y1="80.0" x2="670.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="870.0" y1="80.0" x2="880.0" y2="322.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="120.0" y1="300.0" x2="330.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="120.0" y1="300.0" x2="670.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="880.0" y1="322.0" x2="330.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="880.0" y1="322.0" x2="670.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="880.0" y1="322.0" x2="670.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="500.0" y1="322.0" x2="330.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="500.0" y1="322.0" x2="670.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="120.0" y1="425.0" x2="330.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="120.0" y1="425.0" x2="330.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="130.0" y1="565.0" x2="330.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="500.0" y1="585.0" x2="670.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="500.0" y1="585.0" x2="330.0" y2="205.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="870.0" y1="565.0" x2="670.0" y2="440.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="870.0" y1="565.0" x2="880.0" y2="322.0" stroke="#d4a03a" stroke-width="1.8"/>
+  <line x1="330.0" y1="205.0" x2="330.0" y2="440.0" stroke="#7d5009" stroke-width="3"/>
+  <line x1="670.0" y1="205.0" x2="670.0" y2="440.0" stroke="#7d5009" stroke-width="3"/>
+  <line x1="330.0" y1="440.0" x2="670.0" y2="440.0" stroke="#7d5009" stroke-width="3"/>
+  <line x1="330.0" y1="205.0" x2="670.0" y2="205.0" stroke="#7d5009" stroke-width="3"/>
+  <circle cx="330.0" cy="205.0" r="70" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="330.0" y="200.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Low</text>
+  <text x="330.0" y="220.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >monthly fee</text>
+  <circle cx="670.0" cy="205.0" r="70" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="670.0" y="200.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Self-</text>
+  <text x="670.0" y="220.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >service</text>
+  <circle cx="330.0" cy="440.0" r="70" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="330.0" y="435.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >High volume</text>
+  <text x="330.0" y="455.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >of members</text>
+  <circle cx="670.0" cy="440.0" r="70" fill="#7d5009" stroke="#ffffff" stroke-width="2"/>
+  <text x="670.0" y="435.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >Standard</text>
+  <text x="670.0" y="455.7" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal" >large gyms</text>
+  <rect x="38.0" y="53.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="130.0" y="76.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >No personal trainers</text>
+  <text x="130.0" y="92.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >included</text>
+  <rect x="408.0" y="35.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="500.0" y="58.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Workout plans</text>
+  <text x="500.0" y="74.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >in the app</text>
+  <rect x="778.0" y="53.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="870.0" y="76.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Entry by app</text>
+  <text x="870.0" y="92.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >and turnstile</text>
+  <rect x="28.0" y="273.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="120.0" y="296.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Automatic monthly</text>
+  <text x="120.0" y="312.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >card payment</text>
+  <rect x="788.0" y="295.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="880.0" y="318.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Few staff</text>
+  <text x="880.0" y="334.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >per gym</text>
+  <rect x="408.0" y="295.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="500.0" y="318.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Open long</text>
+  <text x="500.0" y="334.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >hours</text>
+  <rect x="28.0" y="398.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="120.0" y="421.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Extras sold</text>
+  <text x="120.0" y="437.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >separately</text>
+  <rect x="38.0" y="538.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="130.0" y="561.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Sites near</text>
+  <text x="130.0" y="577.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >public transport</text>
+  <rect x="408.0" y="558.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="500.0" y="581.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Equipment bought</text>
+  <text x="500.0" y="597.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >centrally in bulk</text>
+  <rect x="778.0" y="538.0" width="184.0" height="54.0" rx="27" fill="#ffffff" stroke="#9a6512" stroke-width="1.8"/>
+  <text x="870.0" y="561.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >Identical layouts</text>
+  <text x="870.0" y="577.7" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >in every gym</text>
+  <text x="500.0" y="630.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Large circles: strategic themes. Small shapes: activities. Illustrative.</text>
+</svg>

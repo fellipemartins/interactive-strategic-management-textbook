@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 520" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif">
+  <rect width="1090" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2620"/></marker>
+    <marker id="ahu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d5009"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6c2c"/></marker>
+    <marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b8573a"/></marker>
+  </defs>
+  <g transform="translate(90,0)">
+  <rect x="51.0" y="251.0" width="18.0" height="18.0" rx="2" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="60.0" y="290.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >decide</text>
+  <line x1="70.0" y1="250.0" x2="250.0" y2="120.0" stroke="#7d5009" stroke-width="2.5"/>
+  <text x="140.0" y="165.0" font-size="14.5" fill="#7d5009" text-anchor="end" font-weight="bold" font-style="normal" >Commit now: invest 100</text>
+  <circle cx="260" cy="115" r="9" fill="#9a6512" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="270.0" y1="115.0" x2="470.0" y2="50.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="370.0" y="74.5" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >high demand (40%)</text>
+  <text x="480.0" y="55.0" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >worth 220</text>
+  <line x1="270.0" y1="115.0" x2="470.0" y2="180.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="370.0" y="167.5" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >low demand (60%)</text>
+  <text x="480.0" y="185.0" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >worth 40</text>
+  <rect x="640.0" y="80.0" width="330.0" height="64.0" rx="10" fill="#efdfbd" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="805.0" y="106.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >0.4 × 220 + 0.6 × 40 − 100</text>
+  <text x="805.0" y="130.0" font-size="16" fill="#7d5009" text-anchor="middle" font-weight="bold" font-style="normal" >net value +12</text>
+  <line x1="70.0" y1="270.0" x2="250.0" y2="380.0" stroke="#6e6c2c" stroke-width="2.5"/>
+  <text x="150.0" y="345.0" font-size="14.5" fill="#6e6c2c" text-anchor="end" font-weight="bold" font-style="normal" >Stage: pilot costs 15</text>
+  <circle cx="260" cy="385" r="9" fill="#9a6512" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="270.0" y1="385.0" x2="400.0" y2="320.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="330.0" y="338.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >high (40%)</text>
+  <rect x="401.0" y="306.0" width="18.0" height="18.0" rx="2" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="420.0" y1="315.0" x2="520.0" y2="315.0" stroke="#6e6c2c" stroke-width="2.5"/>
+  <text x="470.0" y="304.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >invest 100</text>
+  <text x="530.0" y="320.0" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >worth 220</text>
+  <line x1="270.0" y1="385.0" x2="400.0" y2="455.0" stroke="#a89c88" stroke-width="2"/>
+  <text x="330.0" y="440.0" font-size="13" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >low (60%)</text>
+  <rect x="401.0" y="451.0" width="18.0" height="18.0" rx="2" fill="#7d5009" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="420.0" y1="460.0" x2="520.0" y2="460.0" stroke="#6e6c2c" stroke-width="2.5"/>
+  <text x="470.0" y="449.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >stop</text>
+  <text x="530.0" y="465.0" font-size="15" fill="#2b2620" text-anchor="start" font-weight="bold" font-style="normal" >recover 5</text>
+  <rect x="640.0" y="350.0" width="330.0" height="64.0" rx="10" fill="#eeedd8" stroke="#6e6c2c" stroke-width="1.5"/>
+  <text x="805.0" y="376.0" font-size="14" fill="#2b2620" text-anchor="middle" font-weight="normal" font-style="normal" >0.4 × (220 − 100) + 0.6 × 5 − 15</text>
+  <text x="805.0" y="400.0" font-size="16" fill="#6e6c2c" text-anchor="middle" font-weight="bold" font-style="normal" >net value +36</text>
+  <text x="805.0" y="440.0" font-size="13" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >worst case: −10 instead of −60</text>
+  </g>
+  <text x="545.0" y="508.0" font-size="12.5" fill="#7a6e5e" text-anchor="middle" font-weight="normal" font-style="italic" >Squares: decisions. Circles: uncertainty resolved. R$ million; discounting and the cost of delay ignored. Illustrative.</text>
+</svg>

@@ -339,3 +339,16 @@ dialog.sb-index::backdrop { background: rgba(43,38,32,.35); }
 @media (max-width: 760px) { .sides, .odd { grid-template-columns: 1fr; } .bignum { font-size: 3.6em; } .open-quote blockquote { font-size: 1.5em; } }
 .steps.build .step p { margin: .25rem 0; font-size: 1.08em; }
 .steps.build .step.current { background: #fff8e8; border-radius: 8px; }
+
+/* Phones: grids collapse to one column (some screens set their columns inline), wide tables scroll,
+   and nothing may widen the page, which would push the top bar's controls off screen. */
+@media (max-width: 640px) {
+  .cols-3, .cols-4, .bins, .split, .cols-2 { grid-template-columns: 1fr !important; }
+  table.data { display: block; max-width: 100%; overflow-x: auto; }
+}
+html, body { overflow-x: clip; }
+
+/* Pathway to research: a plain reading list, not cards */
+.research-list { padding-left: 1.4em; gap: .9rem; max-width: 62rem; }
+.research-list li { line-height: 1.45; }
+.research-list .tag { margin-left: .4em; }
