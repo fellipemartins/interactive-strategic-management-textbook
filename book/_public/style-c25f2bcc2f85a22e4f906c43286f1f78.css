@@ -152,3 +152,26 @@ article:has(.landing) .myst-fm-block-header + * , article:has(.landing) h1 + p {
 .landing .chapters li { margin: 0; padding: .85rem 0 .9rem; border-bottom: 1px solid #d9cfbc; }
 .landing .chapters li em { color: #4a4136; }
 .landing .draftnote { margin-top: 5rem; padding-top: 1.2rem; border-top: 1px solid #d9cfbc; font-size: .9rem; color: #7a6e5e; }
+
+/* ---------- Wider reading layout on large screens ----------
+   The theme centres a narrow column with wide empty margins. Here the outer margins shrink,
+   the sidebar sits further left, the text column is wider, and there is clear space
+   between the text and both the chapter index (left) and the page contents (right). */
+@media (min-width: 768px) { html { font-size: 17px; } }
+@media (min-width: 1280px) {
+  .article-grid, .xl\:article-grid {
+    grid-template-columns:
+      [screen-start] 0.25rem [screen-inset-start] minmax(0.5rem, 0.45fr)
+      [page-start] 0.5rem [page-inset-start] minmax(11rem, 17rem)
+      [body-outset-start] minmax(3rem, 7.5rem) [body-start gutter-left-start] 1rem
+      [body-inset-start] minmax(7ch, 11.5ch) [middle-start] minmax(7ch, 11.5ch) [gutter-left-end]
+      minmax(7ch, 11.5ch) minmax(7ch, 11.5ch) [gutter-right-start] minmax(7ch, 11.5ch) [middle-end]
+      minmax(7ch, 11.5ch) [body-inset-end] 1rem [body-end gutter-right-end] minmax(2.5rem, 7rem)
+      [body-outset-end] minmax(8rem, 16rem) [page-inset-end] 0.5rem
+      [page-end] minmax(0.5rem, 0.55fr) [screen-inset-end] 0.25rem [screen-end];
+  }
+  /* space between the chapter index and the text */
+  .myst-primary-sidebar-pointer { padding-right: 3rem; }
+  /* more space before the page contents on the right */
+  .myst-outline-section { margin-left: 4rem !important; }
+}
