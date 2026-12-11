@@ -23,6 +23,51 @@
     set: function (k, v) { try { localStorage.setItem(unitKey + k, JSON.stringify(v)); } catch (e) {} }
   };
 
+  /* ---------- Starting again ----------
+     Answers live only in this browser. A "Start again" button clears this unit's answers,
+     and they also clear on their own after IDLE ms without activity (one class session). */
+  var IDLE = 2.5 * 60 * 60 * 1000, seenKey = unitKey + "seen";
+  function answerKeys() {
+    var ks = [];
+    try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k && k.indexOf(unitKey) === 0) ks.push(k); } } catch (e) {}
+    return ks;
+  }
+  function clearAnswers() { answerKeys().forEach(function (k) { try { localStorage.removeItem(k); } catch (e) {} }); }
+  function startOver() {
+    clearAnswers();
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    window.scrollTo(0, 0);
+    location.reload();
+  }
+  function touch() { try { localStorage.setItem(seenKey, String(Date.now())); } catch (e) {} }
+  function stale() {
+    var t = 0; try { t = +localStorage.getItem(seenKey) || 0; } catch (e) {}
+    return t > 0 && Date.now() - t > IDLE;
+  }
+  function idleReset() {
+    if (stale()) clearAnswers();
+    touch();
+    var last = 0;
+    ["pointerdown", "keydown", "scroll", "input"].forEach(function (ev) {
+      window.addEventListener(ev, function () { var n = Date.now(); if (n - last > 60000) { last = n; touch(); } }, { passive: true, capture: true });
+    });
+    /* a page left open for a whole session starts again when someone comes back to it */
+    setInterval(function () { if (stale() && answerKeys().length > 1) startOver(); }, 60000);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden && stale()) startOver(); });
+  }
+  function resetButton() {
+    var head = $(".sb-head"); if (!head) return;
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "sb-index-btn sb-reset-btn";
+    btn.innerHTML = '↺ <span lang="en">Start again</span><span lang="pt">Recomeçar</span>';
+    btn.title = "Clear your answers in this slidebook and start again (answers also clear after 2.5 hours without activity)";
+    head.insertBefore(btn, $(".sb-book", head) || $(".sb-lang", head));
+    btn.addEventListener("click", function () {
+      var msg = lang() === "pt" ? "Apagar suas respostas desta unidade e começar de novo?" : "Clear your answers in this unit and start again?";
+      if (window.confirm(msg)) startOver();
+    });
+  }
+
   /* ---------- Language ---------- */
   function setLang(l) {
     document.documentElement.dataset.lang = l;
@@ -379,7 +424,8 @@
     try { l = localStorage.getItem("sb:lang") || "en"; } catch (e) {}
     $$(".sb-lang button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.l); }); });
     setLang(l);
-    navigation(); index(); bets(); recalls(); reveals(); steps(); sorts(); timers(); working();
+    idleReset();
+    navigation(); index(); resetButton(); bets(); recalls(); reveals(); steps(); sorts(); timers(); working();
     $$(".check[data-answer]").forEach(check);
     enade();
   }
