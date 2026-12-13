@@ -2,6 +2,12 @@
 title: "6.2 The behavioral theory of the firm"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-06/index.html#s-o1)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 A firm is not one person with one goal. It is a coalition of groups (owners, managers, departments, employees) with different goals, who agree on targets rather than on a single objective. The firm compares its results with these targets, its **aspirations**. When results fall short, it starts looking for solutions, close to the problem first. When results are good, it keeps doing what it does, and spare resources (**slack**) accumulate. The firm's memory lives in its **routines**: standard ways of doing things. This simple model, built by Richard Cyert and James March, predicts a great deal about when firms change and when they take risks.
@@ -9,11 +15,23 @@ A firm is not one person with one goal. It is a coalition of groups (owners, man
 
 ## The firm as a coalition
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Level 3 · The organisation: you are the board](../../slides/unit-06/index.html#s-o1)
+:::
+<!-- slides-link -->
+
 In 1963, Richard Cyert and James March published *A Behavioral Theory of the Firm*. They set out to explain how firms actually set prices, decide output and allocate resources, by studying real organisations rather than assuming that they maximised profit (Cyert & March, 1963). Philip Bromiley (2005) later argued that their model should be the behavioral foundation of strategic management. Its main ideas are four.
 
 The first is that a firm is a **coalition**. Owners want returns; managers want growth, status and security; the sales department wants more products and lower prices; production wants long, stable runs; finance wants less risk. These groups do not share one objective. They bargain, and the result is a set of **goals**, each expressed as a target: a sales target, a profit target, a market share target, a quality target. The goals are not always consistent, and the firm often deals with them **one at a time**, attending to whichever is furthest from its target.
 
 ## Aspirations
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Level 3 · The organisation: you are the board](../../slides/unit-06/index.html#s-o1)
+:::
+<!-- slides-link -->
 
 The second idea is that each goal works as an **aspiration level** (section 6.1): a standard that separates success from failure. Firms form aspirations from two reference points:
 
@@ -23,6 +41,12 @@ The second idea is that each goal works as an **aspiration level** (section 6.1)
 Aspirations are not fixed. They **adapt**: after a good year they rise, after a bad year they fall, usually more slowly than performance itself. A firm that keeps beating its target will raise the bar; one that keeps missing it will, eventually, lower it.
 
 ## Problemistic search
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The aspiration game](../../slides/unit-06/index.html#s-asp)
+:::
+<!-- slides-link -->
 
 The third idea is that **search is triggered by problems**. When performance meets the aspiration, the firm has little reason to look for change: things are working, and its attention goes elsewhere. When performance falls **below** the aspiration, the gap becomes a problem, and the firm starts searching for a solution. Cyert and March called this **problemistic search**. It has three features:
 
@@ -43,6 +67,12 @@ The core of the behavioral theory of the firm. Performance is compared with an a
 
 ## Slack and routines
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The behavioral theory of the firm](../../slides/unit-06/index.html#s-loop)
+:::
+<!-- slides-link -->
+
 The fourth idea concerns two features of organisations that buffer and remember.
 
 **Organisational slack** is the cushion of resources beyond what the firm strictly needs: spare cash, extra staff, generous budgets, unused capacity. Slack accumulates in good times. It plays two roles. It **reduces conflict** within the coalition, because each group can get some of what it wants without taking from others. And it **funds experimentation**: a firm with slack can try new projects that a lean firm could not afford. When performance falls, slack is the first thing cut. This gives a second route to change and risk: firms with **a lot of slack** may experiment because they can afford to, while firms **below aspiration** experiment because they need to.
@@ -50,6 +80,12 @@ The fourth idea concerns two features of organisations that buffer and remember.
 **Routines** are the standard procedures by which a firm does its work: how it sets prices (cost plus a standard markup), how it prepares budgets (last year plus inflation), how it hires, how it evaluates projects. Routines save time and attention: no one needs to decide afresh how to do something that is done every day. They are also the firm's **memory**: knowledge stays in the routines when people leave. But routines also create **inertia**. A firm will tend to do what its routines say until a problem forces it to search for a new way. Unit 8 will treat routines as the building blocks of capabilities; section 6.9 treats them as a source of resistance to change.
 
 ## What the theory predicts
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The aspiration game](../../slides/unit-06/index.html#s-asp)
+:::
+<!-- slides-link -->
 
 The model is simple, but it makes clear predictions that differ from those of the rational models:
 

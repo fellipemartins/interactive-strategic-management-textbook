@@ -2,12 +2,24 @@
 title: "6.3 Judgment under uncertainty"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-06/index.html#s-lab)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Strategic decisions rest on forecasts: how much a project will cost, how fast a market will grow, how a rival will react. People make these forecasts with mental shortcuts that usually work but fail in predictable ways. We are **overconfident**: our estimates are too precise. We plan as if everything will go to plan. We are pulled towards whatever number we hear first. And we judge how likely something is by how easily examples come to mind. The best single remedy is to take the **outside view**: before estimating your own project, look at how similar projects turned out.
 :::
 
 ## Heuristics and biases
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The bias lab](../../slides/unit-06/index.html#s-lab)
+:::
+<!-- slides-link -->
 
 In the 1970s, the psychologists Amos Tversky and Daniel Kahneman began a research programme that changed how we think about judgment. They showed that people estimate probabilities and quantities using a few simple **heuristics** (mental shortcuts), and that these heuristics lead to **systematic biases**: errors that are not random but go in a predictable direction (Tversky & Kahneman, 1974). Kahneman received the Nobel Prize in economics in 2002 for this work; Tversky had died in 1996.
 
@@ -16,6 +28,12 @@ A bias is not the same as an error. Everyone makes errors. A bias is an error wi
 This section covers biases in **judgment**: how we estimate and forecast. Section 6.4 covers biases in **choice**: how we decide what to do with those estimates.
 
 ## Overconfidence
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Level 1 · The person: how sure were you?](../../slides/unit-06/index.html#s-p1)
+:::
+<!-- slides-link -->
 
 The most robust finding in the study of judgment is **overconfidence**. It takes three forms (Bazerman & Moore, 2012):
 
@@ -27,6 +45,12 @@ Overconfidence affects strategy everywhere: in market entry (entrants who expect
 
 ## The planning fallacy
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The forecasts never learned](../../slides/unit-06/index.html#s-flyv)
+:::
+<!-- slides-link -->
+
 A special case of overconfidence affects plans. The **planning fallacy** is the tendency to underestimate the time, cost and risk of future actions, and to overestimate their benefits, even when we know that similar plans in the past ran late and over budget. Students do it with assignments; governments do it with infrastructure; firms do it with new plants, IT systems and product launches.
 
 The evidence is striking. Bent Flyvbjerg and his colleagues (2002) studied 258 transport infrastructure projects in twenty countries. Costs were underestimated in almost nine out of ten projects; rail projects were, on average, about 45% over budget; and the size of the errors had **not fallen over seventy years**, despite better data and methods. When errors do not shrink with experience, they are not just a matter of skill.
@@ -34,6 +58,12 @@ The evidence is striking. Bent Flyvbjerg and his colleagues (2002) studied 258 t
 Two forces drive the planning fallacy. One is cognitive: we imagine how our project will go, step by step, and the imagined scenario leaves out the many things that might go wrong. The other is political: people who want a project approved have reasons to present optimistic numbers, and the people who approve it may want to believe them. Flyvbjerg called the second force **strategic misrepresentation**. In practice the two are hard to separate, and both lead to the same result.
 
 ## The inside view and the outside view
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The inside view and the outside view](../../slides/unit-06/index.html#s-outside)
+:::
+<!-- slides-link -->
 
 Daniel Kahneman and Dan Lovallo (1993) explained the planning fallacy with a distinction between two ways of making a forecast.
 
@@ -59,11 +89,23 @@ The inside view and the outside view. The project team's own plan (inside view) 
 
 ## Anchoring
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Anchoring: the number on the sheet](../../slides/unit-06/index.html#s-anchor)
+:::
+<!-- slides-link -->
+
 The first number we hear influences our estimates, even when it is irrelevant. In a classic experiment, Tversky and Kahneman (1974) spun a wheel of fortune that landed on 10 or 65, and then asked people to estimate the percentage of African countries in the United Nations. People who had seen 65 gave much higher estimates than those who had seen 10. They **anchored** on the number and adjusted too little.
 
 In business, anchors are everywhere: last year's budget (which becomes the starting point for this year's), the seller's asking price in an acquisition, the first forecast presented in a meeting, a consultant's market size estimate. Anchoring is one reason why budgets change slowly and why the first offer in a negotiation matters so much.
 
 ## Availability
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Anchoring: the number on the sheet](../../slides/unit-06/index.html#s-anchor)
+:::
+<!-- slides-link -->
 
 We judge how likely an event is by how easily examples come to mind: the **availability heuristic**. Events that are recent, vivid or widely reported seem more likely than they are; events that are quiet or rare in our experience seem less likely. A manager who has just seen a rival's spectacular success with a new format may overestimate the chance that the format will work for her firm; one who has never seen a firm in her industry collapse may underestimate the risk that hers could.
 

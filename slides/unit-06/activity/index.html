@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 6 · The bias lab and the decision room · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee; --olive: #6b6a2e; --terra: #b0563a;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 64px; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .pay { width: auto; margin: 2mm 0 3mm; }
+  .pay td, .pay th { text-align: center; padding: 2mm 5mm; }
+  .pay td.l { text-align: left; font-weight: bold; background: var(--soft); color: var(--deep); }
+  .names { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin: 2mm 0 3mm; font-size: 10.5pt; }
+  .names div { border-bottom: 1px solid var(--rule); padding-bottom: 1mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+  .q { margin: 0 0 4mm; }
+  .q p { margin: 0 0 1.5mm; }
+  .range { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; font-size: 10.5pt; }
+  .range span, .line { display: block; border-bottom: 1px solid var(--muted); height: 7mm; }
+  .line { margin-bottom: 2mm; }
+  .tick { display: inline-block; width: 4.5mm; height: 4.5mm; border: 1.3px solid var(--ink); border-radius: 1mm; vertical-align: -.8mm; margin-right: 2mm; }
+  .ver { float: right; font-size: 26pt; font-weight: bold; color: var(--accent); line-height: 1; border: 2px solid var(--accent); border-radius: 3mm; padding: 1mm 4mm; }
+  .ck td { padding: 1.4mm 2mm; font-size: 9.8pt; }
+  .ck td.c { width: 13mm; text-align: center; color: var(--muted); }
+  .small { font-size: 9.5pt; color: var(--muted); }
+  .sheet.tight { font-size: 10.5pt; }
+  .sheet.tight h1 { font-size: 17pt; }
+  .sheet.tight h2 { margin: 3.5mm 0 1.5mm; font-size: 12pt; }
+  .sheet.tight .q { margin-bottom: 2.5mm; }
+  .sheet.tight .range span { height: 6mm; }
+  .sheet.tight .line { height: 6.5mm; margin-bottom: 1mm; }
+  .sheet.tight .ck td { padding: .8mm 2mm; font-size: 9.4pt; }
+  .sheet.tight .who { margin-bottom: 2mm; }
+</style>
+</head>
+<body>
+<script src="../../../topbar.js" data-root="../../../"></script>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 6 activities · instructor guide (pages 1–3), bias lab sheets A and B (pages 4–5, half the class each) and the decision-room team sheet (page 6, one per team).</span>
+  <span style="flex:1"></span>
+  <a href="../#s-room" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<!-- ============================================================ 1. INSTRUCTOR GUIDE -->
+<section class="sheet">
+  <p class="kicker">Unit 6 · Instructor guide · page 1</p>
+  <h1>The bias lab and the decision room</h1>
+  <p class="who">Two activities. The bias lab opens the class (6 minutes on paper, results shown screen by screen). The decision room (about 35 minutes, teams of five) follows the repair section.</p>
+
+  <h2>Purpose</h2>
+  <p>Students do not learn about biases from a list. Here <b>they are the data</b>: their own ranges, estimates and choices are counted on the screens where each bias is taught, and the last screen gathers them. The decision room then turns the class from <i>diagnosis</i> to <i>repair</i>: students cannot remove their biases, but they can design a process that catches them (section 6.8).</p>
+
+  <h2>The bias lab · before and during class</h2>
+  <ol>
+    <li>Print pages 4 and 5: half the class gets <b>version A</b>, half <b>version B</b>. Give A to odd rows and B to even rows, so neighbours have different versions. The two versions differ only in part 2 (the number shown: 10% or 65%) and part 3 (the same plans, described as jobs saved or jobs lost).</li>
+    <li>On the screen “Before we start”, start the 6-minute timer. Collect nothing: students keep their sheets.</li>
+    <li>Each result is counted later, on its own screen, by show of hands. You click the counters while you count:
+      <table>
+        <tr><th>Part</th><th>Screen</th><th>What you count</th></tr>
+        <tr><td>1 · ranges</td><td>“Your five 90% ranges”</td><td>Reveal the five answers; students count their hits (0–5). Hands up for each number.</td></tr>
+        <tr><td>2 · estimate</td><td>“Version A saw 10%…”</td><td>Hands up by band, version A first, then B.</td></tr>
+        <tr><td>3 · choice</td><td>“Same plans, different words”</td><td>Version A: A or B. Version B: C or D.</td></tr>
+        <tr><td>4 · self-rating</td><td>“Overconfidence comes in three kinds”</td><td>Better, then worse.</td></tr>
+      </table></li>
+    <li>Counts are kept in the browser on the classroom computer and gathered on “You were the sample”. “Start again” in the top bar clears them for the next class.</li>
+  </ol>
+
+  <h2>The answers (part 1)</h2>
+  <p>Brasília 1960 · Embraer 1969 · Pão de Açúcar 396 m · census 2022, 203 million · Christ the Redeemer 30 m without the pedestal. Brazil grows roughly a third of the world's coffee in recent years (part 2).</p>
+
+</section>
+
+<section class="sheet">
+  <p class="kicker">Unit 6 · Instructor guide · page 2</p>
+  <h2 style="margin-top:0">The bias lab · what classes usually do</h2>
+  <ul>
+    <li>Part 1: most students catch 2 or 3 of 5 with “90%” ranges. Few reach 4.</li>
+    <li>Part 2: version B's average is clearly higher, although everyone knows the printed number is arbitrary.</li>
+    <li>Part 3: most choose the sure plan in version A and the gamble in version B. If a class does not show an effect, say so and ask why: the point is the method, not the show.</li>
+    <li>Part 4: well over half say “better than average”.</li>
+  </ul>
+
+  <h2>The decision room · running it</h2>
+  <p>Teams of five are the review committee of the board of Rede Santa Clara (illustrative), a hospital network about to approve a R$ 40 million IT system. They do not decide whether the system is a good idea; they decide whether the <b>board can trust the recommendation</b>. Print page 6, one per team. Number the teams: odd and even teams use different disagreement tools.</p>
+  <table>
+    <tr><th>Min</th><th>Step</th><th>Screen</th></tr>
+    <tr><td>0–2</td><td><b>Estimate first.</b> Before reading anything, each team writes how many minutes it will need for steps 2 to 4. Start the “Whole task · 30 min” timer only after all teams have written it.</td><td>The decision room</td></tr>
+    <tr><td>2–6</td><td><b>Read</b> the proposal. Remind teams not to invent facts about the case; they list what is missing.</td><td>Proposal to the board</td></tr>
+    <tr><td>6–21</td><td><b>Premortem</b>: 3 minutes alone, then round the table. Then <b>odd teams</b> run devil's advocacy and <b>even teams</b> dialectical inquiry (a counter-plan: staged, smaller, slower).</td><td>It is a year from now…</td></tr>
+    <tr><td>21–30</td><td><b>Checklist and verdict</b>: approve, approve a staged version, or send it back. Each team writes the time it finishes.</td><td>Can the board trust this recommendation?</td></tr>
+    <tr><td>30–40</td><td><b>Debrief.</b> Enter each team's estimate and actual minutes; the chart shows the room's own planning fallacy. Then the three questions on the screen.</td><td>How long did you say it would take?</td></tr>
+  </table>
+  <p class="small">One team at the classroom computer can mark the checklist on screen; the others use the paper version on their sheet.</p>
+
+</section>
+
+<section class="sheet">
+  <p class="kicker">Unit 6 · Instructor guide · page 3</p>
+  <h2 style="margin-top:0">What the dossier hides (for you, not for the teams)</h2>
+  <ul>
+    <li>The champion runs the project and is paid on it (self-interest, escalation risk).</li>
+    <li>The cost is the vendor's number (anchoring); the schedule has no reference class (planning fallacy): large IT projects in hospitals often run late and over budget.</li>
+    <li>No alternatives were considered (Nutt's idea imposition); a big-bang go-live in 14 hospitals on one day has no stages and no kill criteria.</li>
+    <li>The CEO has spoken first and wants it next week (group pressure, illusion of unanimity).</li>
+  </ul>
+  <p>A good answer is usually <b>approve a staged version</b>: a pilot in one or two hospitals, a forecast built from similar projects, kill criteria and review dates set now. Accept “send it back” if the team asks for the right information.</p>
+
+  <h2>Debrief questions</h2>
+  <ol>
+    <li>How many failure reasons did the premortem produce? How many of them were in the proposal?</li>
+    <li>Did devil's advocacy or dialectical inquiry produce the better alternative? What did each feel like?</li>
+    <li>You knew about the planning fallacy, from this very class. Did your estimate still miss? What would an outside view of “a team task in this course” have said?</li>
+  </ol>
+
+  <h2>The idea to land</h2>
+  <p>Knowing about a bias does not remove it. What helps is a <b>process</b> that assumes people are biased: the outside view, structured disagreement, decisions staged with kill criteria, and a checklist that asks about the process behind a recommendation (sections 6.7 and 6.8).</p>
+
+  <h2>Variations</h2>
+  <ul>
+    <li><b>No printer:</b> students write the bias lab answers on any paper; show the two versions of parts 2 and 3 on two halves of the room's screen and cover one with a sheet.</li>
+    <li><b>Short class:</b> skip dialectical inquiry; all teams run devil's advocacy (20 minutes in all).</li>
+    <li><b>Assessment:</b> each team hands in its sheet; grade the questions it would ask the board, not the verdict.</li>
+  </ul>
+</section>
+
+<section class="sheet tight">
+  <span class="ver">A</span>
+  <p class="kicker">Unit 6 · Bias lab · version A</p>
+  <h1>Four quick questions</h1>
+  <p class="who">Alone, in silence, 6 minutes. No phones. Do not look at your neighbour's sheet: the versions differ on purpose. Keep this sheet; you will need it during the class.</p>
+
+  <h2>Part 1 · Five ranges</h2>
+  <p>For each question give a <b>low</b> and a <b>high</b> number so that you are <b>90% sure</b> the true answer is between them. Not a guess: a range.</p>
+  <div class="q"><p>1. In which year was Brasília inaugurated?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>2. In which year was Embraer founded?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>3. How high is the Pão de Açúcar, in metres?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>4. How many people did Brazil's 2022 census count?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>5. How high is the Christ the Redeemer statue, without its pedestal, in metres?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+
+  <h2>Part 2 · One estimate</h2>
+  <div class="q"><p>Is Brazil's share of world coffee production <b>more or less than 10%</b>? &nbsp; <span class="tick"></span>More &nbsp; <span class="tick"></span>Less</p>
+    <p>Your best estimate of Brazil's share: <span style="display:inline-block;width:30mm;border-bottom:1px solid var(--muted)"></span> %</p></div>
+
+  <h2>Part 3 · One choice</h2>
+  <div class="q"><p>A factory in a small town is in crisis. If nothing is done, all <b>600 jobs</b> will be lost. Two rescue plans are on the table.</p>
+      <p><b>Plan A:</b> 200 jobs will be saved for certain.</p>
+      <p><b>Plan B:</b> there is a one-third chance that all 600 jobs are saved, and a two-thirds chance that none are.</p>
+      <p><span class="tick"></span>I choose Plan A &nbsp;&nbsp;&nbsp; <span class="tick"></span>I choose Plan B</p></div>
+
+  <h2>Part 4 · One self-assessment</h2>
+  <div class="q"><p>Compared with the average student in this room, how good are you at estimating numbers like those above?</p>
+    <p><span class="tick"></span>Better than average &nbsp;&nbsp;&nbsp; <span class="tick"></span>Worse than average</p></div>
+</section>
+
+<section class="sheet tight">
+  <span class="ver">B</span>
+  <p class="kicker">Unit 6 · Bias lab · version B</p>
+  <h1>Four quick questions</h1>
+  <p class="who">Alone, in silence, 6 minutes. No phones. Do not look at your neighbour's sheet: the versions differ on purpose. Keep this sheet; you will need it during the class.</p>
+
+  <h2>Part 1 · Five ranges</h2>
+  <p>For each question give a <b>low</b> and a <b>high</b> number so that you are <b>90% sure</b> the true answer is between them. Not a guess: a range.</p>
+  <div class="q"><p>1. In which year was Brasília inaugurated?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>2. In which year was Embraer founded?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>3. How high is the Pão de Açúcar, in metres?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>4. How many people did Brazil's 2022 census count?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+  <div class="q"><p>5. How high is the Christ the Redeemer statue, without its pedestal, in metres?</p><div class="range"><div>Low <span></span></div><div>High <span></span></div></div></div>
+
+  <h2>Part 2 · One estimate</h2>
+  <div class="q"><p>Is Brazil's share of world coffee production <b>more or less than 65%</b>? &nbsp; <span class="tick"></span>More &nbsp; <span class="tick"></span>Less</p>
+    <p>Your best estimate of Brazil's share: <span style="display:inline-block;width:30mm;border-bottom:1px solid var(--muted)"></span> %</p></div>
+
+  <h2>Part 3 · One choice</h2>
+  <div class="q"><p>A factory in a small town is in crisis. If nothing is done, all <b>600 jobs</b> will be lost. Two rescue plans are on the table.</p>
+      <p><b>Plan C:</b> 400 jobs will be lost for certain.</p>
+      <p><b>Plan D:</b> there is a one-third chance that no jobs are lost, and a two-thirds chance that all 600 are lost.</p>
+      <p><span class="tick"></span>I choose Plan C &nbsp;&nbsp;&nbsp; <span class="tick"></span>I choose Plan D</p></div>
+
+  <h2>Part 4 · One self-assessment</h2>
+  <div class="q"><p>Compared with the average student in this room, how good are you at estimating numbers like those above?</p>
+    <p><span class="tick"></span>Better than average &nbsp;&nbsp;&nbsp; <span class="tick"></span>Worse than average</p></div>
+</section>
+
+<section class="sheet tight">
+  <p class="kicker">Unit 6 · The decision room · team sheet</p>
+  <h1>Can the board trust this recommendation?</h1>
+  <div class="names"><div>Team number:</div><div>Odd team (devil's advocacy) / even team (dialectical inquiry)</div></div>
+
+  <h2>Step 1 · Before reading anything</h2>
+  <p>How many minutes will your team need to finish steps 2 to 4? <span style="display:inline-block;width:25mm;border-bottom:1px solid var(--muted)"></span> min &nbsp;&nbsp; Clock time now: <span style="display:inline-block;width:22mm;border-bottom:1px solid var(--muted)"></span></p>
+
+  <h2>Step 2 · Premortem: a year from now the project has failed. Why? <span class="small" style="float:right;font-weight:normal">Reasons found: ____</span></h2>
+  <div class="two"><div><span class="line"></span><span class="line"></span><span class="line"></span></div><div><span class="line"></span><span class="line"></span><span class="line"></span></div></div>
+
+  <h2>Step 3 · Disagree on purpose</h2>
+  <p class="small" style="margin:0">Odd teams: the three weakest assumptions and your answers. Even teams: the counter-plan (staged, smaller or slower).</p>
+  <span class="line"></span><span class="line"></span>
+
+  <h2>Step 4 · The checklist</h2>
+  <table class="ck">
+    <tr><th>Question</th><th>OK</th><th>Concern</th><th>?</th></tr>
+    <tr><td>Does the team have a personal interest in the recommendation?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Were dissenting opinions heard?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Could a memorable analogy or recent success drive it?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Were credible alternatives considered?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>What would you want to know in a year? Can you get it now?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Where are the numbers from? Anchored?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Is the base case too optimistic? Was an outside view used?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Is the worst case bad enough? Was a premortem done?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+    <tr><td>Is it too cautious because it is framed as a loss?</td><td class="c"></td><td class="c"></td><td class="c"></td></tr>
+  </table>
+
+  <h2>Verdict to the board</h2>
+  <p><span class="tick"></span>Approve &nbsp;&nbsp; <span class="tick"></span>Approve a staged version &nbsp;&nbsp; <span class="tick"></span>Send it back. &nbsp; The three questions the board must answer first:</p>
+  <span class="line"></span><span class="line"></span>
+  <p style="margin-top:3mm">Clock time when finished: <span style="display:inline-block;width:22mm;border-bottom:1px solid var(--muted)"></span> &nbsp;&nbsp; Minutes actually taken: <span style="display:inline-block;width:22mm;border-bottom:1px solid var(--muted)"></span></p>
+</section>
+
+</body>
+</html>

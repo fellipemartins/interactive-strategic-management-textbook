@@ -2,6 +2,12 @@
 title: "6.5 Cognition and attention"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-06/index.html#s-polaroid)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Executives do not see their environment directly. They see it through **mental models** built from their experience: beliefs about who their customers are, what their business is and how their industry works. These models make it possible to act quickly, but they also filter what gets noticed. A firm's strategy therefore reflects the experience of its leaders (the **upper echelons** idea) and the issues that the organisation pays **attention** to. When a firm misses a threat that later seems obvious, the problem is often not a lack of information but a mental model that had no place for it.
@@ -9,11 +15,23 @@ Executives do not see their environment directly. They see it through **mental m
 
 ## Mental models
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Polaroid: what the mental model lets through](../../slides/unit-06/index.html#s-polaroid)
+:::
+<!-- slides-link -->
+
 Unit 4 (section 4.9) introduced managerial **mental models**: simplified representations of how the business and its environment work. Every manager has them, and they are necessary. No one can process all the information about a market; a mental model tells the manager which information matters, how to interpret it and what to do about it.
 
 Mental models are built from experience, and they tend to be confirmed by experience as long as the environment stays the same. That is their strength and their danger. When the environment changes, a mental model that worked for years may lead a firm to misread the change, to see a new kind of competitor as irrelevant or a new technology as a passing fashion.
 
 ## Polaroid and the digital camera
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Polaroid: what the mental model lets through](../../slides/unit-06/index.html#s-polaroid)
+:::
+<!-- slides-link -->
 
 The classic case was studied by Mary Tripsas and Giovanni Gavetti (2000). Polaroid, famous for instant photography, invested early and heavily in digital imaging technology. By the early 1990s it had strong technical capabilities in digital sensors and was among the leaders in the field. Yet it failed to build a successful digital camera business, and in 2001 it filed for bankruptcy.
 
@@ -27,6 +45,12 @@ These beliefs shaped every decision about digital imaging: which projects were f
 
 ## Upper echelons
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Attention: what is on the agenda](../../slides/unit-06/index.html#s-agenda)
+:::
+<!-- slides-link -->
+
 If mental models shape decisions, whose mental models matter most? Donald Hambrick and Phyllis Mason (1984) proposed the **upper echelons** perspective: an organisation's strategies and performance reflect the values and cognitive bases of its most powerful actors, its top managers. Because those values and cognitions are hard to observe, they suggested studying observable characteristics that shape them:
 
 - **functional background** (finance, marketing, engineering, operations);
@@ -38,6 +62,12 @@ If mental models shape decisions, whose mental models matter most? Donald Hambri
 Many studies have found links between these characteristics and strategy. Top teams with longer tenure in the firm and industry tend to keep strategies more stable and to conform to industry norms; younger and more diverse teams tend to make more strategic changes; executives' functional backgrounds influence what problems they see first. The links are not deterministic, but they show that **who sits at the top** affects **what the firm does**.
 
 ## The attention-based view
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Attention: what is on the agenda](../../slides/unit-06/index.html#s-agenda)
+:::
+<!-- slides-link -->
 
 William Ocasio (1997) took the argument from individuals to the organisation. In his **attention-based view of the firm**, what a firm does depends on what its decision makers focus their attention on, and attention is **scarce** and **structured**:
 

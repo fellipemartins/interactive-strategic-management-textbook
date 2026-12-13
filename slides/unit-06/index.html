@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 6 · Smart people, predictable mistakes · Strategic Management slidebook</title>
+<link rel="stylesheet" href="../assets/slidebook.css">
+<link rel="stylesheet" href="../assets/depth.css">
+<link rel="stylesheet" href="unit.css">
+</head>
+<body data-unit="u06" data-book-base="../../book/en/unit-06/">
+
+<header class="sb-head">
+  <a class="sb-brand" href="#s-title">Strategic Management <small>· Unit 6 · Behavioral strategy</small></a>
+  <span class="sb-spacer"></span>
+  <a class="sb-book" href="../../book/en/unit-06/" target="_blank" rel="noopener" title="Open the matching part of the book in a new tab">📖 <span>Book</span></a>
+  <div class="sb-lang" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-l="en" lang="en">EN</button>
+    <button type="button" class="lang-btn" data-l="pt" lang="pt" disabled title="Versão em português em breve">PT</button>
+  </div>
+  <span class="sb-count">1 / 1</span>
+  <button type="button" class="sb-arrow sb-prev" aria-label="Previous screen">↑</button>
+  <button type="button" class="sb-arrow sb-next" aria-label="Next screen">↓</button>
+</header>
+<script src="../../topbar.js" data-root="../../"></script>
+
+<main>
+
+<!-- =================================================================== COLD OPEN: THE CLASS IS THE SAMPLE -->
+<section class="screen title-screen" id="s-title" data-title="Smart people, predictable mistakes" data-book="" data-book-label="Unit 6 overview">
+  <div class="inner">
+    <p class="eyebrow">Unit 6 · Strategic Management · Behavioral strategy</p>
+    <h1>Smart people, predictable mistakes</h1>
+    <p class="lead">Today is an <b>investigation</b>. A large project went wrong, as large projects usually do. We look for the causes at three levels: the person, the group and the organisation. Then we repair the decision process and ask how firms change. But first, before any theory, <b>you</b> are the sample.</p>
+    <p class="meta">Book chapter: Unit 6 · Behavioral Strategy: How Strategic Decisions Are Really Made</p>
+    <div class="start">
+      <button type="button" class="btn" onclick="SB.go(1)">The bias lab →</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen pause" id="s-lab" data-title="The bias lab" data-book="judgment#heuristics-and-biases" data-book-label="6.3 Heuristics and biases">
+  <div class="inner">
+    <span class="pause-badge">Alone · 6 min · paper · no phones</span>
+    <h2>Before we start: four quick questions</h2>
+    <div class="split even">
+      <div class="stack">
+        <p style="margin:0">The professor hands out the <b>bias lab</b> sheet. There are two versions, A and B. Do not look at your neighbour's: the versions differ on purpose.</p>
+        <ol class="checklist">
+          <li><b>Five ranges.</b> For each question, give a low and a high number so that you are <b>90% sure</b> the true answer is between them.</li>
+          <li><b>One estimate.</b> A share of world coffee production.</li>
+          <li><b>One choice.</b> A factory, a crisis, 600 jobs.</li>
+          <li><b>One self-assessment.</b> Are you better than the average student in this room at estimating?</li>
+        </ol>
+        <button type="button" class="timer" data-seconds="360">Alone · 6 min</button>
+      </div>
+      <div class="stack">
+        <div class="note olive"><b>Keep your sheet.</b> Each answer comes back later in the class, at the moment its idea is taught. At the end, the whole room's results appear together.</div>
+        <p class="cards-hint">For the professor: the sheets (versions A and B) are in the <a href="activity/">activity guide</a>. Give A to odd rows and B to even rows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen opener open-case" id="s-case" data-title="The case · a refinery and its budget" data-book="" data-book-label="Opening case: a refinery and its budget">
+  <div class="inner">
+    <p class="eyebrow">The case under investigation</p>
+    <h2>A refinery and its budget</h2>
+    <div class="story">
+      <p>In the mid-2000s Brazil's state oil company announced a new refinery in Pernambuco. The arguments were strong: the country imported diesel, the Northeast needed investment, and the company had decades of experience with refineries. The first estimate was a few billion US dollars and a start within a few years.</p>
+      <p>The design changed several times. A foreign partner never put in its share. Contracts were signed before the engineering was complete. When the first part finally started, years late, the cost had grown to <b>several times</b> the estimate, and only part of the capacity worked. Fraud explains part of the story, but not all of it.</p>
+    </div>
+    <div class="go"><span><b>If the people involved were capable and experienced, how did this happen?</b> Write one cause in four words.</span><button type="button" class="timer" data-seconds="60">Alone · 1 min</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-flyv" data-title="The forecasts never learned" data-book="judgment#the-planning-fallacy" data-book-label="6.3 The planning fallacy">
+  <div class="inner">
+    <p class="eyebrow">The case · it is not just one refinery</p>
+    <h2>Seventy years of forecasts, and no learning</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 320" id="fv-svg" role="img" aria-label="Cost overruns of 258 transport projects plotted against the decade they were built. Almost all dots are above zero, and the trend line is flat across seventy years. The panel beside it gives the summary numbers."></svg></div>
+      <div class="stack">
+        <div class="chips" id="fv-mode">
+          <button type="button" class="chip" data-m="dots" aria-pressed="true">The projects</button>
+          <button type="button" class="chip" data-m="trend">Add the trend</button>
+        </div>
+        <div class="verdict" id="fv-read"></div>
+        <p class="cards-hint">Summary numbers from Flyvbjerg, Holm and Buhl (2002): 258 transport projects, 20 countries. The dots are drawn to match those numbers; they are not the individual projects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-board" data-title="The investigation" data-book="bounded-rationality#three-levels-of-behavioral-strategy" data-book-label="6.1 Three levels of behavioral strategy">
+  <div class="inner">
+    <p class="eyebrow">The plan · three altitudes, then repair and change</p>
+    <h2>Where do predictable mistakes come from?</h2>
+    <div class="split wide-left">
+      <div class="altitudes" id="alt-board"></div>
+      <div class="stack">
+        <p style="margin:0">The models of Units 2 to 5 assumed decision makers who see every option and compute the best. Herbert Simon's answer: people are <b>intendedly rational, but only boundedly so</b>. Limited information, limited computation, limited attention. They <b>satisfice</b>: stop at the first option that is good enough.</p>
+        <div class="note">Behavioral strategy looks at the effects at <b>three levels</b> (Powell, Lovallo &amp; Fox, 2011). Click a level to jump to it.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================== ALTITUDE 1 · THE PERSON -->
+<section class="screen opener open-num" id="s-p1" data-title="Level 1 · The person: how sure were you?" data-book="judgment#overconfidence" data-book-label="6.3 Overconfidence">
+  <div class="inner">
+    <div class="alt-strip" data-at="1"></div>
+    <p class="eyebrow">Level 1 · The person · bias lab, part 1</p>
+    <h2>Your five 90% ranges. How many caught the true answer?</h2>
+    <div class="split even">
+      <div class="stack">
+        <button type="button" class="btn ghost" data-reveal="cal-ans">Show the five answers</button>
+        <div class="reveal-box" id="cal-ans">
+          <ol class="answers">
+            <li>Brasília was inaugurated in <b>1960</b>.</li>
+            <li>Embraer was founded in <b>1969</b>.</li>
+            <li>The Pão de Açúcar is <b>396 m</b> high.</li>
+            <li>The 2022 census counted <b>203 million</b> people in Brazil.</li>
+            <li>The Christ the Redeemer statue, without its pedestal, is <b>30 m</b> high.</li>
+          </ol>
+        </div>
+        <p style="margin:.2rem 0 0">Count your hits. Then hands up for each number: how many of you had 0, 1, 2… hits?</p>
+        <div class="counters" id="cal-counters"></div>
+      </div>
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 440 250" id="cal-svg" role="img" aria-label="A bar chart of how many students had 0 to 5 hits, with a marker at 4.5 hits, which is what 90% ranges should give. The text beside it states the class average."></svg></div>
+        <div class="verdict" id="cal-read">Enter the hands to see the room.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-overconf" data-title="Three kinds of overconfidence" data-book="judgment#overconfidence" data-book-label="6.3 Overconfidence">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · name it · bias lab, part 4</p>
+    <h2>Overconfidence comes in three kinds</h2>
+    <div class="flips cols-3">
+      <button type="button" class="flip"><b>Overprecision</b><i>"I'm 90% sure"</i><span>Ranges far too narrow. In studies, 90% ranges often catch the truth less than half the time. Your part 1.</span></button>
+      <button type="button" class="flip"><b>Overestimation</b><i>"We'll do it in four months"</i><span>Thinking we are faster, better or more in control than we are. Most founders rate their own odds far above the average for similar ventures.</span></button>
+      <button type="button" class="flip"><b>Overplacement</b><i>"Better than most"</i><span>Thinking we are better than others. Most drivers rate themselves above average. Your part 4.</span></button>
+    </div>
+    <div class="split even" style="margin-top:1rem; align-items:start">
+      <div class="stack">
+        <p style="margin:0">Part 4: <b>better or worse than the average student here</b> at estimating?</p>
+        <div><span class="tally" data-key="above"><button type="button" data-t="b">Better <b>0</b></button><button type="button" data-t="w">Worse <b>0</b></button><button type="button" class="t-reset" aria-label="Reset the count">↺</button></span></div>
+      </div>
+      <div class="above-read" id="above-read"></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-anchor" data-title="Anchoring: the number on the sheet" data-book="judgment#anchoring" data-book-label="6.3 Anchoring">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · bias lab, part 2</p>
+    <h2>Version A saw 10%. Version B saw 65%. Did it matter?</h2>
+    <div class="split even">
+      <div class="stack">
+        <p style="margin:0">Hands up by your coffee estimate, first version A, then version B.</p>
+        <table class="band-in" id="an-in">
+          <tr><th></th><th>below 20%</th><th>20–39%</th><th>40–59%</th><th>60% or more</th></tr>
+          <tr><th>Version A <small>(saw 10%)</small></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th>Version B <small>(saw 65%)</small></th><td></td><td></td><td></td><td></td></tr>
+        </table>
+        <div class="verdict" id="an-read">Enter the hands.</div>
+      </div>
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 440 230" id="an-svg" role="img" aria-label="Two bars compare the average estimate of each version with the true share, about a third. The text beside it states the gap."></svg></div>
+        <p class="cards-hint" style="margin:0">In business the anchor is last year's budget, the seller's asking price, the first forecast in the meeting. Brazil grows roughly a third of the world's coffee in recent years.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-outside" data-title="The inside view and the outside view" data-book="judgment#the-inside-view-and-the-outside-view" data-book-also="judgment#the-planning-fallacy" data-book-label="6.3 The inside view and the outside view">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · Try it · the remedy</p>
+    <h2>Forty new pharmacies: start from what happened before</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="chips" id="ov-m">
+          <button type="button" class="chip" data-m="t" aria-pressed="true">Months to open</button>
+          <button type="button" class="chip" data-m="c">Cost per store</button>
+          <button type="button" class="chip" data-m="b">Months to break even</button>
+        </div>
+        <div class="visual"><svg viewBox="0 0 560 290" id="ov-svg" role="img" aria-label="A histogram of 120 past store openings. A marker shows the plan's number, the inside view; another shows the median of past openings, the outside view. The panel beside it gives the same numbers."></svg></div>
+      </div>
+      <div class="stack">
+        <div class="slider"><label><span>How far to adjust from the outside view towards the plan</span> <output for="ov-adj"></output></label><input type="range" id="ov-adj" min="0" max="100" step="10" value="20"><small>Adjust carefully and usually modestly, for features that genuinely differ.</small></div>
+        <div class="verdict" id="ov-read"></div>
+        <p class="cards-hint">Farmácias Boa Saúde is illustrative; the numbers follow the book's worked example. The step-by-step plan is the <b>inside view</b>; the 120 past openings are the <b>reference class</b>.</p>
+      </div>
+    </div>
+    <div class="working" data-fn="outside" hidden></div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade1" data-title="ENADE · the reference class" data-book="review#practice-enade-style-questions" data-book-label="Unit 6 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · ENADE practice, while it is fresh</p>
+    <h2>Where does the forecast start?</h2>
+    <p class="lead">Alone first, then vote with your fingers.</p>
+    <div class="enade stack" data-ids="u06-q05"></div>
+  </div>
+</section>
+
+<section class="screen" id="s-frame" data-title="Framing: 600 jobs" data-book="biases-choices#framing-and-prospect-theory" data-book-label="6.4 Framing and prospect theory">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · choices · bias lab, part 3</p>
+    <h2>Same plans, different words. Hands up.</h2>
+    <div class="split even">
+      <div class="stack">
+        <div class="cols-2 frame-cards">
+          <div class="card"><h3>Version A · jobs <b class="g">saved</b></h3>
+            <p><b>Plan A:</b> 200 jobs saved for certain.</p>
+            <p><b>Plan B:</b> one-third chance all 600 are saved, two-thirds chance none are.</p>
+            <span class="tally" data-key="fa"><button type="button" data-t="s">Plan A <b>0</b></button><button type="button" data-t="g">Plan B <b>0</b></button><button type="button" class="t-reset" aria-label="Reset the count">↺</button></span>
+          </div>
+          <div class="card"><h3>Version B · jobs <b class="l">lost</b></h3>
+            <p><b>Plan C:</b> 400 jobs lost for certain.</p>
+            <p><b>Plan D:</b> one-third chance none are lost, two-thirds chance all 600 are.</p>
+            <span class="tally" data-key="fb"><button type="button" data-t="s">Plan C <b>0</b></button><button type="button" data-t="g">Plan D <b>0</b></button><button type="button" class="t-reset" aria-label="Reset the count">↺</button></span>
+          </div>
+        </div>
+        <p class="cards-hint" style="margin:0">Plans A and C are the same plan. So are B and D. Adapted from a classic experiment by Tversky and Kahneman.</p>
+      </div>
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 440 230" id="fr-svg" role="img" aria-label="Two stacked bars, one per version, showing the share choosing the sure plan and the share choosing the gamble."></svg></div>
+        <div class="verdict" id="fr-read">Count the hands for both versions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-value" data-title="Prospect theory: the value curve" data-book="biases-choices#framing-and-prospect-theory" data-book-label="6.4 Prospect theory">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · Try it · why the frame flips the choice</p>
+    <h2>Losses loom larger, and the reference point moves</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 330" id="vf-svg" role="img" aria-label="The S-shaped value curve of prospect theory, flatter for gains and steeper for losses. Dots mark the sure plan and the two outcomes of the gamble in the chosen frame. The panel beside it compares how each plan feels."></svg></div>
+      <div class="stack">
+        <div class="chips" id="vf-frame">
+          <button type="button" class="chip" data-f="g" aria-pressed="true">Frame: jobs saved</button>
+          <button type="button" class="chip" data-f="l">Frame: jobs lost</button>
+        </div>
+        <div class="sliders">
+          <div class="slider terra"><label><span>Loss aversion: how much more a loss hurts</span> <output for="vf-l"></output></label><input type="range" id="vf-l" min="1" max="3" step="0.25" value="2.25"></div>
+          <div class="slider"><label><span>Diminishing sensitivity (1 = none)</span> <output for="vf-a"></output></label><input type="range" id="vf-a" min="0.5" max="1" step="0.02" value="0.88"></div>
+        </div>
+        <div class="verdict" id="vf-read"></div>
+      </div>
+    </div>
+    <div class="working" data-fn="value" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-hub" data-title="Escalation: the R$ 80 million already spent" data-book="biases-choices#escalation-of-commitment" data-book-also="biases-choices#confirmation-bias-and-groupthink" data-book-label="6.4 Escalation of commitment">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · a board meeting · Try it</p>
+    <h2>The hub is two years late and 60% over budget. Finish it?</h2>
+    <div class="split even">
+      <div class="stack">
+        <p style="margin:0">Four remarks from the minutes of <i>Transportes Rápido Sul</i> (illustrative). Name the bias, then flip.</p>
+        <div class="flips quotes">
+          <button type="button" class="flip"><i>CEO: "We've already invested R$ 80 million. We can't walk away now."</i><span><b>Sunk cost, escalation.</b> The 80 is gone either way.</span></button>
+          <button type="button" class="flip"><i>Operations: "The consultant's estimate showed 25% returns. Even if we're a bit lower, we're fine."</i><span><b>Anchoring</b> on a number made before the overruns.</span></button>
+          <button type="button" class="flip"><i>Finance: "Stop now and we book a certain loss of 80. Finish, and there's a good chance we recover it all."</i><span><b>Loss framing</b>: a sure loss invites a gamble.</span></button>
+          <button type="button" class="flip"><i>A director, after a silence: "Well, if everyone agrees, let's approve it."</i><span><b>Illusion of unanimity</b>: two directors had doubts in private.</span></button>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 440 240" id="hub-svg" role="img" aria-label="Bars compare the money already spent, the money still to spend and the value of the finished hub. The panel states whether finishing pays, looking only forward."></svg></div>
+        <div class="slider"><label><span>Value of the finished hub, from today (R$ million)</span> <output for="hub-v"></output></label><input type="range" id="hub-v" min="0" max="150" step="5" value="40"></div>
+        <div class="chips" id="hub-rule" style="margin:0">
+          <button type="button" class="chip" data-r="fwd" aria-pressed="true">Look forward only</button>
+          <button type="button" class="chip" data-r="sunk">"Count the 80"</button>
+        </div>
+        <div class="verdict" id="hub-read"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-winner" data-title="Hubris and the winner's curse" data-book="biases-choices#hubris-in-acquisitions" data-book-label="6.4 Hubris in acquisitions">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · The person · Try it · acquisitions</p>
+    <h2>Every bidder is honest on average. The winner still overpays.</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 300" id="wc-svg" role="img" aria-label="Dots show each bidder's estimate of a target worth 100. The highest bid wins and is marked. Below, a running average shows how far the winners' bids are above the true value."></svg></div>
+      <div class="stack">
+        <div class="sliders">
+          <div class="slider"><label><span>Number of bidders</span> <output for="wc-n"></output></label><input type="range" id="wc-n" min="1" max="12" step="1" value="6"></div>
+          <div class="slider"><label><span>How hard the target is to value (spread of estimates, ±)</span> <output for="wc-s"></output></label><input type="range" id="wc-s" min="5" max="40" step="5" value="20"></div>
+        </div>
+        <div class="chips" style="margin:0"><button type="button" class="btn" id="wc-one">One auction</button><button type="button" class="btn ghost" id="wc-many">Run 500</button></div>
+        <div class="verdict" id="wc-read"></div>
+        <p class="cards-hint">Roll (1986): the <b>hubris hypothesis</b>. Hayward and Hambrick (1997): buyers paid higher premiums when the CEO had recent press praise and high relative pay, and their shareholders earned less.</p>
+      </div>
+    </div>
+    <div class="working" data-fn="winner" hidden></div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade2" data-title="ENADE · biases in choice" data-book="review#practice-enade-style-questions" data-book-label="Unit 6 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Level 1 · ENADE practice</p>
+    <h2>Which statements hold?</h2>
+    <p class="lead">Alone first, then vote with your fingers.</p>
+    <div class="enade stack" data-ids="u06-q06"></div>
+  </div>
+</section>
+
+<!-- =================================================================== ALTITUDE 2 · THE GROUP -->
+<section class="screen opener open-quote" id="s-g1" data-title="Level 2 · The group: the silent meeting" data-book="biases-choices#confirmation-bias-and-groupthink" data-book-label="6.4 Confirmation bias and groupthink">
+  <div class="inner">
+    <div class="alt-strip" data-at="2"></div>
+    <p class="eyebrow">Level 2 · The group · think first</p>
+    <p class="big-quote">"Well, if everyone agrees, let's approve it."</p>
+    <p class="lead">Nine capable people around a table. Four of them have doubts. The meeting approves the plan without a single objection. <b>How?</b></p>
+    <div class="go"><span>Recall a group decision where you kept a doubt to yourself. What stopped you?</span><button type="button" class="timer" data-seconds="90">Pairs · 90 s</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-meeting" data-title="Groupthink: who speaks, and when" data-book="biases-choices#confirmation-bias-and-groupthink" data-book-also="better-decisions#five-tools-for-better-decisions" data-book-label="6.4 Groupthink">
+  <div class="inner">
+    <p class="eyebrow">Level 2 · The group · Try it · run the meeting four ways</p>
+    <h2>Same people, same doubts. Change only the process.</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 520 330" id="mt-svg" role="img" aria-label="Nine board members sit around a table. Each speaks in turn; members with doubts either voice them or stay silent depending on the process. A count of voiced doubts is shown beside the table."></svg></div>
+      <div class="stack">
+        <div class="chips" id="mt-mode">
+          <button type="button" class="chip" data-m="lead" aria-pressed="true">CEO speaks first</button>
+          <button type="button" class="chip" data-m="open">CEO speaks last</button>
+          <button type="button" class="chip" data-m="da">Devil's advocate named</button>
+          <button type="button" class="chip" data-m="write">Written views first</button>
+        </div>
+        <div class="chips" style="margin:0"><button type="button" class="btn" id="mt-run">Run the meeting</button><button type="button" class="chip" id="mt-x" aria-pressed="false">Show private doubts</button></div>
+        <div class="verdict" id="mt-read">Choose a process and run the meeting.</div>
+        <p class="cards-hint">A stylised model: each doubter speaks only if the doubt is stronger than the pressure in the room, and pressure grows with every "yes" said before. Janis (1982): cohesion, a leader who states a view early, isolation and time pressure breed groupthink.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================== ALTITUDE 3 · THE ORGANISATION -->
+<section class="screen opener open-sides" id="s-o1" data-title="Level 3 · The organisation: you are the board" data-book="behavioral-theory#aspirations" data-book-label="6.2 Aspirations">
+  <div class="inner">
+    <div class="alt-strip" data-at="3"></div>
+    <p class="eyebrow">Level 3 · The organisation · play first · the whole class is one board</p>
+    <h2>You are the board of Moda Viva, a clothing chain</h2>
+    <p class="lead">For six years, each year: look at your return on capital and your rivals', then decide by show of hands.</p>
+    <div class="cols-3">
+      <div class="card"><h3>Keep</h3><p>Change nothing. Our routines work.</p></div>
+      <div class="card"><h3>Fix nearby</h3><p>Cut store costs, review the product mix, press suppliers. Small and fairly safe.</p></div>
+      <div class="card"><h3>Bet big</h3><p>A large e-commerce investment or a new format. Could win big or lose big.</p></div>
+    </div>
+    <div class="go"><span>Moda Viva is illustrative. No right answer: the screen records <b>when</b> the board chose each move.</span><button type="button" class="btn" onclick="(function(){var a=[].slice.call(document.querySelectorAll('.screen'));SB.go(a.indexOf(document.getElementById('s-asp')));})()">Start the six years →</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-asp" data-title="The aspiration game" data-book="behavioral-theory#problemistic-search" data-book-also="behavioral-theory#what-the-theory-predicts" data-book-label="6.2 Problemistic search">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · six years · the professor clicks the majority</p>
+    <h2>Year <span id="as-year">1</span>: what does the board do?</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 300" id="as-svg" role="img" aria-label="Lines for Moda Viva's return on capital, its rivals' return and its aspiration level, year by year, with a mark for each choice the board made. The panel beside it states the current numbers."></svg></div>
+      <div class="stack">
+        <div class="as-now" id="as-now"></div>
+        <div class="chips" id="as-pick" style="margin:0">
+          <button type="button" class="btn ghost" data-c="keep">Keep</button>
+          <button type="button" class="btn ghost" data-c="near">Fix nearby</button>
+          <button type="button" class="btn" data-c="big">Bet big</button>
+        </div>
+        <div class="verdict" id="as-read"></div>
+        <button type="button" class="chip" id="as-reset">Start again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-loop" data-title="The behavioral theory of the firm" data-book="behavioral-theory#aspirations" data-book-also="behavioral-theory#problemistic-search behavioral-theory#slack-and-routines" data-book-label="6.2 The behavioral theory of the firm">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · name it</p>
+    <h2>Below the aspiration, firms search and take risks</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 320" id="lp-svg" role="img" aria-label="A loop: performance is compared with an aspiration formed from the firm's past and its peers. Below it, the firm searches locally and then distantly, and changes. Above it, the firm keeps its routines and slack builds up. The active path is highlighted."></svg></div>
+      <div class="stack">
+        <div class="sliders">
+          <div class="slider"><label><span>This year's return on capital</span> <output for="lp-p"></output></label><input type="range" id="lp-p" min="4" max="20" step="1" value="9"></div>
+          <div class="slider olive"><label><span>Own past (historical aspiration)</span> <output for="lp-h"></output></label><input type="range" id="lp-h" min="4" max="20" step="1" value="12"></div>
+          <div class="slider terra"><label><span>Rivals (social aspiration)</span> <output for="lp-s"></output></label><input type="range" id="lp-s" min="4" max="20" step="1" value="14"></div>
+        </div>
+        <div class="verdict" id="lp-read"></div>
+        <p class="cards-hint">Cyert and March (1963). Greve (1998): radio stations below aspiration changed format more often; the further above, the less. Did your board do the same?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade3" data-title="ENADE · aspirations" data-book="review#practice-enade-style-questions" data-book-label="Unit 6 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · ENADE practice</p>
+    <h2>What does the evidence say?</h2>
+    <p class="lead">Alone first, then vote with your fingers.</p>
+    <div class="enade stack" data-ids="u06-q03"></div>
+  </div>
+</section>
+
+<section class="screen" id="s-polaroid" data-title="Polaroid: what the mental model lets through" data-book="cognition-attention#polaroid-and-the-digital-camera" data-book-also="cognition-attention#mental-models" data-book-label="6.5 Polaroid and the digital camera">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · Try it · switch beliefs off</p>
+    <h2>Polaroid had the technology. Its beliefs filtered what it saw.</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 330" id="pl-svg" role="img" aria-label="Six signals about digital imaging flow from the left towards the board on the right, through a filter of three beliefs. Each active belief stops the signals it cannot fit. The list beside it names the signals that reach the board."></svg></div>
+      <div class="stack">
+        <p style="margin:0">Senior managers' beliefs, from Tripsas and Gavetti (2000). Each one served Polaroid for decades.</p>
+        <div class="chips" id="pl-bel" style="flex-direction:column; align-items:stretch">
+          <button type="button" class="chip" data-b="razor" aria-pressed="true">"We make money on film, not cameras"</button>
+          <button type="button" class="chip" data-b="print" aria-pressed="true">"Customers want a physical print"</button>
+          <button type="button" class="chip" data-b="instant" aria-pressed="true">"We are the instant-print company"</button>
+        </div>
+        <div class="verdict" id="pl-read"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-agenda" data-title="Attention: what is on the agenda" data-book="cognition-attention#the-attention-based-view" data-book-also="cognition-attention#upper-echelons" data-book-label="6.5 The attention-based view">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · Try it · four slots on the agenda</p>
+    <h2>To change what a firm does, change what it looks at</h2>
+    <div class="split even">
+      <div class="stack">
+        <p style="margin:0"><i>Editora Atlântica</i> (illustrative), a textbook publisher, has room for <b>four items</b> in its monthly meeting. Choose them.</p>
+        <div class="agenda" id="ag-items"></div>
+        <p class="cards-hint">Ocasio (1997): attention is <b>focused</b>, <b>situated</b> and <b>structured</b> by the firm's meetings, reports and roles.</p>
+      </div>
+      <div class="stack">
+        <div class="signals" id="ag-signals"></div>
+        <div class="verdict" id="ag-read"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-denrell" data-title="Learning only from the winners" data-book="learning#trap-2-learning-only-from-success" data-book-also="learning#trap-1-learning-the-wrong-lessons" data-book-label="6.6 Trap 2: learning only from success">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · Try it · hide the dead</p>
+    <h2>Does risk pay? It depends on whom you can still see.</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 320" id="dn-svg" role="img" aria-label="A scatter of 300 firms: how much risk each strategy took, against its result. A line shows the trend. When the firms that failed are hidden, the trend among survivors slopes upwards. The panel states both slopes."></svg></div>
+      <div class="stack">
+        <div class="chips" id="dn-mode">
+          <button type="button" class="chip" data-m="all" aria-pressed="true">All 300 firms</button>
+          <button type="button" class="chip" data-m="surv">Only the survivors (what the press covers)</button>
+        </div>
+        <div class="verdict" id="dn-read"></div>
+        <p class="cards-hint">Simulated firms. Risk does not change the average result here, only its spread. Denrell (2003): the <b>undersampling of failure</b>. The same trap makes persistence, bold visions and moving first look safer than they are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-landscape" data-title="Local search on a landscape" data-book="learning#exploration-and-exploitation" data-book-also="behavioral-theory#problemistic-search learning#trap-3-the-competency-trap" data-book-label="6.6 Exploration and exploitation">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · Try it · 3D · height is performance</p>
+    <h2>Climb the nearest hill, and you may never see the mountain</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="d3-wrap"><div class="d3-scene" id="ls-scene" data-fit="560x420" role="img" aria-label="A landscape of 81 possible strategies as columns of different heights. The firm is a dark marker on one column. Local search moves it to a higher neighbour until it stops on a small hill; a distant jump can land anywhere. The panel beside it states the firm's height and the highest point."></div></div>
+        <p class="d3-hint">Each column is one possible strategy; its height is the performance it would earn. Drag to turn. The firm knows only the columns it has tried.</p>
+      </div>
+      <div class="stack">
+        <div class="chips" style="margin:0">
+          <button type="button" class="btn" id="ls-local">Fix nearby (one step)</button>
+          <button type="button" class="btn ghost" id="ls-far">Bet big (jump)</button>
+        </div>
+        <div class="chips" style="margin:0">
+          <button type="button" class="chip" id="ls-shift">The market changes</button>
+          <button type="button" class="chip" id="ls-reset">Start again</button>
+        </div>
+        <div class="verdict" id="ls-read"></div>
+        <p class="cards-hint">A common picture of search in organisation research. Local search is <b>exploitation</b>: safe, quick, stuck on the nearest peak. Distant search is <b>exploration</b>: risky, and the only way to a higher peak (March, 1991).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-trap" data-title="The competency trap" data-book="learning#trap-3-the-competency-trap" data-book-also="learning#exploration-and-exploitation" data-book-label="6.6 Trap 3: the competency trap">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · The organisation · Try it · protect exploration</p>
+    <h2>The better you get at the old way, the worse the new way looks</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 300" id="ct-svg" role="img" aria-label="Over twenty years, two lines: the performance of the old routine, high but near its ceiling, and of a new routine that starts low but has a higher ceiling and improves only with experience. The panel states when, if ever, the new routine overtakes."></svg></div>
+      <div class="stack">
+        <div class="slider"><label><span>Share of effort kept for the new way, whatever its returns today</span> <output for="ct-s"></output></label><input type="range" id="ct-s" min="0" max="50" step="5" value="0"></div>
+        <div class="slider terra"><label><span>From year 8, demand for the old way falls (per year)</span> <output for="ct-d"></output></label><input type="range" id="ct-d" min="0" max="6" step="1" value="3"></div>
+        <div class="verdict" id="ct-read"></div>
+        <p class="cards-hint"><i>Gráfica Horizonte</i> (illustrative) prints catalogues; the new way is digital marketing. Levitt and March (1988): the <b>competency trap</b>. Leonard-Barton (1992): core capabilities become <b>core rigidities</b>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade4" data-title="ENADE · a learning trap" data-book="review#practice-enade-style-questions" data-book-label="Unit 6 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Level 3 · ENADE practice</p>
+    <h2>Which concept fits?</h2>
+    <p class="lead">Alone first, then vote with your fingers.</p>
+    <div class="enade stack" data-ids="u06-q08"></div>
+  </div>
+</section>
+
+<!-- =================================================================== REPAIR -->
+<section class="screen opener open-odd" id="s-r1" data-title="Repair · rules of thumb" data-book="heuristics-options#heuristics-as-tools" data-book-label="6.7 Heuristics as tools">
+  <div class="inner">
+    <div class="alt-strip" data-at="4"></div>
+    <p class="eyebrow">Repair · shortcuts can also be tools · hands up, one hand only</p>
+    <h2>Which rule of thumb would you give a new manager?</h2>
+    <ul class="hands">
+      <li>"Be number one or two in every market, or get out."</li>
+      <li>"Never compete on price with a larger rival."</li>
+      <li>"Enter new countries through a partner first."</li>
+      <li>"Do not buy a company bigger than a third of our size."</li>
+    </ul>
+    <div class="go"><span>Then: in which kind of market would your rule point the wrong way? (Simon's scissors: the mind and the environment.)</span><button type="button" class="timer" data-seconds="120">Pairs · 2 min</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-rules" data-title="Simple rules from experience" data-book="heuristics-options#simple-rules-learned-from-experience" data-book-also="heuristics-options#heuristics-as-tools" data-book-label="6.7 Simple rules learned from experience">
+  <div class="inner">
+    <p class="eyebrow">Repair · In pairs · Sort it</p>
+    <h2>Four kinds of simple rule</h2>
+    <p style="margin:0 0 .5rem">Bingham and Eisenhardt (2011): firms entering new countries learned <b>fewer, more abstract</b> rules, and when <i>not</i> to apply them.</p>
+    <div class="sort">
+      <div class="pool">
+        <button type="button" class="item" data-bin="sel">Enter only countries where a large client already buys from us</button>
+        <button type="button" class="item" data-bin="pro">Hire a local country manager before opening an office</button>
+        <button type="button" class="item" data-bin="tem">One country at a time; wait six months before the next</button>
+        <button type="button" class="item" data-bin="pri">Large markets before small ones</button>
+        <button type="button" class="item" data-bin="sel">Say no to any deal that needs a new factory</button>
+        <button type="button" class="item" data-bin="pro">Every new store copies the layout of the best store</button>
+        <button type="button" class="item" data-bin="tem">Launch before the school year starts, never after</button>
+        <button type="button" class="item" data-bin="pri">Clients who pay on time come first when capacity is short</button>
+      </div>
+      <div class="bins bins-4">
+        <div class="bin" data-bin="sel"><h4>Selection · which</h4></div>
+        <div class="bin" data-bin="pro"><h4>Procedural · how</h4></div>
+        <div class="bin" data-bin="tem"><h4>Temporal · when</h4></div>
+        <div class="bin" data-bin="pri"><h4>Priority · what first</h4></div>
+      </div>
+      <div class="tools" style="margin-top:.8rem; display:flex; gap:.6rem"><button type="button" class="btn check-sort">Check</button><button type="button" class="btn ghost reset-sort">Start again</button><button type="button" class="timer" data-seconds="180">Pairs · 3 min</button></div>
+      <p class="result"></p>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-options" data-title="Real options: stage, and be ready to stop" data-book="heuristics-options#real-options-reasoning" data-book-also="heuristics-options#real-options-and-behavioral-strategy" data-book-label="6.7 Real options reasoning">
+  <div class="inner">
+    <p class="eyebrow">Repair · Try it · Sabor do Campo enters the Northeast</p>
+    <h2>Commit R$ 100 million now, or pay R$ 15 million to learn first?</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 320" id="op-svg" role="img" aria-label="Two decision trees. Commit now: invest 100, then high or low demand. Stage: a pilot of 15, then expand if demand is high or stop if it is low. Expected values are written at each branch and compared in the panel."></svg></div>
+      <div class="stack">
+        <div class="slider"><label><span>Chance of high demand (outside view)</span> <output for="op-p"></output></label><input type="range" id="op-p" min="0" max="100" step="5" value="40"></div>
+        <div class="chips" id="op-kill" style="margin:0">
+          <button type="button" class="chip" data-k="yes" aria-pressed="true">Stop the pilot if demand is low</button>
+          <button type="button" class="chip" data-k="no">"We've come too far": expand anyway</button>
+        </div>
+        <div class="verdict" id="op-read"></div>
+        <p class="cards-hint">Illustrative (R$ million; no discounting, no cost of delay). McGrath (1999): small bounded bets let firms "fall forward". An option is worth something only if you are willing to kill it.</p>
+      </div>
+    </div>
+    <div class="working" data-fn="options" hidden></div>
+  </div>
+</section>
+
+<section class="screen part activity" id="s-room" data-title="Activity · The decision room" data-book="better-decisions" data-book-label="6.8 Designing better decisions">
+  <div class="inner">
+    <div class="alt-strip" data-at="4"></div>
+    <span class="activity-badge">Class activity · teams of five · 35 min</span>
+    <h2>The decision room</h2>
+    <p class="lead">A hospital network will vote next week on a R$ 40 million IT system. Your team is the board's review committee. You will not decide <i>whether</i> it is a good idea; you will decide whether the board can <b>trust</b> the recommendation.</p>
+    <div class="cols-3">
+      <div class="card"><h3>1 · Estimate first</h3><p>Before reading anything, write on your team sheet: <b>how many minutes</b> will your team need to finish steps 2 to 4?</p></div>
+      <div class="card"><h3>2 · Premortem</h3><p>It is a year later and the project has failed. Each of you writes the reasons, alone. Then share.</p></div>
+      <div class="card"><h3>3 · Disagree on purpose</h3><p>Odd teams: <b>devil's advocacy</b>. Even teams: <b>dialectical inquiry</b>, a counter-plan on opposite assumptions.</p></div>
+    </div>
+    <p style="margin-top:.8rem">4 · Run the checklist and give the board a verdict. · <a href="activity/">Instructor guide, team sheets and the bias lab sheets</a></p>
+  </div>
+</section>
+
+<section class="screen activity" id="s-proposal" data-title="The proposal" data-book="better-decisions#process-matters-more-than-we-think" data-book-label="6.8 Process matters more than we think">
+  <div class="inner">
+    <p class="eyebrow">The decision room · step 1 is done? Then read · 4 min</p>
+    <h2>Proposal to the board of Rede Santa Clara</h2>
+    <div class="split even">
+      <div class="dossier">
+        <p><b>Rede Santa Clara</b> (illustrative): 14 private hospitals in three states, each with its own patient-record and billing system.</p>
+        <p><b>Proposal:</b> one integrated system for records, billing and scheduling in all 14 hospitals. Cost <b>R$ 40 million</b>; go-live in <b>12 months</b>, all hospitals on the same day. Savings of R$ 18 million a year from year 2.</p>
+        <p><b>Who prepared it:</b> the chief information officer, who will run the project and whose bonus depends on it. The estimate is the vendor's, adjusted down 10% after negotiation.</p>
+        <p><b>Alternatives considered:</b> none; "keeping the old systems is not an option".</p>
+        <p><b>The CEO</b>, in the last meeting: "This is our future. I want it approved next week."</p>
+      </div>
+      <div class="stack">
+        <div class="note terra"><b>What the board has not seen:</b> nothing yet. Your job is to find what is missing. Do not invent facts about the case; list the questions you would need answered.</div>
+        <button type="button" class="timer" data-seconds="240">Read · 4 min</button>
+        <button type="button" class="timer" id="room-clock" data-seconds="1800">Whole task · 30 min</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen pause" id="s-premortem" data-title="Premortem, then disagree on purpose" data-book="better-decisions#five-tools-for-better-decisions" data-book-label="6.8 Five tools for better decisions">
+  <div class="inner">
+    <span class="pause-badge">Teams · 15 min</span>
+    <h2>It is a year from now. The project has failed. Why?</h2>
+    <div class="split even">
+      <div class="discuss">
+        <ol>
+          <li><b>Alone, 3 min:</b> write every reason you can think of. No discussion.</li>
+          <li><b>Round the table:</b> one reason each, until all are read. Count them.</li>
+          <li><b>Odd teams, devil's advocate:</b> one member attacks the plan's three weakest assumptions; the others must answer.</li>
+          <li><b>Even teams, dialectical inquiry:</b> two members build a counter-plan on opposite assumptions (staged, smaller, slower). Debate it.</li>
+        </ol>
+        <div class="chips" style="margin:0"><button type="button" class="timer" data-seconds="180">Alone · 3 min</button><button type="button" class="timer" data-seconds="720">Teams · 12 min</button></div>
+      </div>
+      <div class="stack">
+        <div class="note olive"><b>Why it works</b> (Klein, 2007): you are explaining an imagined failure, not attacking a colleague's plan. Imagining a definite outcome makes causes easier to find.</div>
+        <div class="note">Schweiger, Sandberg and Ragan (1986): both kinds of structured disagreement beat <b>consensus</b> on the quality of recommendations, though groups enjoyed them less.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen activity" id="s-check" data-title="The decision-quality checklist" data-book="better-decisions#a-decision-quality-checklist" data-book-label="6.8 A decision-quality checklist">
+  <div class="inner">
+    <p class="eyebrow">The decision room · step 4 · one team at the screen</p>
+    <h2>Can the board trust this recommendation?</h2>
+    <div class="split wide-left">
+      <div class="checkq" id="ck-list"></div>
+      <div class="stack">
+        <div class="ck-meter" id="ck-meter"></div>
+        <div class="verdict" id="ck-read">Mark each question for the Santa Clara proposal.</div>
+        <p class="cards-hint">Adapted from Kahneman, Lovallo and Sibony (2011). The checklist does not say what to decide; it says whether the recommendation was prepared in a way you can trust.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen activity" id="s-room-debrief" data-title="Debrief · your own planning fallacy" data-book="better-decisions#process-matters-more-than-we-think" data-book-also="judgment#the-planning-fallacy" data-book-label="6.8 Process matters more than we think">
+  <div class="inner">
+    <p class="eyebrow">The decision room · debrief · the last result from the lab</p>
+    <h2>How long did you say it would take?</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 560 270" id="pf-svg" role="img" aria-label="For each team, a line from its estimated minutes to its actual minutes. The panel gives the average gap."></svg></div>
+        <div class="pf-in" id="pf-in"></div>
+      </div>
+      <div class="stack">
+        <div class="verdict" id="pf-read">Enter each team's estimate and the minutes it really took.</div>
+        <div class="discuss" style="font-size:.9em">
+          <ol style="margin:0">
+            <li>How many failure reasons did the premortem find? How many were in the proposal?</li>
+            <li>Devil's advocacy or dialectical inquiry: which produced the better alternative?</li>
+            <li>Nutt (1999): about half of real decisions fail, mostly through <b>idea imposition</b> and <b>limited search</b>. Which do you see in the proposal?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================== CHANGE -->
+<section class="screen opener open-odd" id="s-c1" data-title="Change · a bank that is doing fine" data-book="strategic-change#why-organisations-resist-change" data-book-label="6.9 Why organisations resist change">
+  <div class="inner">
+    <div class="alt-strip" data-at="5"></div>
+    <p class="eyebrow">Change · hands up, one hand only</p>
+    <h2>Banco Pampa earns above its target. Digital banks are taking its young customers. What now?</h2>
+    <ul class="hands">
+      <li>Nothing yet: profits are above target</li>
+      <li>Small adjustments: a better app, nothing more</li>
+      <li>Change the business now, before a crisis</li>
+      <li>Wait for the crisis; then change everything at once</li>
+    </ul>
+    <div class="go"><span>Then: which answer does the behavioral theory of the firm <b>predict</b> the board will choose? (Not the same question.)</span><button type="button" class="timer" data-seconds="120">Pairs · 2 min</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-types" data-title="Four types of change" data-book="strategic-change#types-of-strategic-change" data-book-label="6.9 Types of strategic change">
+  <div class="inner">
+    <p class="eyebrow">Change · In pairs · Place each change</p>
+    <h2>How deep, and before or after the pressure?</h2>
+    <div class="sort grid-sort">
+      <div class="pool">
+        <button type="button" class="item" data-bin="tun">A retailer refreshes its loyalty programme every year, unprompted</button>
+        <button type="button" class="item" data-bin="ada">A bank copies a rival's instant-transfer feature after losing clients</button>
+        <button type="button" class="item" data-bin="reo">A profitable carmaker starts turning itself into a mobility services firm</button>
+        <button type="button" class="item" data-bin="rec">A state firm is privatised: new owners, goals, leaders and structure</button>
+        <button type="button" class="item" data-bin="tun">A hospital trims waiting times step by step, year after year</button>
+        <button type="button" class="item" data-bin="ada">A publisher adds e-books after its sales start to fall</button>
+        <button type="button" class="item" data-bin="reo">A regional bank rebuilds itself around digital while still above target</button>
+        <button type="button" class="item" data-bin="rec">An airline in judicial recovery replaces its CEO, fleet plan and routes</button>
+      </div>
+      <div class="bins bins-2x2">
+        <div class="bin" data-bin="tun"><h4>Tuning <small>incremental · anticipatory</small></h4></div>
+        <div class="bin" data-bin="ada"><h4>Adaptation <small>incremental · reactive</small></h4></div>
+        <div class="bin" data-bin="reo"><h4>Reorientation <small>strategic · anticipatory · frame-bending</small></h4></div>
+        <div class="bin" data-bin="rec"><h4>Re-creation <small>strategic · reactive · frame-breaking</small></h4></div>
+      </div>
+      <div class="tools" style="margin-top:.6rem; display:flex; gap:.6rem"><button type="button" class="btn check-sort">Check</button><button type="button" class="btn ghost reset-sort">Start again</button><button type="button" class="timer" data-seconds="180">Pairs · 3 min</button></div>
+      <p class="result"></p>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-punct" data-title="Convergence, reorientation and the cost of waiting" data-book="strategic-change#convergence-and-reorientation" data-book-also="strategic-change#change-as-a-process" data-book-label="6.9 Convergence and reorientation">
+  <div class="inner">
+    <p class="eyebrow">Change · Try it · when do you move?</p>
+    <h2>Long calm, short leap. The question is when.</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 300" id="pq-svg" role="img" aria-label="Over fifteen years the environment moves steadily away from the firm's strategy. The firm's fit rises slowly by tuning, then jumps when it reorients. The shaded gap is the cost of misfit; the panel gives its size."></svg></div>
+      <div class="stack">
+        <div class="slider"><label><span>Year the firm reorients</span> <output for="pq-y"></output></label><input type="range" id="pq-y" min="2" max="14" step="1" value="11"></div>
+        <div class="verdict" id="pq-read"></div>
+        <div class="lewin"><span><b>Unfreeze</b> make the need felt</span><span><b>Move</b> introduce the new ways</span><span><b>Refreeze</b> make them routine</span></div>
+        <p class="cards-hint">Stylised. Tushman and Romanelli (1985): punctuated equilibrium. Lewin (1947); Kotter (1995) lists eight errors, starting with no sense of urgency. Quinn (1980): logical incrementalism.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================== CLOSE -->
+<section class="screen" id="s-report" data-title="The investigation report" data-book="judgment#the-inside-view-and-the-outside-view" data-book-label="Back to the refinery">
+  <div class="inner">
+    <p class="eyebrow">Close · back to the refinery · one finding at a time</p>
+    <h2>The investigation report</h2>
+    <div class="split wide-right">
+      <div class="report-board" id="rp-board" aria-hidden="true"></div>
+      <div>
+        <div class="steps build" data-mode="all" id="rp-steps">
+          <div class="step"><p><b>The person.</b> An inside-view estimate, built from a plan that works; the international reference class of large projects would have predicted large overruns. Later budgets anchored on the first.</p></div>
+          <div class="step"><p><b>The choice.</b> Every new overrun was framed against money already spent: stop and book a sure loss, or continue and hope. Escalation.</p></div>
+          <div class="step"><p><b>The group.</b> A project with powerful sponsors and political weight: who would say no in the meeting?</p></div>
+          <div class="step"><p><b>The organisation.</b> Decades of success with refineries: a mental model and routines that said "we know how to do this". Contracts signed before engineering was complete.</p></div>
+          <div class="step"><p><b>The repair.</b> Outside view at approval; staging with kill criteria; an independent team to re-estimate; written views before discussion; a premortem.</p></div>
+          <div class="step"><p><b>The limit.</b> Fraud explains part of this case, and behavioral strategy does not excuse it. The point is that honest, capable people produce the same pattern without fraud.</p></div>
+        </div>
+        <div class="steps-bar"><button type="button" class="btn ghost prev-step">← Back</button><button type="button" class="btn next-step">Next finding →</button><span class="pos"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-sample" data-title="You were the sample" data-book="biases-choices#confirmation-bias-and-groupthink" data-book-label="6.4 From individual biases to firm behaviour">
+  <div class="inner">
+    <p class="eyebrow">Close · the bias lab, all together</p>
+    <h2>This room, today</h2>
+    <div class="sample" id="sm-grid"></div>
+    <p class="note olive" style="margin-top:.8rem"><b>Knowing about a bias does not remove it.</b> What helps is a process: the outside view, disagreement by design, decisions to stop made in advance. And Bromiley's caution: firms decide through many people and rules, which can cancel some individual biases and amplify others.</p>
+  </div>
+</section>
+
+<section class="screen" id="s-exit" data-title="Exit ticket" data-book="review#closing-case" data-book-label="Closing case: Água Pura and the bottled-water plant">
+  <div class="inner">
+    <p class="eyebrow">Close · Exit ticket</p>
+    <h2>Before you leave</h2>
+    <div class="cols-2">
+      <div class="card"><h3>Answer in one or two sentences each:</h3>
+        <ol>
+          <li>Which of your own answers in the bias lab surprised you most, and why?</li>
+          <li>Name one change to a decision process that would have helped the refinery.</li>
+          <li>What is still unclear to you?</li>
+        </ol>
+        <p class="cards-hint">The professor will ask some of you to read your answers.</p>
+      </div>
+      <div class="stack">
+        <div class="note"><b>Before next class:</b> read the Unit 6 chapter, especially sections 6.2 to 6.4 and 6.8, and work through the closing case <i>Água Pura and the bottled-water plant</i>: the chief executive wants R$ 25 million more because "we have come too far to stop now". Write the finance director's report to the board.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-research" data-title="Pathway to research" data-book="research" data-book-label="Unit 6 pathway to research">
+  <div class="inner">
+    <p class="eyebrow">Optional · for after class</p>
+    <h2>Pathway to research</h2>
+    <p class="lead">Three research papers behind this unit, one for each level. Not required for the class or the exam.</p>
+    <ol class="stack research-list">
+      <li><b>Kahneman &amp; Lovallo (1993).</b> <i>Timid choices and bold forecasts</i>. <span class="tag">Conceptual · accessible</span><br>The person: the inside and the outside view.</li>
+      <li><b>Greve (1998).</b> <i>Performance, aspirations, and risky organizational change</i>. <span class="tag">Empirical · demanding</span><br>The organisation: radio stations below aspiration change format. Your aspiration game.</li>
+      <li><b>Tripsas &amp; Gavetti (2000).</b> <i>Capabilities, cognition, and inertia</i>. <span class="tag">Case study · intermediate</span><br>Polaroid: the technology was there; the mental model had no place for it.</li>
+    </ol>
+    <p class="note">The book page gives each full reference with its link, what to look for, and a question to take to the papers.</p>
+  </div>
+</section>
+
+<section class="screen" id="s-summary" data-title="Summary and references" data-book="review#summary" data-book-also="review#key-terms review#references" data-book-label="Unit 6 summary, key terms and references">
+  <div class="inner">
+    <p class="eyebrow">Unit 6 · Summary</p>
+    <h2>What to take away from this unit</h2>
+    <div class="split wide-left">
+      <div class="stack" style="font-size:.8em">
+        <p><b>6.1 Bounded rationality.</b> Limited information, computation and attention. People satisfice; the order of search and the aspiration decide what is found. Three levels: person, group, organisation.</p>
+        <p><b>6.2 Behavioral theory of the firm.</b> A coalition with targets. Below aspiration: problemistic search, local first, more risk. Above: routines, slack.</p>
+        <p><b>6.3 Judgment.</b> Overconfidence (precision, estimation, placement), the planning fallacy, anchoring, availability. Remedy: the outside view, a reference class.</p>
+        <p><b>6.4 Choice.</b> Prospect theory: reference points, loss aversion, framing. Escalation of commitment, hubris and the winner's curse, confirmation bias, groupthink.</p>
+        <p><b>6.5 Cognition and attention.</b> Mental models filter what is seen (Polaroid); upper echelons; to change what a firm does, change what it attends to.</p>
+        <p><b>6.6 Learning.</b> Superstitious learning, undersampling of failure, the competency trap; exploration versus exploitation.</p>
+        <p><b>6.7 Heuristics and options.</b> Good simple rules fit their environment. Stage under uncertainty, and be ready to stop.</p>
+        <p><b>6.8–6.9 Process and change.</b> Alternatives, outside view, designed disagreement, premortem, kill criteria. Inertia; four types of change; change as a process.</p>
+      </div>
+      <div class="stack">
+        <div class="card soft" style="font-size:.8em">
+          <h3>Main references</h3>
+          <p>Bromiley, P. (2005). <i>The behavioral foundations of strategic management</i>.</p>
+          <p>Cyert, R. M., &amp; March, J. G. (1963). <i>A behavioral theory of the firm</i>.</p>
+          <p>Kahneman, D., &amp; Lovallo, D. (1993). Timid choices and bold forecasts. <i>Management Science</i>.</p>
+          <p>Powell, T. C., Lovallo, D., &amp; Fox, C. R. (2011). Behavioral strategy. <i>Strategic Management Journal</i>.</p>
+          <p>Child, J.; Kogut, B. &amp; Kulatilaka, N.; Whipp, R. (2006). Chapters in <i>The Oxford handbook of strategy</i>.</p>
+          <p>Kahneman, D., Lovallo, D., &amp; Sibony, O. (2011). Before you make that big decision. <i>Harvard Business Review</i>.</p>
+        </div>
+        <div class="card soft next-unit" style="font-size:.85em"><h3>Where next</h3>
+          <p><a href="../../book/en/unit-06/review/" target="_blank" rel="noopener">Unit 6 review in the book</a> (summary, key terms, questions, all ten ENADE items, references)</p>
+          <p><b>Next: Unit 7 · Positioning, the value chain and fit</b> <span class="muted">(slidebook coming soon)</span></p>
+          <p><a href="../unit-05/">Previous: Unit 5</a> · <a href="../">All slidebooks</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="questions.js"></script>
+<script src="../assets/slidebook.js"></script>
+<script src="../assets/depth.js"></script>
+<script src="unit.js"></script>
+</body>
+</html>

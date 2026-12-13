@@ -2,12 +2,24 @@
 title: "6.8 Designing better decisions"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-06/index.html#s-room)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Knowing about biases does not make people immune to them: even experts fall for them. What helps is a **better process**. Organisations can build habits that bring in more options, test assumptions, invite disagreement and look at the decision from outside before it is made. These habits are cheap compared with the cost of a bad strategic decision, and studies suggest that the quality of the process matters more for the outcome than the quality of the analysis.
 :::
 
 ## Process matters more than we think
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The proposal](../../slides/unit-06/index.html#s-proposal)
+:::
+<!-- slides-link -->
 
 Paul Nutt spent decades collecting cases of real strategic decisions in organisations: decisions about products, facilities, systems and services. He found that about **half** of them failed: they were never fully adopted, were abandoned or produced poor results (Nutt, 1999). The failures were not usually caused by bad luck or weak analysis, but by **failure-prone practices** in the way the decisions were made:
 
@@ -21,6 +33,12 @@ The decisions that succeeded more often started with an open exploration of the 
 Dan Lovallo and Olivier Sibony (2010) surveyed more than a thousand strategic investment decisions and asked managers about both the **analysis** behind each decision (how detailed the financial models were, how thorough the data) and the **process** (whether uncertainties were discussed openly, whether dissent was encouraged, whether views that contradicted the leader's were heard). Both mattered for the return on the investment, but the **process mattered several times more** than the analysis. Good analysis in a poor process was often wasted; a good process tended to produce, or demand, good analysis.
 
 ## Five tools for better decisions
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Groupthink: who speaks, and when](../../slides/unit-06/index.html#s-meeting)
+:::
+<!-- slides-link -->
 
 Researchers and practitioners have developed many techniques. Five of the most useful are described below.
 
@@ -39,6 +57,12 @@ Both methods led to better recommendations and to more questioning of assumption
 **5. Separate the roles and decide in advance when to stop.** Let the team that champions a proposal be different from the team that evaluates it. Set **kill criteria** before the project starts: the results that, if not reached by a given date, will lead to the project being stopped. Pre-set stopping points are the best protection against escalation of commitment (section 6.4) and make real options actually work (section 6.7).
 
 ## A decision-quality checklist
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The decision-quality checklist](../../slides/unit-06/index.html#s-check)
+:::
+<!-- slides-link -->
 
 Daniel Kahneman, Dan Lovallo and Olivier Sibony (2011) proposed that leaders review major recommendations with a short checklist of questions, aimed at detecting the biases of the team that prepared them. A version adapted for this course:
 
