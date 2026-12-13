@@ -86,7 +86,7 @@
       "n": 4,
       "title": "Industry analysis",
       "book": true,
-      "slides": false,
+      "slides": true,
       "ai": true,
       "puzzle": "Why are some industries so much more profitable than others?",
       "title_pt": "Análise setorial",
@@ -96,7 +96,7 @@
       "n": 5,
       "title": "Competitive dynamics and game theory",
       "book": true,
-      "slides": false,
+      "slides": true,
       "puzzle": "When should you fight a rival, and when should you hold back?",
       "title_pt": "Dinâmica competitiva e teoria dos jogos",
       "puzzle_pt": "Quando vale a pena enfrentar um rival, e quando é melhor se conter?"

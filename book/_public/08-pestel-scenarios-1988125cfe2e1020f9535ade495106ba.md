@@ -2,12 +2,24 @@
 title: "4.8 The wider environment and the future"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-04/index.html#s-t5)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Beyond the industry lies the wide world of politics, the economy, society, technology, nature and the law. **PESTEL** is a checklist for scanning it. Used badly, it produces long lists of facts that lead nowhere. Used well, it asks of each factor: *which of the five forces does this change, and how?* The wider environment is also where the deepest uncertainty lives. Since no one can forecast it reliably, **scenario planning** prepares for several possible futures instead of betting on one.
 :::
 
 ## PESTEL: a checklist for the macro-environment
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Tool 5 · Which one matters most?](../../slides/unit-04/index.html#s-t5)
+:::
+<!-- slides-link -->
 
 The best-known tool for the common environment is a list of six headings, usually called **PESTEL** (Pitkethly, 2006):
 
@@ -23,6 +35,12 @@ The best-known tool for the common environment is a list of six headings, usuall
 The problem with PESTEL is not the list; it is what people do with it. Strategy has been accused of being "a catalogue of lists", and environmental analysis is where the charge sticks most easily (Pitkethly, 2006). Almost anything can be placed under one of the six headings, and a team can fill pages without reaching a single conclusion. Worse, the sheer volume of information can exceed what the organisation is able to process, which is a form of the bounded rationality we will study in Unit 6.
 
 ## Using PESTEL well: from factors to forces
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: From factor to profit](../../slides/unit-04/index.html#s-chain)
+:::
+<!-- slides-link -->
 
 Three rules turn a list into an analysis.
 
@@ -53,11 +71,23 @@ Managers often describe today's environment as **VUCA** (volatile, uncertain, co
 
 ## Why forecasts fail
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: From factor to profit](../../slides/unit-04/index.html#s-chain)
+:::
+<!-- slides-link -->
+
 Most planning is built on a forecast: a single best guess about the future, often a line extended from the past. Forecasts work well when the future resembles the past, which is most of the time, and fail badly at exactly the moments that matter most: when the structure of the environment changes. Coyle (2006), drawing on van der Heijden, recalls that the oil industry took about two years even to recognise that the 1973 oil crisis had happened, because its planning was built on forecasts of steady growth.
 
 There is a deeper problem. A single forecast hides uncertainty. It invites managers to commit to one future and to treat any information that contradicts it as noise.
 
 ## Scenario planning
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Four futures, three options](../../slides/unit-04/index.html#s-scen)
+:::
+<!-- slides-link -->
 
 **Scenarios** are not forecasts. They are a small set of **stories about how the future might unfold**, each internally consistent and plausible, chosen to be different enough to challenge managers' assumptions (Coyle, 2006; Wack, 1985). A scenario describes not just an end state ("the economy is in recession in 2030") but the path that leads to it: the driving forces, the sequence of events and the logic that connects them.
 

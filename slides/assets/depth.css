@@ -1,0 +1,41 @@
+/* =====================================================================
+   Strategic Management · Slidebook · 3D helper (CSS)
+   Adapted from the PPGA Interativo engine (motor.css), in the book's palette.
+   Use only where depth explains something 2D cannot. Every 3D scene needs a
+   readable alternative (list, table or panel) on the same screen.
+   - Never put `filter` on 3D elements: it flattens preserve-3d.
+   - The front face stands up with transform-origin: bottom + rotateX(-90deg).
+   ===================================================================== */
+.d3-wrap { width: 100%; position: relative; }
+.d3-wrap > [data-fit] { position: absolute; left: 0; top: 0; }
+.d3-scene { position: relative; perspective: 1500px; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+.d3-scene:active { cursor: grabbing; }
+.d3-stage { position: absolute; left: 50%; top: var(--ay, 62%); transform-style: preserve-3d;
+  transform: translate(-50%, -50%) rotateX(var(--rx, 58deg)) rotateZ(var(--rz, -32deg)); }
+.d3-floor { position: absolute; inset: -30%; border-radius: 50%; pointer-events: none; transform: translateZ(-1px);
+  background: radial-gradient(closest-side, rgb(43 38 32 / .14), transparent 75%); }
+.d3-grid { position: absolute; inset: 0; pointer-events: none; transform: translateZ(0);
+  background-image: linear-gradient(var(--rule, #d9cfbc) 1px, transparent 1px), linear-gradient(90deg, var(--rule, #d9cfbc) 1px, transparent 1px);
+  background-size: 10% 10%; border: 1.5px solid var(--muted, #7a6e5e); background-color: rgb(255 255 255 / .55); }
+
+.d3-box { position: absolute; transform-style: preserve-3d;
+  transform: translate3d(var(--ox, 0px), var(--oy, 0px), calc(var(--z, 0px) + var(--oz, 0px))) rotateZ(var(--rot, 0deg));
+  transition: transform .7s cubic-bezier(.2, .8, .2, 1), opacity .5s; }
+.d3-box > i { position: absolute; display: block; background: var(--face); transition: background .35s, box-shadow .35s; }
+.d3-box .f-top { inset: 0; transform: translateZ(var(--h)); --face: color-mix(in srgb, var(--c) 70%, white); }
+.d3-box .f-front { left: 0; top: calc(100% - var(--h)); width: 100%; height: var(--h); transform-origin: bottom; transform: rotateX(-90deg); --face: var(--c); }
+.d3-box .f-back { left: 0; bottom: 100%; width: 100%; height: var(--h); transform-origin: bottom; transform: rotateX(-90deg); --face: color-mix(in srgb, var(--c) 78%, black); }
+.d3-box .f-left { top: 0; right: 100%; width: var(--h); height: 100%; transform-origin: right; transform: rotateY(90deg); --face: color-mix(in srgb, var(--c) 82%, black); }
+.d3-box .f-right { top: 0; left: 100%; width: var(--h); height: 100%; transform-origin: left; transform: rotateY(-90deg); --face: color-mix(in srgb, var(--c) 66%, black); }
+.d3-box.glass > i { --face: color-mix(in srgb, var(--c) 30%, transparent); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--c) 80%, black); }
+.d3-box.glass .f-top { --face: color-mix(in srgb, var(--c) 38%, rgb(255 255 255 / .5)); }
+.d3-box.active > i { box-shadow: inset 0 0 0 2px #fff; }
+.d3-box.active .f-top { --face: color-mix(in srgb, var(--c) 92%, white); }
+.d3-box.off > i { --face: color-mix(in srgb, var(--c) 8%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 55%, transparent); }
+.d3-box .face-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff;
+  font: 700 13px/1.1 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; text-align: center; padding: 0 4px; }
+.d3-box .top-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center;
+  color: var(--ink, #2b2620); font: 700 14px/1.15 system-ui, sans-serif; padding: 4px; }
+.d3-flat { position: absolute; pointer-events: none; transform: translateZ(1px); text-align: center; font: 700 14px/1.15 system-ui, sans-serif; color: var(--ink-2, #4a4136); }
+.d3-hint { font-size: .78em; color: var(--muted); margin: .3rem 0 0; }
+@media (prefers-reduced-motion: reduce) { .d3-box { transition: none; } }

@@ -5,6 +5,12 @@ short_title: "Review and references"
 
 ## Summary
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Summary and references](../../slides/unit-05/index.html#s-summary)
+:::
+<!-- slides-link -->
+
 - **Thinking strategically (5.1).** A decision is **strategic** when its outcome depends on the choices of others who are also choosing. Describe the game first: **players, actions, payoffs, timing and information**. Most business games are **positive-sum** mixtures of cooperation and conflict (**co-opetition**), not zero-sum. The core habit is to **look forward and reason back**. Game theory assumes rationality and common knowledge; it is best used as a disciplined thought experiment.
 - **Simultaneous games (5.2).** A **dominant strategy** is best whatever the rival does; a **dominated strategy** is never played. A **Nash equilibrium** is a set of choices from which no player gains by changing alone. In the **prisoner's dilemma**, individually rational choices produce an outcome both regret: it explains price wars, advertising races and capacity races. **Coordination games** have several equilibria, and **focal points** help players meet; in **chicken**, the player that commits first wins.
 - **Competing on price or on capacity (5.3).** Under **Cournot** (quantity) competition, prices fall gradually as firms enter: with demand P = 100 − Q and cost 10, price is 55 under monopoly, 40 with two firms. Under **Bertrand** (price) competition with identical products and ample capacity, two firms are enough to push price to cost (the **Bertrand paradox**). Firms escape the Bertrand trap by **differentiating**, **limiting capacity** (Kreps–Scheinkman) and raising switching costs.
@@ -16,6 +22,12 @@ short_title: "Review and references"
 - **Using game theory well (5.9).** Real games are large, often have several equilibria and depend on assumptions; people reason only a few steps ahead and care about fairness (**behavioral game theory**). Game theory is a way of thinking. Often the best move is to **change the game** using **PARTS**: players, added values, rules, tactics and scope (Brandenburger & Nalebuff). An eight-question checklist turns instinct into reasoned choice.
 
 ## Key terms
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Summary and references](../../slides/unit-05/index.html#s-summary)
+:::
+<!-- slides-link -->
 
 | English | Português |
 |---|---|
@@ -73,6 +85,12 @@ short_title: "Review and references"
 
 ## Review questions
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Summary and references](../../slides/unit-05/index.html#s-summary)
+:::
+<!-- slides-link -->
+
 1. What makes a decision strategic in the sense of game theory? List the five elements of a game and give an example of a business mistake caused by getting one of them wrong.
 2. Define dominant strategy and Nash equilibrium. Why is the equilibrium of the prisoner's dilemma a prediction, not a recommendation?
 3. Explain why a coordination game has more than one equilibrium. What is a focal point, and where do focal points come from in business?
@@ -90,6 +108,12 @@ short_title: "Review and references"
 15. Give one example of each PARTS lever for changing the game.
 
 ## Practice: ENADE-style questions
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: ENADE · an advertising game](../../slides/unit-05/index.html#s-enade1)
+:::
+<!-- slides-link -->
 
 These ten questions follow the formats of ENADE, the Brazilian national exam for undergraduates: multiple choice, statements (I, II, III), assertion–reason and short essay. Try each question before opening the answer.
 
@@ -511,6 +535,12 @@ In 15–20 lines, advise the newcomer's board on how, or whether, to enter. Use 
 
 ## Closing case
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Exit ticket](../../slides/unit-05/index.html#s-exit)
+:::
+<!-- slides-link -->
+
 :::{admonition} Closing case · Cimentos Serrano and the new plant (fictional)
 :class: tip
 *Cimentos Serrano is a fictional company created for teaching. Any resemblance to real firms is coincidental.*
@@ -538,6 +568,12 @@ At the same meeting, a director suggested "talking to Planalto about keeping pri
 :::
 
 ## References
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Summary and references](../../slides/unit-05/index.html#s-summary)
+:::
+<!-- slides-link -->
 
 Axelrod, R. (1984). *The evolution of cooperation*. Basic Books.
 

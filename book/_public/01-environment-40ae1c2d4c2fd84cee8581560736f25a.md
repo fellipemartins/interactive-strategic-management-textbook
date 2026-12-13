@@ -2,12 +2,24 @@
 title: "4.1 The firm and its environment"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-04/index.html#s-layers)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 A firm's environment is everything outside it that affects how well it does. Some of it is close and specific (the rivals it fights every day, the customers it sells to); some of it is far away and shared by everyone (interest rates, new laws, new technologies). Good analysis starts close to the firm and moves outwards, keeping only what matters. And it never forgets two things: the environment limits what managers can do, but it rarely decides everything for them; and it is always seen through someone's eyes.
 :::
 
 ## Where the firm ends and the environment begins
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The layers around a firm](../../slides/unit-04/index.html#s-layers)
+:::
+<!-- slides-link -->
 
 To speak of a firm's "environment" we need a boundary: something is inside the firm and something is outside it. Unit 2 showed that this boundary is less obvious than it looks. Where the firm ends depends on what it makes and what it buys, which is a strategic choice (we return to it in Unit 10). For analysis, though, we take the firm's boundary as given and call everything outside it the **external environment**: the whole set of conditions around the firm that bear on its strategy (Pitkethly, 2006).
 
@@ -31,6 +43,12 @@ Two features of this picture matter for everything that follows. First, **the ou
 
 ## How much does the environment decide?
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: How much does industry decide?](../../slides/unit-04/index.html#s-destiny)
+:::
+<!-- slides-link -->
+
 If the environment matters so much, is there anything left for managers to decide? This is one of the oldest debates in the field, and it has three broad answers.
 
 **1. The environment decides (determinism).** The economics of industries, which we meet in section 4.2, began with the view that the structure of an industry largely determines how firms behave and how well they do. A second deterministic view comes from sociology. **Organizational ecology** (Hannan & Freeman, 1989) treats industries like populations of organisms. Firms find it hard to change their basic form; the environment "selects" the forms that fit it, and the others die. On this view, survival owes more to the environment than to the cleverness of managers, and change happens mostly through the birth and death of firms rather than through firms adapting.
@@ -46,6 +64,12 @@ Between 2015 and 2016 Brazil went through one of the deepest recessions in its h
 
 ## Why the debate matters for analysis
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: How much does industry decide?](../../slides/unit-04/index.html#s-destiny)
+:::
+<!-- slides-link -->
+
 The debate is not only academic. How you answer it changes **what an environmental analysis is for**.
 
 - If the environment decides, analysis is about **choosing where to compete**: find the attractive industries and avoid the unattractive ones.
@@ -55,6 +79,12 @@ The debate is not only academic. How you answer it changes **what an environment
 Porter himself framed his industry analysis in this double way. A firm should use it to **position** itself where the forces are weakest, to **influence** the forces in its favour, and to **anticipate** changes in them before rivals do (Pitkethly, 2006). We will keep all three uses in mind.
 
 ## The environment as something seen
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Determinism or choice?](../../slides/unit-04/index.html#s-destiny-expo)
+:::
+<!-- slides-link -->
 
 There is one more complication. So far we have spoken of the environment as if it were simply "out there", waiting to be measured. But every analysis is done by people, and people notice some things and miss others. Smircich and Stubbart (1985) distinguished three views:
 

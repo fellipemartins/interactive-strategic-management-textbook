@@ -2,12 +2,24 @@
 title: "5.6 Actions and responses"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-05/index.html#s-m5)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Game theory tells us how rivals *should* respond if they reason perfectly. A separate stream of research, called **competitive dynamics**, studies how real firms *do* respond: which moves draw a reaction, how fast, and from whom. Its main finding is practical. A rival responds when it **notices** your move, when it **cares** about it and when it is **able** to answer. You can predict all three by looking at how much your markets overlap with the rival's and how similar your resources are.
 :::
 
 ## From games to rivalry in the field
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Match 5 · Who will answer?](../../slides/unit-05/index.html#s-m5)
+:::
+<!-- slides-link -->
 
 The models of sections 5.2 to 5.5 are clean: two players, a few choices, known payoffs. Real competition is messy. A large retailer faces dozens of rivals, takes hundreds of competitive actions a year (price changes, promotions, new stores, new services, advertising campaigns) and responds to some of its rivals' moves and ignores others.
 
@@ -16,6 +28,12 @@ From the late 1980s, a group of strategy researchers began to study this mess di
 Its findings complement game theory. Game theory explains why a response is rational; competitive dynamics explains why some responses never happen and others happen too fast.
 
 ## Who is my competitor? Market commonality and resource similarity
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Who is my competitor?](../../slides/unit-05/index.html#s-chen)
+:::
+<!-- slides-link -->
 
 Ming-Jer Chen (1996) proposed that the relationship between any two firms can be described by two dimensions:
 
@@ -41,6 +59,12 @@ Two insights follow.
 
 ## Awareness, motivation and capability
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Will they answer? A predictor](../../slides/unit-05/index.html#s-amc)
+:::
+<!-- slides-link -->
+
 Chen and his colleagues summarised the drivers of a response in three conditions, the **awareness–motivation–capability** (AMC) perspective (Chen, 1996; Chen, Su & Tsai, 2007). A rival responds to an action only if it is:
 
 1. **Aware** of the action. Moves that are small, hidden or in a market the rival does not watch may go unnoticed for months.
@@ -50,6 +74,12 @@ Chen and his colleagues summarised the drivers of a response in three conditions
 The AMC perspective turns into a practical checklist for an attacker. To make a move that will **not** be answered, aim at a market the rival does not watch (low awareness), that matters little to it (low motivation), or with a weapon it does not have (low capability). To predict a defender's response, ask the same three questions from its side.
 
 ## Which actions draw responses?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Will they answer? A predictor](../../slides/unit-05/index.html#s-amc)
+:::
+<!-- slides-link -->
 
 Studies of airlines and other industries found regularities in the kind of action that provokes a response (Smith et al., 1991; Chen, 1996):
 
@@ -61,6 +91,12 @@ Studies of airlines and other industries found regularities in the kind of actio
 Doing more can also pay. Walter Ferrier, Ken Smith and Curtis Grimm (1999) studied leaders and challengers in 41 industries over seven years. Leaders were more likely to lose market share, or even their leadership, when, compared with their challengers, they were **less aggressive**, carried out **simpler** sets of actions and acted **more slowly**. A leader that relies on its position and stops moving invites attack.
 
 ## Signals, reputation and mutual forbearance
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Hostages in many markets](../../slides/unit-05/index.html#s-forbear)
+:::
+<!-- slides-link -->
 
 Firms do not only act; they also **signal**. Announcing a new plant before building it, publicly committing to match any price, or telling analysts that "we will defend our market share" are attempts to shape rivals' expectations. Signals are cheap, so rivals discount them unless they are backed by commitment (section 5.4) or by reputation built from past behaviour.
 

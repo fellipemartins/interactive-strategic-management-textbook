@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 5 · Fight or hold back? · Strategic Management slidebook</title>
+<link rel="stylesheet" href="../assets/slidebook.css">
+<link rel="stylesheet" href="../assets/depth.css">
+<link rel="stylesheet" href="unit.css">
+</head>
+<body data-unit="u05" data-book-base="../../book/en/unit-05/">
+
+<header class="sb-head">
+  <a class="sb-brand" href="#s-title">Strategic Management <small>· Unit 5 · Competitive dynamics</small></a>
+  <span class="sb-spacer"></span>
+  <a class="sb-book" href="../../book/en/unit-05/" target="_blank" rel="noopener" title="Open the matching part of the book in a new tab">📖 <span>Book</span></a>
+  <div class="sb-lang" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-l="en" lang="en">EN</button>
+    <button type="button" class="lang-btn" data-l="pt" lang="pt" disabled title="Versão em português em breve">PT</button>
+  </div>
+  <span class="sb-count">1 / 1</span>
+  <button type="button" class="sb-arrow sb-prev" aria-label="Previous screen">↑</button>
+  <button type="button" class="sb-arrow sb-next" aria-label="Next screen">↓</button>
+</header>
+<script src="../../topbar.js" data-root="../../"></script>
+
+<main>
+
+<!-- =================================================================== COLD OPEN: A GAME, NOT A CASE -->
+<section class="screen title-screen" id="s-title" data-title="Fight or hold back?" data-book="" data-book-label="Unit 5 overview">
+  <div class="inner">
+    <p class="eyebrow">Unit 5 · Strategic Management · Competitive dynamics and game theory</p>
+    <h1>Fight or hold back?</h1>
+    <p class="lead">Today the class is a <b>league</b>. You play six short matches against each other, and each game gets its name only <b>after</b> you have played it. The big case of the unit comes at the end, when you have the tools to read it.</p>
+    <p class="meta">Book chapter: Unit 5 · Competitive Dynamics and Game Theory: When to Fight and When to Hold Back</p>
+    <div class="start">
+      <button type="button" class="btn" onclick="SB.go(1)">Warm-up game →</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-guess" data-title="Warm-up · pick a number" data-book="using-game-theory#what-game-theory-cannot-do" data-book-label="5.9 What game theory cannot do (people reason a few steps ahead)">
+  <div class="inner">
+    <p class="eyebrow">Warm-up · alone · on paper · 1 minute</p>
+    <h2>Pick a whole number from 0 to 100</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="think">
+          <span class="tag">The rule</span>
+          <p class="q">The winner is whoever comes closest to <b>two-thirds of the class average</b>.</p>
+          <p style="margin:.2rem 0 .8rem">Everyone in the room is trying to win too. Write your number and your name. Don't show anyone.</p>
+          <button type="button" class="timer" data-seconds="60">Alone · 1 min</button>
+        </div>
+        <div class="card soft guess-in">
+          <h3>Professor: type the numbers</h3>
+          <p class="cards-hint" style="margin-top:0">Separate numbers with spaces or commas. They stay on this device only.</p>
+          <textarea id="guess-input" rows="3" placeholder="e.g. 50 33 22 40 67 10 25 30 …"></textarea>
+          <div class="chips" style="margin:.5rem 0 0"><button type="button" class="btn" id="guess-go">Show the result</button><button type="button" class="btn ghost" id="guess-demo">Example class</button></div>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 560 330" id="guess-svg" role="img" aria-label="A histogram of the class's numbers from 0 to 100, with a line at two-thirds of the average. The text below gives the average and the winning number."></svg></div>
+        <div class="verdict" id="guess-read">Waiting for the class's numbers.</div>
+        <div class="chips"><button type="button" class="chip" id="guess-levels" aria-pressed="false">Show the steps of reasoning</button></div>
+      </div>
+    </div>
+    <div class="working" data-fn="guess" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-league" data-title="The league" data-book="#learning-objectives" data-book-also="#map-of-the-unit" data-book-label="Learning objectives and map">
+  <div class="inner">
+    <p class="eyebrow">The league · six matches and a final</p>
+    <h2>When should you fight a rival, and when should you hold back?</h2>
+    <div class="league-board" id="league-board"></div>
+    <div class="cols-2" style="margin-top:1rem">
+      <div class="note"><b>Why a warm-up with numbers?</b> To win, you had to guess what others would guess, knowing that they were guessing about you. That is the whole subject of today: decisions whose result depends on the decisions of others. Game theory calls them <b>strategic</b>.</div>
+      <div class="card soft"><h3>How we play</h3>
+        <p>Each match: <b>play first</b>, then we name the game, then you <b>move</b> the model. Vote with your fingers: 1 = A, 2 = B, 3 = C, 4 = D, 5 = E. Pairs stay the same all class: find your partner now.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================== MATCH 1 · THE CROSSROADS -->
+<section class="screen opener open-sides" id="s-m1" data-title="Match 1 · The crossroads" data-book="simultaneous-games#the-payoff-matrix" data-book-label="5.2 The payoff matrix">
+  <div class="inner">
+    <div class="league" data-at="1"></div>
+    <p class="eyebrow">Match 1 · in pairs · play it once</p>
+    <h2>Two filling stations face each other at a crossroads</h2>
+    <div class="sides">
+      <div><span class="side-tag">The game</span><h3>Same fuel, prices on big signs, drivers see both.</h3><p>You are Station A, your partner is Station B. This week, each writes <b>HIGH</b> or <b>LOW</b> in secret. Show on three.</p></div>
+      <div><span class="side-tag">Weekly profit (R$ thousand)</span>
+        <table class="data mini-pay">
+          <tr><th></th><th>B high</th><th>B low</th></tr>
+          <tr><th>A high</th><td>10 , 10</td><td>4 , 14</td></tr>
+          <tr><th>A low</th><td>14 , 4</td><td>6 , 6</td></tr>
+        </table>
+        <p class="cards-hint">First number: A. Second: B. Illustrative.</p>
+      </div>
+    </div>
+    <div class="go"><span>Write it, show it, score it. Then: hands up if you wrote <b>LOW</b>.</span><button type="button" class="timer" data-seconds="60">Decide · 1 min</button>
+      <span class="tally" data-key="m1"><button type="button" data-t="hi">HIGH <b>0</b></button><button type="button" data-t="lo">LOW <b>0</b></button><button type="button" class="t-reset" aria-label="Reset the count">↺</button></span></div>
+  </div>
+</section>
+
+<section class="screen" id="s-elements" data-title="Write down the game first" data-book="thinking-strategically#the-elements-of-a-game" data-book-also="thinking-strategically#look-forward-reason-back thinking-strategically#decisions-against-nature-decisions-against-people" data-book-label="5.1 The elements of a game">
+  <div class="inner">
+    <p class="eyebrow">Match 1 · Before the model · five questions</p>
+    <h2>A language school plans to cut its fee by 15%</h2>
+    <p class="lead">Marketing expects 25% more students, so profit rises. Open the five elements of the game one by one. Where does the plan break?</p>
+    <div class="flips cols-5" id="elements">
+      <button type="button" class="flip"><b>Players</b><span>Fala Bem and its large rival; online schools; the students themselves.</span></button>
+      <button type="button" class="flip"><b>Actions</b><span>Keep or cut the fee; also class size, schedules, certificates.</span></button>
+      <button type="button" class="flip hot"><b>Payoffs</b><span>The 25% assumes the rival <b>keeps</b> its fee. If it cuts too, the extra students vanish and both earn 15% less per student.</span></button>
+      <button type="button" class="flip hot"><b>Timing</b><span>Fees are announced before the semester; the rival can match within days.</span></button>
+      <button type="button" class="flip"><b>Information</b><span>Both see each other's fees online at once.</span></button>
+    </div>
+    <div class="note" style="margin-top:1rem"><b>The forecast answered the wrong question:</b> "what if we cut and nothing else happens?" Most decisions are against <i>nature</i> (the weather does not care). Competitive ones are against <i>people</i> who are deciding too. <b>Look forward, reason back:</b> work out the rival's answer before you move. Fala Bem is illustrative.</div>
+  </div>
+</section>
+
+<section class="screen" id="s-matrix" data-title="The game, as a table" data-book="simultaneous-games#dominant-strategies" data-book-also="simultaneous-games#nash-equilibrium simultaneous-games#the-prisoners-dilemma simultaneous-games#coordination-games simultaneous-games#chicken" data-book-label="5.2 Dominant strategies and Nash equilibrium">
+  <div class="inner">
+    <p class="eyebrow">Match 1 · Try it · three questions in order</p>
+    <h2>The game you just played has a name</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="chips" id="gm-pre">
+          <button type="button" class="chip" data-g="pd" aria-pressed="true">Filling stations</button>
+          <button type="button" class="chip" data-g="std">Two standards</button>
+          <button type="button" class="chip" data-g="chk">One plant too many</button>
+          <button type="button" class="chip" data-g="own">Make your own</button>
+        </div>
+        <div class="visual"><svg viewBox="0 0 520 330" id="gm-svg" role="img" aria-label="A two-by-two payoff table. Arrows show each player's best response; a ring marks each Nash equilibrium. The panel beside it states the same results in words."></svg></div>
+      </div>
+      <div class="stack">
+        <div class="chips" id="gm-steps">
+          <button type="button" class="chip" data-s="1">1 · Dominant strategy?</button>
+          <button type="button" class="chip" data-s="2">2 · Where is the equilibrium?</button>
+          <button type="button" class="chip" data-s="3">3 · Good for the players?</button>
+        </div>
+        <div class="verdict" id="gm-read">Press the three questions in order.</div>
+        <p class="gm-story muted" id="gm-story"></p>
+        <div class="sliders gm-own compact" id="gm-own" hidden>
+          <div class="slider"><label>Both high (reward) <output for="gm-r"></output></label><input type="range" id="gm-r" min="0" max="20" value="10"></div>
+          <div class="slider"><label>You cut, rival high <output for="gm-t"></output></label><input type="range" id="gm-t" min="0" max="20" value="14"></div>
+          <div class="slider"><label>You high, rival cuts <output for="gm-s"></output></label><input type="range" id="gm-s" min="0" max="20" value="4"></div>
+          <div class="slider"><label>Both low <output for="gm-p"></output></label><input type="range" id="gm-p" min="0" max="20" value="6"></div>
+        </div>
+      </div>
+    </div>
+    <div class="working" data-fn="matrix" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-m1-name" data-title="The prisoner's dilemma, named" data-book="simultaneous-games#the-prisoners-dilemma" data-book-label="5.2 The prisoner's dilemma">
+  <div class="inner">
+    <p class="eyebrow">Match 1 · Name it</p>
+    <h2>No one made a mistake, and both lost</h2>
+    <div class="split">
+      <div class="stack">
+        <p class="lead" style="margin:0">Each station chose what was best for itself, whatever the other did, and together they landed on 6 and 6 when 10 and 10 was there. <b>Individual rationality and collective rationality point in different directions.</b></p>
+        <div class="tally-read" data-key="m1"></div>
+        <dl class="terms">
+          <div class="term"><dt>Dominant strategy <span class="pt">estratégia dominante</span></dt><dd>Best whatever the rival does.</dd></div>
+          <div class="term"><dt>Nash equilibrium <span class="pt">equilíbrio de Nash</span></dt><dd>No player gains by changing its own choice alone.</dd></div>
+          <div class="term"><dt>Prisoner's dilemma <span class="pt">dilema dos prisioneiros</span></dt><dd>Both play the dominant strategy and both end worse off.</dd></div>
+        </dl>
+      </div>
+      <div class="check" data-answer="C">
+        <p class="stem">Two universities in one city choose the weekend of their entrance exams. Each wants to avoid a clash; each prefers the earlier weekend. What kind of game is this?</p>
+        <div class="opts">
+          <button type="button" class="opt" data-k="A" data-why="Why not: no one has a dominant strategy here. If the other goes early, you want late."><span class="k">A</span><span class="t">A prisoner's dilemma</span></button>
+          <button type="button" class="opt" data-k="B" data-why="Why not: in a coordination game both want the SAME choice. Here they want different weekends."><span class="k">B</span><span class="t">A coordination game, like the two standards</span></button>
+          <button type="button" class="opt" data-k="C"><span class="k">C</span><span class="t">A game like chicken: two equilibria, one early and one late, and each wants to be the early one</span></button>
+          <button type="button" class="opt" data-k="D" data-why="Why not: (early, late) and (late, early) are both equilibria."><span class="k">D</span><span class="t">A game with no equilibrium</span></button>
+        </div>
+        <div class="tools"><button type="button" class="btn ghost reveal">Reveal answer</button><button type="button" class="timer" data-seconds="90">Pairs · 90 s</button></div>
+        <div class="why note olive"><b>C.</b> Two equilibria, each favouring one university. Whoever <b>commits first</b> and publicly (announces its date) usually wins. Hold that idea for Match 3.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade1" data-title="ENADE · an advertising game" data-book="review#practice-enade-style-questions" data-book-label="Unit 5 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Match 1 · ENADE practice, while it is fresh</p>
+    <h2>Check each column, then each row</h2>
+    <p class="lead">Alone first, then vote with your fingers.</p>
+    <div class="enade stack" data-ids="u05-q01"></div>
+  </div>
+</section>
+
+<!-- =================================================================== MATCH 2 · PRICE OR CAPACITY -->
+<section class="screen opener open-num" id="s-m2" data-title="Match 2 · How low can it go?" data-book="price-capacity#bertrand-competing-on-price" data-book-label="5.3 Bertrand: competing on price">
+  <div class="inner">
+    <div class="league" data-at="2"></div>
+    <p class="eyebrow">Match 2 · Price or capacity · bet first</p>
+    <div class="numrow">
+      <div><div class="bignum">R$ 55</div><span class="muted">the price a monopolist would charge</span></div>
+      <div><div class="bignum q">?</div><span class="muted">the price with two identical firms</span></div>
+    </div>
+    <div class="bet" data-bet="bertrand" data-answer="D" style="max-width:48em">
+      <span class="tag">Your bet</span>
+      <p style="margin:.2rem 0">Two firms sell an <b>identical</b> product. Each can serve the whole market. Each costs R$ 10 a unit. Each sets its <b>price</b>; buyers go to the cheaper one. Where does the price end up?</p>
+      <div class="opts opts-row">
+        <button type="button" class="opt" data-k="A"><span class="k">A</span><span class="t">Near R$ 55</span></button>
+        <button type="button" class="opt" data-k="B"><span class="k">B</span><span class="t">About R$ 40</span></button>
+        <button type="button" class="opt" data-k="C"><span class="k">C</span><span class="t">About R$ 25</span></button>
+        <button type="button" class="opt" data-k="D"><span class="k">D</span><span class="t">R$ 10</span></button>
+      </div>
+      <p class="saved"></p>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-undercut" data-title="Undercut, undercut, undercut" data-book="price-capacity#bertrand-competing-on-price" data-book-also="price-capacity#escaping-the-bertrand-trap" data-book-label="5.3 Bertrand, and escaping the trap">
+  <div class="inner">
+    <p class="eyebrow">Match 2 · Try it · watch the war</p>
+    <h2>Two firms are enough to destroy all profit, unless…</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 560 330" id="uc-svg" role="img" aria-label="Two price tags step down in turn from 55. A bar shows who takes the market at each step, and the profit of each firm. The text beside gives the final price."></svg></div>
+        <div class="chips"><button type="button" class="btn" id="uc-run">Start the war</button><button type="button" class="btn ghost" id="uc-reset">Reset</button></div>
+      </div>
+      <div class="stack">
+        <p style="margin:0">Choose the world, then start the war.</p>
+        <div class="chips" id="uc-mode">
+          <button type="button" class="chip" data-m="same" aria-pressed="true">Identical product, unlimited capacity</button>
+          <button type="button" class="chip" data-m="cap">Each firm can serve only half the market</button>
+          <button type="button" class="chip" data-m="diff">Some buyers prefer one brand</button>
+        </div>
+        <div class="verdict" id="uc-read">Each firm reasons: "one centavo less and the whole market is mine."</div>
+        <div class="reveal-box" id="uc-why"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-cournot" data-title="Choose quantities instead" data-book="price-capacity#cournot-competing-on-quantity" data-book-label="5.3 Cournot: competing on quantity">
+  <div class="inner">
+    <p class="eyebrow">Match 2 · Try it · best responses</p>
+    <h2>If firms commit to quantities first, the war stops at R$ 40</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 500 420" id="cn-svg" role="img" aria-label="Two best-response lines on a chart of firm 1's quantity against firm 2's quantity. They cross at 30 and 30. A dot shows the current pair and its zig-zag path to the crossing."></svg></div>
+      <div class="stack">
+        <p style="margin:0">Market: <b>price = 100 − total quantity</b>, cost R$ 10. Each firm's best response is <b>q = (90 − rival's q) ÷ 2</b>.</p>
+        <div class="sliders">
+          <div class="slider"><label>Firm 2 starts by producing <output for="cn-q2"></output></label><input type="range" id="cn-q2" min="0" max="90" step="5" value="80" data-suffix=" thousand"></div>
+        </div>
+        <div class="chips"><button type="button" class="btn" id="cn-run">Let them answer each other</button></div>
+        <div class="verdict" id="cn-read"></div>
+      </div>
+    </div>
+    <div class="working" data-fn="cournot" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-nfirms" data-title="How many firms can the market hold?" data-book="price-capacity#which-model-fits-which-industry" data-book-also="price-capacity#a-monopoly-as-the-benchmark" data-book-label="5.3 Which model fits which industry? (and the entrant example)">
+  <div class="inner">
+    <p class="eyebrow">Match 2 · Try it · add firms</p>
+    <h2>The weapon matters as much as the number of rivals</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 360" id="nf-svg" role="img" aria-label="Price against the number of firms under Cournot (falls gradually from 55) and Bertrand (drops to 10 at two firms). Bars show each firm's profit under Cournot against a fixed cost line. The text beside gives the same values."></svg></div>
+      <div class="stack">
+        <div class="sliders">
+          <div class="slider"><label>Number of identical firms <output for="nf-n"></output></label><input type="range" id="nf-n" min="1" max="10" value="2"></div>
+          <div class="slider olive"><label>Each plant's fixed cost per year <output for="nf-f"></output></label><input type="range" id="nf-f" min="0" max="1200" step="100" value="600" data-prefix="R$ " data-suffix=" k"></div>
+        </div>
+        <div class="verdict" id="nf-read"></div>
+        <p class="cards-hint">Illustrative market of section 5.3. Cournot fits cement, steel, pulp: capacity is chosen first and is hard to change. Bertrand fits spare capacity and identical products.</p>
+      </div>
+    </div>
+    <div class="working" data-fn="nfirms" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-cb-sort" data-title="Cournot or Bertrand?" data-book="price-capacity#which-model-fits-which-industry" data-book-label="5.3 Which model fits which industry?">
+  <div class="inner">
+    <p class="eyebrow">Match 2 · In pairs · Sort it</p>
+    <h2>Which world is each market closer to?</h2>
+    <p style="margin:0 0 .5rem">Ask: what is <b>hard to change</b> here, capacity or price? Can one firm serve everyone?</p>
+    <div class="sort">
+      <div class="pool">
+        <button type="button" class="item" data-bin="c">Cement in one region: plants take years and run near capacity</button>
+        <button type="button" class="item" data-bin="b">An identical phone charger sold by dozens of sellers on a marketplace</button>
+        <button type="button" class="item" data-bin="c">Pulp mills: huge plants, output decided years ahead</button>
+        <button type="button" class="item" data-bin="b">Basic digital bank accounts: one more customer costs almost nothing</button>
+        <button type="button" class="item" data-bin="c">Iron ore: mines and railways fix how much can be shipped</button>
+        <button type="button" class="item" data-bin="b">Hotel rooms in a city in the low season, half of them empty</button>
+        <button type="button" class="item" data-bin="c">Steel: blast furnaces are costly to start and stop</button>
+        <button type="button" class="item" data-bin="b">Airline seats on a route the week before departure, with empty seats</button>
+      </div>
+      <div class="bins">
+        <div class="bin" data-bin="c"><h4>Closer to Cournot (capacity first)</h4></div>
+        <div class="bin" data-bin="b"><h4>Closer to Bertrand (price war risk)</h4></div>
+      </div>
+      <div class="tools" style="margin-top:.8rem; display:flex; gap:.6rem"><button type="button" class="btn check-sort">Check</button><button type="button" class="btn ghost reset-sort">Start again</button><button type="button" class="timer" data-seconds="180">Pairs · 3 min</button></div>
+      <p class="result"></p>
+    </div>
+    <p class="note olive" style="margin-top:.8rem"><b>Three escapes from the Bertrand trap:</b> differentiate, limit capacity, raise switching costs and play the long game. Brazil: when digital banks arrived, basic account fees fell towards zero, and the banks moved the fight to credit and investments, where they could differentiate.</p>
+  </div>
+</section>
+
+<!-- =================================================================== MATCH 3 · THE ENTRANT -->
+<section class="screen opener open-sides" id="s-m3" data-title="Match 3 · The entrant" data-book="commitment#sequential-games-and-game-trees" data-book-label="5.4 Sequential games and game trees">
+  <div class="inner">
+    <div class="league" data-at="3"></div>
+    <p class="eyebrow">Match 3 · two halves of the room · played in turns</p>
+    <h2>"We will fight any entrant to the end."</h2>
+    <div class="sides">
+      <div><span class="side-tag">Left half · the incumbent</span><h3>You hold the market and earn 100.</h3><p>If the newcomer enters, you choose: <b>fight</b> (price war: you earn 30) or <b>accommodate</b> (share: you earn 50). Your CEO has just made the announcement above.</p></div>
+      <div><span class="side-tag">Right half · the newcomer</span><h3>Stay out and earn 0, or enter.</h3><p>If they fight, you earn <b>−20</b>. If they accommodate, you earn <b>30</b>. You heard the announcement. Do you believe it?</p></div>
+    </div>
+    <div class="go"><span><b>Right half votes first:</b> enter or stay out? Then, if they enter, the left half votes: fight or accommodate? R$ million, illustrative.</span><button type="button" class="timer" data-seconds="90">Each half · 90 s</button>
+      <span class="tally" data-key="m3"><button type="button" data-t="in">Enter <b>0</b></button><button type="button" data-t="out">Stay out <b>0</b></button><button type="button" data-t="fight">Fight <b>0</b></button><button type="button" data-t="acc">Accommodate <b>0</b></button><button type="button" class="t-reset" aria-label="Reset the count">↺</button></span></div>
+  </div>
+</section>
+
+<section class="screen" id="s-tree" data-title="Look forward, reason back" data-book="commitment#backward-induction" data-book-also="commitment#commitment-gaining-by-tying-your-hands" data-book-label="5.4 Backward induction and commitment">
+  <div class="inner">
+    <p class="eyebrow">Match 3 · Try it · solve from the end</p>
+    <h2>Words are cheap; payoffs are not</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="chips" id="tr-mode">
+          <button type="button" class="chip" data-m="no" aria-pressed="true">Just the announcement</button>
+          <button type="button" class="chip" data-m="yes">Build extra capacity first (cost 15)</button>
+        </div>
+        <div class="visual"><svg viewBox="0 0 560 360" id="tr-svg" role="img" aria-label="A game tree: the newcomer chooses stay out or enter; after entry the incumbent chooses fight or accommodate. Payoffs at each end. Solving backwards greys out the branches that will not be chosen. The panel beside it gives the same steps."></svg></div>
+        <div class="chips"><button type="button" class="btn" id="tr-solve">Solve backwards</button><button type="button" class="btn ghost" id="tr-reset">Reset</button></div>
+      </div>
+      <div class="stack">
+        <ol class="path-list" id="tr-steps"><li class="muted">Press "Solve backwards". Start at the last move.</li></ol>
+        <div class="slider"><label>Incumbent's payoff from fighting <output for="tr-f"></output></label><input type="range" id="tr-f" min="0" max="70" step="5" value="30"><small>How high must it be before the threat is believable?</small></div>
+        <div class="verdict" id="tr-read"></div>
+      </div>
+    </div>
+    <div class="working" data-fn="tree" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-commit" data-title="What makes a commitment work" data-book="commitment#what-makes-a-commitment-work" data-book-also="commitment#reputation-limit-pricing-and-predation" data-book-label="5.4 What makes a commitment work">
+  <div class="inner">
+    <p class="eyebrow">Match 3 · In pairs · would it deter?</p>
+    <h2>Five big moves. Which ones would keep a newcomer out?</h2>
+    <p class="lead">Decide for each card first, then flip it. A commitment deters only if it is <b>visible</b>, <b>understood</b>, <b>irreversible</b> and <b>tied to the response</b> you want.</p>
+    <div class="flips cols-5" id="commit-cards">
+      <button type="button" class="flip"><b>A new plant, built in secret</b><span class="no">✗ Not <b>visible</b>. A plant nobody knows about deters nobody.</span></button>
+      <button type="button" class="flip"><b>A spectacular new headquarters</b><span class="no">✗ Not <b>tied to fighting</b>. It does not make a price war cheaper for you.</span></button>
+      <button type="button" class="flip"><b>Extra capacity that can be resold at full price any time</b><span class="no">✗ Not <b>irreversible</b>. The newcomer expects you to sell it. Sunk costs are what make commitment credible.</span></button>
+      <button type="button" class="flip"><b>A public promise to match any rival's price</b><span class="yes">✓ Visible, understood, costly to break. Undercutting you wins the newcomer no customers.</span></button>
+      <button type="button" class="flip"><b>Long exclusive contracts with most distributors</b><span class="yes">✓ Deters, by closing the doors. <i>But</i> a dominant firm doing this may be <b>excluding</b>, which CADE can punish.</span></button>
+    </div>
+    <div class="cols-2" style="margin-top:1rem">
+      <div class="note"><b>The value of inflexibility.</b> The army that burns the bridge behind it cannot retreat, and the enemy knows it. A firm can gain by <b>reducing</b> its own options (Schelling; Ghemawat).</div>
+      <div class="note terra"><b>Where the law draws the line.</b> Limit pricing works only if the low price tells the newcomer something. Pricing <b>below cost</b> to drive a rival out is predation, an abuse of dominance under Law 12.529/2011.</div>
+    </div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade2" data-title="ENADE · an announced threat" data-book="review#practice-enade-style-questions" data-book-label="Unit 5 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Match 3 · ENADE practice, while it is fresh</p>
+    <h2>Start at the last move</h2>
+    <p class="lead">Alone first, then vote with your fingers. Did the right half of the room believe the CEO?</p>
+    <div class="enade stack" data-ids="u05-q05"></div>
+  </div>
+</section>
+
+<!-- =================================================================== MATCH 4 · AGAIN AND AGAIN (THE ACTIVITY) -->
+<section class="screen part activity" id="s-m4" data-title="Match 4 · Every week, for years" data-book="repeated-games" data-book-label="5.5 Repeated games and tacit collusion">
+  <div class="inner">
+    <div class="league" data-at="4"></div>
+    <p class="eyebrow">Match 4 · the class activity · 25 minutes</p>
+    <h2>The crossroads, every week</h2>
+    <p class="lead">Same pairs, same filling stations, same payoffs as Match 1. But now you meet <b>every week</b>. Keep a running total. The professor ends the game at a moment nobody knows in advance.</p>
+    <div class="cols-3">
+      <div class="card"><h3>Each round</h3><p>Write HIGH or LOW in secret, show on three, write down both profits. <b>No talking about prices.</b> Talking is what cartels do.</p></div>
+      <div class="card"><h3>Game 1 · unknown end</h3><p>After each round the professor rolls the die on the next screen. The game goes on while it says "continue".</p></div>
+      <div class="card"><h3>Game 2 · known end</h3><p>Exactly <b>six</b> rounds, announced now. Watch what happens near round six.</p></div>
+    </div>
+    <p style="margin-top:1rem"><a href="activity/">Instructor guide, printable cards and score sheet</a></p>
+  </div>
+</section>
+
+<section class="screen activity" id="s-rounds" data-title="Scoreboard · the repeated game" data-book="repeated-games#the-shadow-of-the-future" data-book-also="repeated-games#two-consequences" data-book-label="5.5 The shadow of the future">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · live scoreboard · professor at the keyboard</p>
+    <h2>How many pairs kept the price high?</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 560 330" id="rg-svg" role="img" aria-label="The share of pairs where both stations kept the price high, round by round, for game 1 (unknown end) and game 2 (known end, six rounds). The scoreboard beside it gives the counts."></svg></div>
+        <div class="chips" id="rg-game"><button type="button" class="chip" data-g="1" aria-pressed="true">Game 1 · unknown end</button><button type="button" class="chip" data-g="2">Game 2 · six rounds, known</button></div>
+      </div>
+      <div class="stack">
+        <div class="card soft">
+          <h3>Round <span id="rg-round">1</span>: count the pairs</h3>
+          <div class="counters" id="rg-counters">
+            <div><span>Both HIGH</span><button type="button" data-c="hh" data-d="-1">−</button><output data-c="hh">0</output><button type="button" data-c="hh" data-d="1">+</button></div>
+            <div><span>One HIGH, one LOW</span><button type="button" data-c="hl" data-d="-1">−</button><output data-c="hl">0</output><button type="button" data-c="hl" data-d="1">+</button></div>
+            <div><span>Both LOW</span><button type="button" data-c="ll" data-d="-1">−</button><output data-c="ll">0</output><button type="button" data-c="ll" data-d="1">+</button></div>
+          </div>
+          <div class="chips" style="margin:.6rem 0 0"><button type="button" class="btn" id="rg-save">Save round</button><button type="button" class="btn ghost" id="rg-undo">Undo last round</button></div>
+        </div>
+        <div class="die" id="rg-die-box">
+          <button type="button" class="btn" id="rg-die">Roll: does the game go on?</button>
+          <span class="die-face" id="rg-face" aria-live="polite"></span>
+        </div>
+        <p class="cards-hint">The die says "continue" with probability 5/6. Nobody, not even the professor, knows when it will stop. Game 2 needs no die.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen activity" id="s-rounds-debrief" data-title="Debrief · the end of the game" data-book="repeated-games#two-consequences" data-book-label="5.5 Two consequences (a known end)">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · debrief · teams · 6 minutes</p>
+    <h2>What changed when you knew round six was the last?</h2>
+    <div class="split even">
+      <div class="discuss">
+        <ol>
+          <li>In game 1, what kept you HIGH? What did you do after your partner went LOW once?</li>
+          <li>In game 2, in which round did LOW start? Why there?</li>
+          <li>If both of you <i>knew</i> round six was a war anyway, what about round five? And four?</li>
+        </ol>
+        <button type="button" class="timer" data-seconds="360">Teams · 6 min</button>
+      </div>
+      <div class="stack">
+        <div class="note"><b>The shadow of the future.</b> Cutting gains 4 once and loses 4 every week after. When the future weighs enough, keeping the price high pays, with no agreement at all: <b>tacit collusion</b>.</div>
+        <div class="note terra"><b>A known end unravels it.</b> In the last round there is no future to protect, so both cut; then the round before has none either… This is one reason firms about to exit, or industries in decline, start price wars.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-shadow" data-title="The shadow of the future, in depth" data-book="repeated-games#the-shadow-of-the-future" data-book-label="5.5 The shadow of the future (the condition d ≥ 0.5)">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · Try it · 3D · time runs into the distance</p>
+    <h2>How much does next week weigh today?</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="d3-wrap"><div class="d3-scene" id="sh-scene" data-fit="560x430" role="img" aria-label="Two rows of bars running into the distance, one per week. The front row keeps the price high; the back row cuts in week 1 and then fights. Each bar's height is that week's profit, weighted by how much the future counts. The totals beside the model give the same comparison."></div></div>
+        <p class="d3-hint">Each bar is one week's profit, weighted by <i>d</i> per week of distance. Near-frontal view so that heights can be compared; the totals on the right are exact.</p>
+      </div>
+      <div class="stack">
+        <div class="sliders">
+          <div class="slider"><label><span>Weight of next week, <i>d</i></span> <output for="sh-d"></output></label><input type="range" id="sh-d" min="0.1" max="0.95" step="0.05" value="0.7"><small>Interest rates, and the chance the game goes on.</small></div>
+          <div class="slider terra"><label>Profit in the week you cut (temptation) <output for="sh-t"></output></label><input type="range" id="sh-t" min="11" max="24" value="14"></div>
+          <div class="slider olive"><label>Weeks before the rival notices <output for="sh-k"></output></label><input type="range" id="sh-k" min="1" max="6" value="1"><small>Posted prices: 1 week. Secret contract discounts: longer.</small></div>
+        </div>
+        <div class="totals" id="sh-tot"></div>
+        <div class="verdict" id="sh-read"></div>
+      </div>
+    </div>
+    <div class="working" data-fn="shadow" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-axelrod" data-title="A tournament of strategies" data-book="repeated-games#tit-for-tat" data-book-label="5.5 Tit for tat">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · Bet, then build your own league</p>
+    <h2>Axelrod's tournament: which rule won?</h2>
+    <p class="lead" style="margin-bottom:.5rem">Programs played a repeated pricing dilemma against each other. Bet, then build your own league.</p>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 560 290" id="ax-svg" role="img" aria-label="Bars of average weekly profit for each rule in a round-robin league. The ranking is also written in the panel."></svg></div>
+        <div class="chips" id="ax-field">
+          <button type="button" class="chip" data-s="tft" aria-pressed="true">Tit for tat</button>
+          <button type="button" class="chip" data-s="alld" aria-pressed="true">Always LOW</button>
+          <button type="button" class="chip" data-s="grim" aria-pressed="true">Grim trigger</button>
+          <button type="button" class="chip" data-s="allc" aria-pressed="true">Always HIGH</button>
+          <button type="button" class="chip" data-s="tf2t" aria-pressed="true">Tit for two tats</button>
+          <button type="button" class="chip" data-s="rand" aria-pressed="false">Coin toss</button>
+        </div>
+        <div class="chips"><button type="button" class="btn" id="ax-run">Run the league</button><button type="button" class="chip" id="ax-noise" aria-pressed="false">Add mistakes: 5% of moves misread</button></div>
+      </div>
+      <div class="stack">
+        <div class="bet compact" data-bet="axelrod" data-answer="A">
+          <span class="tag">Your bet</span>
+          <div class="opts">
+            <button type="button" class="opt" data-k="A"><span class="k">A</span><span class="t"><b>Tit for tat:</b> start HIGH, then copy the rival</span></button>
+            <button type="button" class="opt" data-k="B"><span class="k">B</span><span class="t"><b>Always LOW:</b> never get fooled</span></button>
+            <button type="button" class="opt" data-k="C"><span class="k">C</span><span class="t"><b>Grim trigger:</b> LOW for ever after the first LOW</span></button>
+            <button type="button" class="opt" data-k="D"><span class="k">D</span><span class="t"><b>A long, clever program</b> that models its rival</span></button>
+          </div>
+          <p class="saved"></p>
+        </div>
+        <div class="verdict" id="ax-read">Each rule plays every other rule, and a copy of itself, for 100 weeks, with the filling-station payoffs. Choose who enters, then run.</div>
+      </div>
+    </div>
+    <div class="working" data-fn="axelrod" hidden></div>
+  </div>
+</section>
+
+<section class="screen" id="s-collusion" data-title="When do rivals hold back?" data-book="repeated-games#when-is-tacit-collusion-likely" data-book-label="5.5 When is tacit collusion likely?">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · In pairs · Sort it</p>
+    <h2>Easier or harder to keep prices high without talking?</h2>
+    <div class="sort">
+      <div class="pool">
+        <button type="button" class="item" data-bin="e">Three firms in the market</button>
+        <button type="button" class="item" data-bin="h">Sales come as a few huge annual contracts</button>
+        <button type="button" class="item" data-bin="e">Prices are posted in apps, updated every hour</button>
+        <button type="button" class="item" data-bin="h">Discounts are secret and negotiated case by case</button>
+        <button type="button" class="item" data-bin="e">The same rivals meet in many cities</button>
+        <button type="button" class="item" data-bin="h">Demand jumps around from month to month</button>
+        <button type="button" class="item" data-bin="e">Firms have similar costs and products</button>
+        <button type="button" class="item" data-bin="h">A newcomer can enter in a few months</button>
+        <button type="button" class="item" data-bin="e">"Found it cheaper? We match it."</button>
+        <button type="button" class="item" data-bin="h">One firm plans to leave the market next year</button>
+      </div>
+      <div class="bins">
+        <div class="bin" data-bin="e"><h4>Easier to hold back</h4></div>
+        <div class="bin" data-bin="h"><h4>Harder to hold back</h4></div>
+      </div>
+      <div class="tools" style="margin-top:.8rem; display:flex; gap:.6rem"><button type="button" class="btn check-sort">Check</button><button type="button" class="btn ghost reset-sort">Start again</button><button type="button" class="timer" data-seconds="180">Pairs · 3 min</button></div>
+      <p class="result"></p>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-leniency" data-title="A dilemma designed by the State" data-book="repeated-games#tacit-collusion-and-the-law" data-book-label="5.5 Tacit collusion and the law (leniency)">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · The law turns the game around</p>
+    <h2>CADE's leniency programme: the first to confess walks free</h2>
+    <div class="split even">
+      <div class="visual"><svg viewBox="0 0 520 330" id="len-svg" role="img" aria-label="A payoff table for two cartel members choosing to stay silent or confess. Confessing is the dominant strategy for both. The text beside explains it."></svg></div>
+      <div class="stack">
+        <p style="margin:0">Two members of a cartel. Each can stay silent or confess to CADE. Payoffs are <b>illustrative</b> scores (higher is better): a fine for the one caught, immunity for the first to confess.</p>
+        <div class="verdict" id="len-read"></div>
+      </div>
+    </div>
+    <div class="cols-2" style="font-size:.85em; margin-top:.8rem">
+      <div class="note"><b>Cartel</b> (agreement to fix prices, share markets, rig bids): an offence under Law 12.529/2011 and a crime.</div>
+      <div class="note olive"><b>Tacit collusion</b> (watching rivals, no agreement): not illegal in itself. Facilitating practices, like swapping sensitive information, can be.</div>
+    </div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade3" data-title="ENADE · the shadow of the future" data-book="review#practice-enade-style-questions" data-book-label="Unit 5 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Match 4 · ENADE practice, while it is fresh</p>
+    <h2>(temptation − reward) ÷ (temptation − punishment)</h2>
+    <p class="lead">Alone first, then vote. Check your answer on the 3D screen: set the temptation and find where the verdict flips.</p>
+    <div class="enade stack" data-ids="u05-q08"></div>
+  </div>
+</section>
+
+<!-- =================================================================== MATCH 5 · WHO ANSWERS? -->
+<section class="screen opener open-odd" id="s-m5" data-title="Match 5 · Who will answer?" data-book="actions-responses#from-games-to-rivalry-in-the-field" data-book-label="5.6 From games to rivalry in the field">
+  <div class="inner">
+    <div class="league" data-at="5"></div>
+    <p class="eyebrow">Match 5 · Actions and responses · hands up, one hand only</p>
+    <h2>A regional supermarket chain cuts prices on 200 items in its home state. Who answers first?</h2>
+    <ul class="hands">
+      <li>The national chain with three stores in that state</li>
+      <li>Another regional chain in the same state, same size, same suppliers</li>
+      <li>A wholesale club (atacarejo) on the edge of the capital</li>
+      <li>A grocery-delivery app</li>
+    </ul>
+    <div class="go"><span>Then: would your answer change if the national chain made the cut, and the regional one had to decide?</span><button type="button" class="timer" data-seconds="150">Pairs · 2½ min</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-chen" data-title="Who is my competitor?" data-book="actions-responses#who-is-my-competitor-market-commonality-and-resource-similarity" data-book-label="5.6 Market commonality and resource similarity">
+  <div class="inner">
+    <p class="eyebrow">Match 5 · Try it · switch sides</p>
+    <h2>Rivalry is not symmetric</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 520 420" id="ch-svg" role="img" aria-label="A map with market commonality on the vertical axis and resource similarity on the horizontal axis. Rivals are dots. Switching sides moves the dots. The list beside gives each rival's position."></svg></div>
+      <div class="stack">
+        <div class="chips" id="ch-side">
+          <button type="button" class="chip" data-v="reg" aria-pressed="true">Seen from the regional chain</button>
+          <button type="button" class="chip" data-v="nat">Seen from the national chain</button>
+        </div>
+        <div class="verdict" id="ch-read"></div>
+        <p class="cards-hint">Market commonality is measured from each firm's side: how much of <i>its</i> business meets the rival. Positions are illustrative. Based on Chen (1996).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-amc" data-title="Will they answer? A predictor" data-book="actions-responses#awareness-motivation-and-capability" data-book-also="actions-responses#which-actions-draw-responses" data-book-label="5.6 Awareness, motivation and capability">
+  <div class="inner">
+    <p class="eyebrow">Match 5 · Try it · design the attack</p>
+    <h2>Café Aurora (60 shops, South) wants São Paulo, Grão Real's home</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <p style="margin:0">Grão Real has 300 shops. Choose how Café Aurora enters, and watch Grão Real's <b>awareness</b>, <b>motivation</b> and <b>capability</b>.</p>
+        <div class="chips" id="amc-moves">
+          <button type="button" class="chip" data-m="big" aria-pressed="true">15 central shops at once</button>
+          <button type="button" class="chip" data-m="slow">Slow roll-out where it is weak</button>
+          <button type="button" class="chip" data-m="kiosk">Office kiosks</button>
+          <button type="button" class="chip" data-m="other">Other cities first</button>
+          <button type="button" class="chip" data-m="price">20% price cut near its best shops</button>
+        </div>
+        <div class="amc" id="amc-bars"></div>
+      </div>
+      <div class="stack">
+        <div class="verdict" id="amc-read"></div>
+        <div class="note terra" id="amc-counter" hidden></div>
+        <p class="cards-hint">Café Aurora and Grão Real are illustrative (the book's worked example). Tactical moves (prices, promotions) are answered often and fast; strategic moves less often, but harder.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-forbear" data-title="Hostages in many markets" data-book="actions-responses#signals-reputation-and-mutual-forbearance" data-book-label="5.6 Signals, reputation and mutual forbearance">
+  <div class="inner">
+    <p class="eyebrow">Match 5 · Try it · attack one route</p>
+    <h2>Two airlines that meet on many routes fight less</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 360" id="fb-svg" role="img" aria-label="Six cities joined by routes. Each route is flown by airline A, airline B or both. When A cuts fares on one shared route, B's possible answers light up on every other shared route. The text beside counts them."></svg></div>
+      <div class="stack">
+        <div class="chips" id="fb-over">
+          <button type="button" class="chip" data-o="1">Meet on 1 route</button>
+          <button type="button" class="chip" data-o="4" aria-pressed="true">Meet on 4 routes</button>
+          <button type="button" class="chip" data-o="7">Meet on 7 routes</button>
+        </div>
+        <button type="button" class="btn" id="fb-attack">Airline A cuts fares on São Paulo–Rio</button>
+        <div class="verdict" id="fb-read"></div>
+        <p class="cards-hint">Gimeno and Woo (1996) studied over 3,000 US airline routes: the more routes two airlines shared, the higher the fares where they met. Good for the airlines; not for passengers. The map is illustrative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================== MATCH 6 · FIRST OR FAST? -->
+<section class="screen opener open-quote" id="s-m6" data-title="Match 6 · First or fast?" data-book="first-movers#what-the-evidence-says" data-book-label="5.7 What the evidence says">
+  <div class="inner">
+    <div class="league" data-at="6"></div>
+    <p class="eyebrow">Match 6 · Moving first, moving fast · bet first</p>
+    <blockquote class="big-quote">"The first firm into a market wins."</blockquote>
+    <div class="bet" data-bet="pioneers" data-answer="C" style="max-width:48em">
+      <span class="tag">Your bet</span>
+      <p style="margin:.2rem 0">Researchers traced the <b>pioneers</b> of about 50 product categories through historical sources. What share of the pioneers had <b>failed</b>?</p>
+      <div class="opts opts-row">
+        <button type="button" class="opt" data-k="A"><span class="k">A</span><span class="t">About 10%</span></button>
+        <button type="button" class="opt" data-k="B"><span class="k">B</span><span class="t">About 25%</span></button>
+        <button type="button" class="opt" data-k="C"><span class="k">C</span><span class="t">Almost half</span></button>
+        <button type="button" class="opt" data-k="D"><span class="k">D</span><span class="t">About 90%</span></button>
+      </div>
+      <p class="saved"></p>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-pioneers" data-title="The pioneers you never heard of" data-book="first-movers#what-the-evidence-says" data-book-also="first-movers#the-fast-second" data-book-label="5.7 The evidence and the fast second">
+  <div class="inner">
+    <p class="eyebrow">Match 6 · Try it · change what you look at</p>
+    <h2>Study only the survivors, and pioneering looks safe</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 340" id="pi-svg" role="img" aria-label="Fifty dots, one per pioneer. The views show only survivors, all pioneers with failures crossed out, and a timeline of when the later market leaders entered. The text beside summarises each view."></svg></div>
+      <div class="stack">
+        <div class="chips" id="pi-view">
+          <button type="button" class="chip" data-v="surv" aria-pressed="true">What the old databases saw</button>
+          <button type="button" class="chip" data-v="all">All the pioneers</button>
+          <button type="button" class="chip" data-v="lead">Who became the leader?</button>
+        </div>
+        <div class="verdict" id="pi-read"></div>
+        <p class="cards-hint">Dots are illustrative; the shares follow Golder and Tellis (1993): almost half of pioneers failed, and early market leaders entered about 13 years after the pioneer, on average.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-first" data-title="Should Bom Preço be first?" data-book="first-movers#why-being-first-can-pay" data-book-also="first-movers#why-being-first-can-hurt" data-book-label="5.7 Why being first can pay, and hurt">
+  <div class="inner">
+    <p class="eyebrow">Match 6 · In pairs · score it, then compare</p>
+    <h2>A regional supermarket chain could launch its delivery app before the national apps arrive</h2>
+    <div class="split wide-left">
+      <div class="scorecard" id="fm-card"></div>
+      <div class="stack">
+        <div class="verdict" id="fm-read"></div>
+        <div class="reveal-box" id="fm-book"><div class="note olive"><b>The book's reading:</b> weak learning, strong assets it already owns, moderate switching costs, moderate free riding, high uncertainty, moderate technology risk. First gives little it does not already have. Prepare to move fast, or partner, using the stores as the scarce asset.</div></div>
+        <button type="button" class="btn ghost" data-reveal="fm-book">Compare with the book</button>
+        <p class="cards-hint">Rede Bom Preço is illustrative. Lieberman and Montgomery's three advantages: learning, pre-empting scarce assets, buyer switching costs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-redqueen" data-title="Running to stay in place" data-book="hypercompetition#the-red-queen" data-book-also="hypercompetition#is-competition-really-getting-faster" data-book-label="5.8 The Red Queen">
+  <div class="inner">
+    <p class="eyebrow">Match 6 · Try it · run faster</p>
+    <h2>"It takes all the running you can do, to keep in the same place"</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 340" id="rq-svg" role="img" aria-label="Two lines over ten years: your capability and your lead over rivals. With rivals responding, capability rises but the lead stays small. The text beside gives the numbers."></svg></div>
+      <div class="stack">
+        <div class="sliders">
+          <div class="slider"><label>Your competitive actions per year <output for="rq-a"></output></label><input type="range" id="rq-a" min="0" max="10" value="5"></div>
+        </div>
+        <div class="chips"><button type="button" class="chip" id="rq-resp" aria-pressed="true">Rivals respond</button></div>
+        <div class="verdict" id="rq-read"></div>
+        <p class="cards-hint">A stylised model, not data. Derfus and colleagues (2008) found that firms that acted more performed better, but their actions triggered rivals' actions, which cut the gain. Standing still means falling behind. Is competition getting faster everywhere? The evidence says: in some industries and periods, not as a general law.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-flex" data-title="Commit or wait?" data-book="hypercompetition#commitment-or-flexibility" data-book-also="hypercompetition#strategic-flexibility" data-book-label="5.8 Commitment or flexibility?">
+  <div class="inner">
+    <p class="eyebrow">Match 6 · Try it · how sure are you?</p>
+    <h2>Movel: build the big battery plant now, or a pilot line?</h2>
+    <div class="split wide-left">
+      <div class="visual"><svg viewBox="0 0 560 330" id="fx-svg" role="img" aria-label="Expected value of committing to the big plant rises with the probability that battery technology stays the same, crossing its cost of 300 at about 56%. The text beside gives the values."></svg></div>
+      <div class="stack">
+        <div class="sliders"><div class="slider"><label>Chance that today's battery technology lasts ten years <output for="fx-p"></output></label><input type="range" id="fx-p" min="0" max="100" step="5" value="50" data-suffix="%"></div></div>
+        <div class="verdict" id="fx-read"></div>
+        <div class="note"><b>Volberda's paradox.</b> Too much commitment → <b>rigid</b>. Too much flexibility → <b>chaotic</b>. Commit firmly to the few things rivals cannot copy; stay flexible in the rest.</div>
+        <p class="cards-hint">Movel and its numbers are illustrative (the book's worked example). Later investments are left out; Unit 6 values such options properly.</p>
+      </div>
+    </div>
+    <div class="working" data-fn="flex" hidden></div>
+  </div>
+</section>
+
+<!-- =================================================================== FINAL · THE CASE, LAST -->
+<section class="screen opener open-case" id="s-final" data-title="Final · The delivery-app war" data-book="" data-book-label="Opening case: the delivery-app war">
+  <div class="inner">
+    <div class="league" data-at="7"></div>
+    <p class="eyebrow">The final · the unit's case, read with everything you played</p>
+    <h2>The delivery-app war</h2>
+    <div class="story">
+      <p>In the late 2010s ordering meals by app became a habit in Brazil's big cities. iFood had grown early and fast. Then the challengers came with deep pockets: Uber Eats, Rappi, and 99 (owned by China's Didi). The plan was simple: buy share with discounts, free delivery and lower commissions, and hope customers and restaurants would stay.</p>
+      <p>Consumers ate cheaply; the apps lost money. Uber Eats stopped delivering restaurant meals in Brazil in 2022; 99 closed its food service a year later. iFood came out larger, and CADE looked at its exclusivity contracts with restaurants. Then the game restarted: 99 announced its return, and Meituan announced its own entry.</p>
+    </div>
+    <div class="go"><span><b>Why did well-funded challengers give up?</b> Answer with the name of one match from today.</span><button type="button" class="timer" data-seconds="120">Pairs · 2 min</button></div>
+  </div>
+</section>
+
+<section class="screen" id="s-replay" data-title="The war, match by match" data-book="commitment#reputation-limit-pricing-and-predation" data-book-label="5.4 Worked example: back to the delivery-app war">
+  <div class="inner">
+    <p class="eyebrow">The final · the replay · one match at a time</p>
+    <h2>Six lenses on one war</h2>
+    <div class="split wide-right">
+    <div class="replay-board" id="rp-board" aria-hidden="true"></div>
+    <div>
+    <div class="steps build" data-mode="all" id="rp-steps">
+      <div class="step"><p><b>Match 1 · Dilemma.</b> Each app's discount was its best move whatever the others did. Together they burned money: a prisoner's dilemma in discounts.</p></div>
+      <div class="step"><p><b>Match 2 · Weapon.</b> The fight was on <b>price</b>, for a service customers saw as much the same: the Bertrand trap, until someone differentiates.</p></div>
+      <div class="step"><p><b>Match 3 · Credibility.</b> The leader's network of restaurants and riders, its data and its financial backing made fighting a <b>credible</b> answer. The challengers counted on being accommodated and met the fight branch.</p></div>
+      <div class="step"><p><b>Match 4 · Exit.</b> A rival that plans to leave has no future to protect. Hence the discount spirals near the end, and the "known end" of each challenger.</p></div>
+      <div class="step"><p><b>Match 5 · Response.</b> The challengers attacked the leader's <b>core</b> market, head on, in public: maximum awareness, maximum motivation, and the leader had the capability.</p></div>
+      <div class="step"><p><b>Match 6 · Timing.</b> Early growth plus network effects (Unit 9) gave the leader switching costs; exclusivity contracts were another commitment, and the point where CADE stepped in.</p></div>
+    </div>
+    <div class="steps-bar"><button type="button" class="btn ghost prev-step">← Back</button><button type="button" class="btn next-step">Next lens →</button><span class="pos"></span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-parts" data-title="Change the game" data-book="using-game-theory#changing-the-game" data-book-label="5.9 Changing the game (PARTS)">
+  <div class="inner">
+    <p class="eyebrow">The final · Try it · five levers</p>
+    <h2>The best move may be to change the game, not to play it better</h2>
+    <p class="lead">You advise the next challenger. Open each lever: what could it change, instead of another discount war?</p>
+    <div class="cols-5 parts" id="parts">
+      <button type="button" class="card lever" data-p="P"><h3>Players</h3><p class="muted">Who is in the game?</p><p class="pv">Bring restaurants in as partners or part-owners; recruit a big retail chain or a bank as a complementor.</p></button>
+      <button type="button" class="card lever" data-p="A"><h3>Added values</h3><p class="muted">Raise yours, lower theirs</p><p class="pv">Something the leader lacks: a different fleet model, grocery and pharmacy, a payments wallet already in millions of phones.</p></button>
+      <button type="button" class="card lever" data-p="R"><h3>Rules</h3><p class="muted">Change how it is played</p><p class="pv">No exclusivity, lower fixed commissions, guaranteed rider pay; ask CADE to keep restaurants free to join any app.</p></button>
+      <button type="button" class="card lever" data-p="T"><h3>Tactics</h3><p class="muted">Change what they believe</p><p class="pv">Signal a long, funded commitment, or signal a niche the leader will not bother to defend (low awareness, low motivation).</p></button>
+      <button type="button" class="card lever" data-p="S"><h3>Scope</h3><p class="muted">Link or separate games</p><p class="pv">Start in cities or segments the leader does not prize; or link delivery to rides, where you are strong and the leader is not.</p></button>
+    </div>
+    <p class="cards-hint" style="margin-top:.8rem">Brandenburger and Nalebuff (1996). These levers are ideas for discussion, not a description of any company's plans.</p>
+  </div>
+</section>
+
+<section class="screen pause" id="s-advise" data-title="Teams · advise the challenger" data-book="using-game-theory#a-checklist-for-strategic-interaction" data-book-label="5.9 A checklist for strategic interaction">
+  <div class="inner">
+    <span class="pause-badge">Teams · 10 min · one page</span>
+    <h2>Your advice to the next challenger, in eight questions</h2>
+    <div class="split even">
+      <ol class="checklist">
+        <li><b>Game.</b> Who plays? Who are you tempted to forget (restaurants, riders, CADE)?</li>
+        <li><b>Rival's shoes.</b> The leader's best response to your entry?</li>
+        <li><b>Weapon.</b> Price, or something softer?</li>
+        <li><b>Credibility.</b> Which threats are real? What commitment could you make?</li>
+        <li><b>Future.</b> Will you meet again, in other markets?</li>
+        <li><b>Response.</b> Is the leader aware, motivated, capable?</li>
+        <li><b>Timing.</b> First, fast second, or partner?</li>
+        <li><b>Change the game.</b> Which PARTS lever?</li>
+      </ol>
+      <div class="stack">
+        <div class="bet" data-bet="final" data-answer="">
+          <span class="tag">Your team's verdict</span>
+          <div class="opts">
+            <button type="button" class="opt" data-k="A"><span class="k">A</span><span class="t">Enter head-on, outspend on discounts</span></button>
+            <button type="button" class="opt" data-k="B"><span class="k">B</span><span class="t">Enter a niche the leader will not defend, then grow</span></button>
+            <button type="button" class="opt" data-k="C"><span class="k">C</span><span class="t">Change the game: different rules or partners</span></button>
+            <button type="button" class="opt" data-k="D"><span class="k">D</span><span class="t">Do not enter</span></button>
+          </div>
+          <p class="saved"></p>
+        </div>
+        <button type="button" class="timer" data-seconds="600">Teams · 10 min</button>
+        <p class="cards-hint">There is no single right answer. The professor picks two teams with different verdicts: each defends it with two of the eight questions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-limits" data-title="Back to your number" data-book="using-game-theory#what-game-theory-cannot-do" data-book-label="5.9 What game theory cannot do">
+  <div class="inner">
+    <p class="eyebrow">Close · back to the warm-up</p>
+    <h2>Game theory says the answer was 0. Who won?</h2>
+    <div class="split wide-left">
+      <div class="stack">
+        <div class="visual"><svg viewBox="0 0 560 330" id="guess-svg2" role="img" aria-label="The class's numbers again, with the steps of reasoning marked: 50, 33, 22, 15 and 0."></svg></div>
+      </div>
+      <div class="stack">
+        <p style="margin:0">If everyone reasons all the way, the only equilibrium is <b>0</b>. Real classes stop after one or two steps, and the winner is the one who guessed <b>how far the others would think</b>.</p>
+        <div class="cols-2" style="font-size:.88em">
+          <div class="note terra"><b>What game theory cannot do.</b> Real games are too big; many have several equilibria; results flip with small changes in timing or information; people are not perfectly rational.</div>
+          <div class="note olive"><b>What it can do.</b> Force you to describe the game and put yourself in the rival's shoes. A way of thinking, not a calculating machine. Unit 6 takes the people seriously.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen tight" id="s-enade4" data-title="ENADE · responses and timing" data-book="review#practice-enade-style-questions" data-book-label="Unit 5 ENADE practice (all ten)">
+  <div class="inner">
+    <p class="eyebrow">Close · ENADE practice</p>
+    <h2>Matches 5 and 6 in one question</h2>
+    <p class="lead">Alone first, then vote with your fingers.</p>
+    <div class="enade stack" data-ids="u05-q09"></div>
+  </div>
+</section>
+
+<!-- =================================================================== CLOSE -->
+<section class="screen" id="s-exit" data-title="Exit ticket" data-book="review#closing-case" data-book-label="Closing case: Cimentos Serrano">
+  <div class="inner">
+    <p class="eyebrow">Close · Exit ticket</p>
+    <h2>Before you leave</h2>
+    <div class="cols-2">
+      <div class="card"><h3>Answer in one or two sentences each:</h3>
+        <ol>
+          <li>Why can two rational rivals end up in a price war that both regret?</li>
+          <li>What made the threat in Match 3 believable, once it became believable?</li>
+          <li>What is still unclear to you?</li>
+        </ol>
+        <p class="cards-hint">The professor will ask some of you to read your answers.</p>
+      </div>
+      <div class="stack">
+        <div class="note"><b>Before next class:</b> read the Unit 5 chapter, especially sections 5.2 to 5.5, and work through the closing case <i>Cimentos Serrano and the new plant</i>: build now, expand slowly, or wait and fight? And what should the legal director say about "talking to Planalto"?</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="s-research" data-title="Pathway to research" data-book="research" data-book-label="Unit 5 pathway to research">
+  <div class="inner">
+    <p class="eyebrow">Optional · for after class</p>
+    <h2>Pathway to research</h2>
+    <p class="lead">Three research papers behind this unit, for anyone who wants to read the work the textbook is built from. Not required for the class or the exam.</p>
+    <ol class="stack research-list">
+      <li><b>Lieberman &amp; Montgomery (1988).</b> <i>First-mover advantages</i>. <span class="tag">Conceptual · accessible</span><br>The three mechanisms and the disadvantages behind Match 6.</li>
+      <li><b>Chen (1996).</b> <i>Competitor analysis and interfirm rivalry</i>. <span class="tag">Conceptual · accessible</span><br>Market commonality, resource similarity and the asymmetry of rivalry (Match 5).</li>
+      <li><b>Gimeno &amp; Woo (1996).</b> <i>Hypercompetition in a multimarket environment</i>. <span class="tag">Empirical · demanding</span><br>Thousands of airline routes: meeting in many markets softens rivalry.</li>
+    </ol>
+    <p class="note">The book page gives each full reference with its link, what to look for, and a question to take to the paper.</p>
+  </div>
+</section>
+
+<section class="screen" id="s-summary" data-title="Summary and references" data-book="review#summary" data-book-also="review#key-terms review#references" data-book-label="Unit 5 summary, key terms and references">
+  <div class="inner">
+    <p class="eyebrow">Unit 5 · Summary</p>
+    <h2>What to take away from this unit</h2>
+    <div class="split wide-left">
+      <div class="stack" style="font-size:.8em">
+        <p><b>5.1 Strategic decisions.</b> Your result depends on others who are deciding too. Describe the game: players, actions, payoffs, timing, information. Look forward, reason back. Most business games are not zero-sum.</p>
+        <p><b>5.2 Simultaneous games.</b> Dominant strategies, Nash equilibrium. The prisoner's dilemma explains price, advertising and capacity wars. Coordination games need focal points; chicken rewards whoever commits first.</p>
+        <p><b>5.3 Price or capacity.</b> Bertrand: two identical firms can push price to cost. Cournot: committed capacity keeps prices above cost, falling as firms enter. Escape by differentiating, limiting capacity, raising switching costs.</p>
+        <p><b>5.4 Commitment.</b> Backward induction exposes empty threats. Visible, irreversible commitments tied to the response make threats credible: the value of inflexibility. Predation is illegal.</p>
+        <p><b>5.5 Repeated games.</b> The shadow of the future sustains tacit collusion when d ≥ (T − R) ÷ (T − P); few firms, transparency and multimarket contact help. Cartels are illegal; leniency turns them back into a dilemma.</p>
+        <p><b>5.6 Responses.</b> Market commonality and resource similarity; awareness, motivation, capability; mutual forbearance.</p>
+        <p><b>5.7–5.8 Timing.</b> First-mover advantages are real but conditional; many pioneers fail; the fast second. The Red Queen; commitment versus flexibility.</p>
+        <p><b>5.9 Using it well.</b> A way of thinking, not a calculator. Change the game (PARTS).</p>
+      </div>
+      <div class="stack">
+        <div class="card soft" style="font-size:.8em">
+          <h3>Main references</h3>
+          <p>Powell, T. C. (2006). Game theory in strategy. In <i>The Oxford handbook of strategy</i>.</p>
+          <p>Volberda, H. W. (2006). Strategic flexibility. In <i>The Oxford handbook of strategy</i>.</p>
+          <p>Dixit, A. K., &amp; Nalebuff, B. J. (2008). <i>The art of strategy</i>.</p>
+          <p>Besanko, D., Dranove, D., Shanley, M., &amp; Schaefer, S. (2017). <i>Economics of strategy</i>.</p>
+          <p>Chen, M.-J. (1996). Competitor analysis and interfirm rivalry. <i>Academy of Management Review</i>.</p>
+          <p>Brandenburger, A. M., &amp; Nalebuff, B. J. (1996). <i>Co-opetition</i>.</p>
+        </div>
+        <div class="card soft next-unit" style="font-size:.85em"><h3>Where next</h3>
+          <p><a href="../../book/en/unit-05/review/" target="_blank" rel="noopener">Unit 5 review in the book</a> (summary, key terms, questions, all ten ENADE items, references)</p>
+          <p><b>Next: Unit 6 · Behavioral strategy</b> <span class="muted">(slidebook coming soon)</span></p>
+          <p><a href="../unit-04/">Previous: Unit 4</a> · <a href="../">All slidebooks</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="questions.js"></script>
+<script src="../assets/slidebook.js"></script>
+<script src="../assets/depth.js"></script>
+<script src="unit.js"></script>
+</body>
+</html>

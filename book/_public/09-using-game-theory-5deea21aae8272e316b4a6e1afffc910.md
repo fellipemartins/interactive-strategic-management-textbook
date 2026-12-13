@@ -2,12 +2,24 @@
 title: "5.9 Using game theory well"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-05/index.html#s-guess)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Game theory rarely gives a manager a number to act on. Real games have too many players, too many options and too much uncertainty for exact solutions. Its value lies elsewhere: it forces you to think about your rivals' reasoning, it explains outcomes that look irrational, and it shows that the best move is often to **change the game** rather than to play it better. This section sums up what game theory can and cannot do, and offers a checklist for using it.
 :::
 
 ## What game theory cannot do
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Warm-up · pick a number](../../slides/unit-05/index.html#s-guess)
+:::
+<!-- slides-link -->
 
 Powell (2006) and many others have listed the limits of game theory as a guide to strategy. Four matter most.
 
@@ -26,6 +38,12 @@ None of this makes game theory useless. It makes it **a way of thinking rather t
 
 ## Changing the game
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Change the game](../../slides/unit-05/index.html#s-parts)
+:::
+<!-- slides-link -->
+
 Most of this unit took the game as given and asked how to play it. Brandenburger and Nalebuff (1996) argued that the biggest gains often come from **changing the game itself**. They proposed five levers, remembered by the acronym **PARTS**:
 
 | Lever | Question | Example |
@@ -41,6 +59,12 @@ The examples show how the tools of this unit fit together. A commitment (section
 The lesson echoes section 5.1: business games are rarely zero-sum. A move that makes the whole pie bigger, or that ends a destructive war, may help a firm more than any clever tactic within the existing game.
 
 ## A checklist for strategic interaction
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Teams · advise the challenger](../../slides/unit-05/index.html#s-advise)
+:::
+<!-- slides-link -->
 
 Before a significant competitive move (a price change, an entry, a capacity expansion, a response to a rival), work through these questions.
 

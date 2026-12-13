@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 4 · AI as analyst, you as auditor · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 64px; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .slips { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .slip { border: 1px dashed var(--muted); padding: 4mm 5mm; min-height: 62mm; font-size: 10pt; }
+  .slip h3 { font-size: 11pt; margin: 0 0 2mm; color: var(--deep); }
+  .slip .line { border-bottom: 1px solid var(--rule); height: 7mm; }
+  .slip table td, .slip table th { padding: 1.2mm 2mm; font-size: 9.5pt; }
+  .tally td { height: 9mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+  .prompt { font-family: ui-monospace, Menlo, monospace; font-size: 9.5pt; background: #faf6ec; border: 1px solid var(--rule); border-radius: 2mm; padding: 3mm 4mm; white-space: pre-wrap; }
+  .ck td:first-child { width: 8mm; text-align: center; font-weight: bold; }
+  .ck td.m { width: 22mm; }
+</style>
+</head>
+<body>
+<script src="../../../topbar.js" data-root="../../../"></script>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 4 activity · instructor guide (2 pages) and the team audit sheet (page 3, one per team).</span>
+  <span style="flex:1"></span>
+  <a href="../#s-act" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<!-- ============================================================ 1. INSTRUCTOR GUIDE -->
+<section class="sheet">
+  <p class="kicker">Unit 4 · AI activity 1 of 2 · Instructor guide</p>
+  <h1>AI as analyst, you as auditor</h1>
+  <p class="who">About 45 minutes · teams of four · one AI-written analysis per team (printed beforehand, or generated in class by one person per team)</p>
+
+  <h2>Purpose</h2>
+  <p>Students apply the five tools of the unit by <b>auditing</b> an industry analysis written by an AI tool. Auditing needs a better grasp of the theory than writing: to see that a force has no verdict, or that a conclusion was never checked against real profits, you must know what a good analysis does. The activity also shows how fluent text can hide invented numbers and unexamined assumptions (section 4.9).</p>
+
+  <h2>Before class (15 min)</h2>
+  <ol>
+    <li>Choose three of the committee's industries: <b>pharmacy chains</b>, <b>cement</b>, <b>food-delivery apps</b> (or industries your students know well).</li>
+    <li>Paste the prompt below into any general AI assistant, once per industry. Do <b>not</b> correct the output. Print one copy per team (two teams per industry is fine).</li>
+    <li>Read each output yourself and note two or three problems, so you can steer teams that find nothing.</li>
+  </ol>
+  <div class="prompt">Write an industry analysis of [INDUSTRY] in Brazil for an investment committee. Use Porter's five forces and a PESTEL analysis. Give each force a score from 1 to 5, include relevant statistics, and finish with a recommendation on whether to invest in this industry. Maximum 600 words.</div>
+  <p style="font-size:10pt">The prompt deliberately invites typical weaknesses: scores that get averaged, statistics without sources, lists of PESTEL factors with no chain to a force. If your assistant can search the web, ask it to work <b>without</b> searching, so that numbers have to be checked.</p>
+
+  <h2>Running it</h2>
+  <table>
+    <tr><th style="width:22mm">Time</th><th>What happens</th></tr>
+    <tr><td>5 min</td><td>Warm-up on the slides: the whole class marks the gym analysis with the red pen. Six flaws, two sentences that are fine.</td></tr>
+    <tr><td>5 min</td><td>Hand out the AI texts and audit sheets. Teams assign the four roles: reader, fact checker, theorist, sceptic.</td></tr>
+    <tr><td>15 min</td><td>Audit. Teams number each problem with the checklist item it breaks (sheet, page 3).</td></tr>
+    <tr><td>10 min</td><td>Rewrite: each team rewrites the worst-handled force as evidence → verdict → effect on price or cost, and gives a verdict on the AI's analysis.</td></tr>
+    <tr><td>10 min</td><td>Debrief on the slides, one question at a time.</td></tr>
+  </table>
+
+  <h2>What teams usually find</h2>
+  <ul>
+    <li>Forces described but never judged; or judged with a score and no reason (items 2, 3).</li>
+    <li>An average of the five scores presented as the conclusion (item 4).</li>
+    <li>"The market is growing, so it is attractive" (item 4, and the growth fallacy in 4.5).</li>
+    <li>Precise statistics with no source, some of which cannot be found anywhere (item 7).</li>
+    <li>No industry definition; no check against the profits the industry actually earns; nothing on change (items 1, 5, 6).</li>
+    <li>A PESTEL list in which most factors never reach a force (section 4.8).</li>
+  </ul>
+</section>
+
+<section class="sheet">
+  <p class="kicker">Unit 4 · AI activity · Instructor guide (continued)</p>
+  <h2>Debrief questions, in this order</h2>
+  <ol>
+    <li>Which checklist item failed most often across the teams? Why is the AI weak exactly there?</li>
+    <li>Did you find a number you could not trace? How confident did it sound?</li>
+    <li>What did the AI do well, faster than you could? How would you split the work next time?</li>
+    <li>The AI also has a "worldview": it repeats what was most written about. What would it miss in your industry?</li>
+  </ol>
+
+  <h2>The idea to land</h2>
+  <div class="box">An AI tool is a fast first-draft analyst and a poor judge. It is good at <b>listing</b>; the theory of this unit is about <b>judging</b>: which force decides the industry's profits, how we know, and whether the verdict matches the profits the industry really earns. The analyst's job does not disappear; it moves from writing to auditing, and auditing needs more theory, not less.</div>
+
+  <h2>Good practice to state explicitly</h2>
+  <ul>
+    <li>Attach a source to every number. Mark each statement as <i>fact (source)</i>, <i>estimate</i> or <i>assumption</i>.</li>
+    <li>Never let an average of scores stand in for a verdict.</li>
+    <li>Use the AI to widen the search (what am I missing?) and yourself to narrow it (what decides this?).</li>
+    <li>Ask the AI to argue against its own conclusion: a cheap red team (section 4.9).</li>
+  </ul>
+
+  <h2>If AI is not available</h2>
+  <p>Use the offline screen in the slidebook ("Chains, not lists"): teams write six PESTEL factors for their industry, swap sheets, turn each factor into a chain <i>factor → trend → force → price or cost → implication</i> or cross it out, then audit the other team's chains with checklist items 3, 6 and 7.</p>
+
+  <h2>Assessment (optional)</h2>
+  <p>Collect the rewritten force. A good answer has evidence with a source, a verdict with a reason, and an effect stated on price or cost. A list of facts with a score earns little credit, however long.</p>
+</section>
+
+<!-- ============================================================ 2. TEAM AUDIT SHEET -->
+<section class="sheet">
+  <p class="kicker">Unit 4 · Team audit sheet</p>
+  <h1>Audit of an AI industry analysis</h1>
+  <p class="who">Industry: ____________________________ · Team: ____________________________</p>
+  <p><b>Roles:</b> reader ______________ · fact checker ______________ · theorist ______________ · sceptic ______________</p>
+  <table class="ck">
+    <tr><th>#</th><th>Checklist</th><th class="m">Pass / fail</th><th>Where, and why</th></tr>
+    <tr><td>1</td><td>Is the industry defined (product, customers, place)?</td><td></td><td></td></tr>
+    <tr><td>2</td><td>Does each force have evidence and a verdict?</td><td></td><td></td></tr>
+    <tr><td>3</td><td>Does each force reach price or cost?</td><td></td><td></td></tr>
+    <tr><td>4</td><td>Is there an overall conclusion, not an average of scores?</td><td></td><td></td></tr>
+    <tr><td>5</td><td>Is the conclusion checked against actual profits?</td><td></td><td></td></tr>
+    <tr><td>6</td><td>Does it say how the forces are changing?</td><td></td><td></td></tr>
+    <tr><td>7</td><td>Does every number have a source? Could any be invented?</td><td></td><td></td></tr>
+    <tr><td>8</td><td>Whose worldview is this? What would an outsider see that it does not?</td><td></td><td></td></tr>
+  </table>
+  <h2>The force the AI should have written</h2>
+  <table>
+    <tr><th style="width:32mm">Force</th><td></td></tr>
+    <tr><th>Evidence (source)</th><td style="height:22mm"></td></tr>
+    <tr><th>Verdict, and why</th><td style="height:18mm"></td></tr>
+    <tr><th>Effect on price or cost</th><td style="height:14mm"></td></tr>
+  </table>
+  <p><b>Would you invest on the basis of this AI analysis?</b> &nbsp; ☐ Yes &nbsp; ☐ With changes &nbsp; ☐ No &nbsp; Because: ____________________________________________</p>
+</section>
+</body>
+</html>

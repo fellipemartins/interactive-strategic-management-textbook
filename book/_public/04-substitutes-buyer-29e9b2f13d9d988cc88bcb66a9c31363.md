@@ -2,12 +2,24 @@
 title: "4.4 Substitutes, buyers and suppliers"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-04/index.html#s-force-sort)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 An industry does not only compete with itself. It competes with **other industries** that meet the same need in a different way (a bus instead of a plane, a video call instead of a business trip). It competes with its **customers**, who want to pay less, and with its **suppliers**, who want to be paid more. The same logic runs through all three: whoever has better alternatives, and is harder to replace, captures more of the value. This is the added-value idea of Unit 3, applied to whole industries.
 :::
 
 ## The threat of substitutes
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Which force is it?](../../slides/unit-04/index.html#s-force-sort)
+:::
+<!-- slides-link -->
 
 A **substitute** performs the same or a similar function as the industry's product by a different means (Porter, 2008). Videoconferencing is a substitute for business travel; e-mail for the post; bottled water and juices for soft drinks; a used car for a new one; doing it yourself (cooking at home, filing your own taxes) for buying a service.
 
@@ -25,6 +37,12 @@ Three warnings help to apply this force well.
 **Substitutes can also expand an industry.** The same logic run backwards shows that an industry gains when substitutes become worse or more expensive. A rise in fuel prices helps bus companies; a fall in the quality of public transport helps ride-hailing apps.
 
 ## The bargaining power of buyers
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Five forces, one question](../../slides/unit-04/index.html#s-forces-expo)
+:::
+<!-- slides-link -->
 
 Powerful buyers capture more value by forcing prices down, demanding better quality or more service, or playing suppliers against each other (Porter, 2008). Their power has two distinct sources: **leverage** in negotiation and **price sensitivity**. It helps to keep them apart, because a buyer can have one without the other.
 
@@ -46,6 +64,12 @@ Powerful buyers capture more value by forcing prices down, demanding better qual
 The distinction explains some apparent puzzles. Hospitals are large and well informed buyers, but they are often *not* very price-sensitive when buying a heart valve, because a failure would be catastrophic. A small restaurant has no leverage with its gas supplier, but it is extremely price-sensitive, because its margins are thin. **Consumers** buying individually usually have little leverage, but the internet has raised their information and lowered their search costs, and therefore increased their power in many industries.
 
 ## The bargaining power of suppliers
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Five forces, one question](../../slides/unit-04/index.html#s-forces-expo)
+:::
+<!-- slides-link -->
 
 Suppliers of inputs (raw materials, components, labour, capital, services) capture more of the value by charging higher prices, limiting quality or shifting costs to the industry. Supplier power **mirrors** buyer power. A supplier group is powerful when (Porter, 2008; Pitkethly, 2006):
 
@@ -78,6 +102,12 @@ Brazil is a significant producer of cocoa, grown mostly by many small and medium
 :::
 
 ## Complements: the missing force?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Five forces, one question](../../slides/unit-04/index.html#s-forces-expo)
+:::
+<!-- slides-link -->
 
 Porter's five forces leave out one group of players that Unit 3 placed at the centre of the value net: **complementors**, whose products make the industry's product more valuable. Porter (2008) treats complements as a factor that works *through* the five forces (good complements raise buyers' willingness to pay; complementors who become too powerful capture value like suppliers), rather than as a sixth force. Others, starting with Brandenburger and Nalebuff, argue that complements deserve a place of their own, because they bring **cooperation** into the picture: industries often grow when they work with their complementors, not only when they bargain with them. Section 4.6 returns to this criticism.
 

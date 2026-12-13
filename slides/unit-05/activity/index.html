@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 5 · The crossroads, every week · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee; --olive: #6b6a2e; --terra: #b0563a;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 64px; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .pay { width: auto; margin: 2mm 0 3mm; }
+  .pay td, .pay th { text-align: center; padding: 2mm 5mm; }
+  .pay td.l { text-align: left; font-weight: bold; background: var(--soft); color: var(--deep); }
+  /* cards */
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 4mm; }
+  .card { border: 1px dashed var(--muted); height: 60mm; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2mm; }
+  .card b { font-size: 40pt; letter-spacing: .06em; }
+  .card span { font-size: 9.5pt; color: var(--muted); }
+  .card.hi b { color: var(--olive); }
+  .card.lo b { color: var(--terra); }
+  /* score sheet */
+  .score td, .score th { text-align: center; padding: 1.4mm 2mm; font-size: 10pt; }
+  .score td { height: 8.5mm; }
+  .score td:first-child, .score th:first-child { width: 16mm; white-space: nowrap; }
+  .score .tot td { font-weight: bold; background: #faf6ec; }
+  .names { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin: 2mm 0 3mm; font-size: 10.5pt; }
+  .names div { border-bottom: 1px solid var(--rule); padding-bottom: 1mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+</style>
+</head>
+<body>
+<script src="../../../topbar.js" data-root="../../../"></script>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 5 activity · instructor guide (3 pages), HIGH/LOW cards (page 4, one HIGH and one LOW per student) and the score sheet (page 5, one per pair).</span>
+  <span style="flex:1"></span>
+  <a href="../#s-m4" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<!-- ============================================================ 1. INSTRUCTOR GUIDE -->
+<section class="sheet">
+  <p class="kicker">Unit 5 · Match 4 · Instructor guide</p>
+  <h1>The crossroads, every week</h1>
+  <p class="who">About 25 minutes of play and 10 of debrief · students in pairs, each pair a market with two filling stations · a die, or the die on the slidebook screen</p>
+
+  <h2>Purpose</h2>
+  <p>In Match 1 most pairs ended at LOW, LOW. Here the same pairs play the same game <b>many times</b>. Students feel, before any formula, why a future can hold a high price without any agreement (the <b>shadow of the future</b>, section 5.5), and why a <b>known last round</b> unravels the game from the end.</p>
+
+  <h2>The payoffs (same as Match 1)</h2>
+  <p>Weekly profit of each station, in R$ thousand. The first number is yours, the second your rival's.</p>
+  <table class="pay">
+    <tr><th></th><th>Rival HIGH</th><th>Rival LOW</th></tr>
+    <tr><td class="l">You HIGH</td><td>10 , 10</td><td>4 , 14</td></tr>
+    <tr><td class="l">You LOW</td><td>14 , 4</td><td>6 , 6</td></tr>
+  </table>
+
+  <h2>Running it</h2>
+  <table>
+    <tr><th style="width:22mm">Time</th><th>What happens</th></tr>
+    <tr><td>3 min</td><td>Form pairs (or keep the Match 1 pairs). Hand out cards and sheets. Read the rules aloud from the Match 4 screen. <b>No talking about prices</b>: talking is what cartels do, and it is a crime.</td></tr>
+    <tr><td>12 min</td><td><b>Game 1 · unknown end.</b> Each round: both students pick a card in secret, show on "three", write both profits. Then you count hands (both HIGH / one each / both LOW) and enter them on the scoreboard, and roll. The game goes on unless the die shows <b>6</b> (a chance of 5 in 6 to continue). Nobody, not even you, knows when it ends. Expect 4 to 10 rounds.</td></tr>
+    <tr><td>8 min</td><td><b>Game 2 · known end.</b> Announce before round 1: exactly <b>six</b> rounds. Same pairs, same procedure, no die. Keep counting hands each round.</td></tr>
+    <tr><td>2 min</td><td>Pairs add up their totals. Ask for the highest pair total in each game.</td></tr>
+    <tr><td>10 min</td><td>Debrief on the slides (the next two screens), then the 3D screen on the shadow of the future.</td></tr>
+  </table>
+
+</section>
+
+<section class="sheet">
+  <p class="kicker">Unit 5 · Match 4 · Instructor guide (continued)</p>
+  <h2>Before class (10 min)</h2>
+  <ol>
+    <li>Print page 4 (the cards): one HIGH and one LOW card per student. Paper with a word written on it works too.</li>
+    <li>Print page 5 (the score sheet): one per pair.</li>
+    <li>Decide whether you will roll a real die or use the one on the "How many pairs kept the price high?" screen. The screen also keeps the class scoreboard.</li>
+  </ol>
+
+  <div class="box"><b>If the die ends game 1 after one or two rounds</b>, say so openly: that is what an uncertain end means. Then play a second unknown-end game before the known-end one. If it runs past ten rounds, stop it and say the die would have stopped it soon; the averages do not change.</div>
+
+  <h2>What classes usually do</h2>
+  <ul>
+    <li><b>Game 1:</b> more pairs at HIGH, HIGH than in Match 1, and the share often <b>rises</b> over the rounds. A pair where one student cut once tends to fall to LOW, LOW for a round or two (punishment), and then some climb back.</li>
+    <li><b>Game 2:</b> similar in the first rounds, then LOW appears near the end: most in round 6, some already in round 5. A few students reason all the way back and cut from round 1.</li>
+    <li>On the scoreboard the two lines separate near the known end. Point at the dashed line and ask why the drop starts <b>before</b> it.</li>
+  </ul>
+
+  <h2>Debrief questions, in this order</h2>
+  <ol>
+    <li>In game 1, what kept you at HIGH? What did you do after your partner went LOW once?</li>
+    <li>In game 2, in which round did LOW start? Why there?</li>
+    <li>If you both knew round six would be a price war, what about round five? And four?</li>
+    <li>Nobody spoke, and many prices stayed high. Was that a cartel? (No: tacit collusion, section 5.5; CADE punishes agreements, not watching rivals.)</li>
+  </ol>
+
+</section>
+
+<section class="sheet">
+  <p class="kicker">Unit 5 · Match 4 · Instructor guide (continued)</p>
+  <h2>The idea to land</h2>
+  <div class="box">Cutting the price gains 4 once and loses 4 in every week that follows. When the future weighs enough (the shadow of the future, <i>d</i> ≥ 0.5 with these payoffs), keeping the price high pays without any agreement. Three things weaken it: a future that weighs little (high interest, a firm about to exit), a cut that rivals notice late (secret discounts), and a <b>known end</b>, which unravels from the last round back.</div>
+
+  <h2>Links to the slides</h2>
+  <ul>
+    <li><b>Scoreboard screen:</b> the professor enters the counts each round; the chart compares game 1 and game 2 by round.</li>
+    <li><b>"How much does next week weigh today?" (3D):</b> distance stands for time; students move <i>d</i>, the temptation and the delay before rivals notice.</li>
+    <li><b>Strategy league:</b> the rules students used (tit for tat, grim trigger, always LOW) play each other; Axelrod's tournaments.</li>
+    <li><b>Easier or harder to collude?</b> and the CADE leniency screen close the match.</li>
+  </ul>
+
+  <h2>Variations</h2>
+  <ul>
+    <li><b>Secret discounts:</b> in a second unknown-end game, players see the rival's card only every <b>second</b> round. Cooperation is harder: this is the "weeks before the rival notices" slider.</li>
+    <li><b>Large class:</b> run the game in pairs but count hands only in two or three rows of the room.</li>
+    <li><b>Online:</b> pairs send their move to you in private chat; you reveal both at once.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ 2. CARDS -->
+<section class="sheet">
+  <p class="kicker">Unit 5 · Match 4 · Cards · cut along the dashed lines · one HIGH and one LOW per student</p>
+  <div class="cards">
+    <div class="card hi"><b>HIGH</b><span>keep the price</span></div>
+    <div class="card lo"><b>LOW</b><span>cut the price</span></div>
+    <div class="card hi"><b>HIGH</b><span>keep the price</span></div>
+    <div class="card lo"><b>LOW</b><span>cut the price</span></div>
+    <div class="card hi"><b>HIGH</b><span>keep the price</span></div>
+    <div class="card lo"><b>LOW</b><span>cut the price</span></div>
+    <div class="card hi"><b>HIGH</b><span>keep the price</span></div>
+    <div class="card lo"><b>LOW</b><span>cut the price</span></div>
+  </div>
+</section>
+
+<!-- ============================================================ 3. SCORE SHEET -->
+<section class="sheet">
+  <p class="kicker">Unit 5 · Match 4 · Score sheet · one per pair</p>
+  <h1 style="font-size:16pt">The crossroads, every week</h1>
+  <div class="names"><div>Station A:</div><div>Station B:</div></div>
+  <table class="pay" style="font-size:9.5pt">
+    <tr><th></th><th>B HIGH</th><th>B LOW</th></tr>
+    <tr><td class="l">A HIGH</td><td>10 , 10</td><td>4 , 14</td></tr>
+    <tr><td class="l">A LOW</td><td>14 , 4</td><td>6 , 6</td></tr>
+  </table>
+  <p style="font-size:9.5pt; margin:0 0 2mm">No talking about prices. Pick in secret, show on "three", write both moves (H or L) and both profits.</p>
+  <div class="two">
+    <div>
+      <h2 style="margin-top:2mm">Game 1 · unknown end</h2>
+      <table class="score">
+        <tr><th>Round</th><th>A move</th><th>B move</th><th>A profit</th><th>B profit</th></tr>
+        <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>8</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>9</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>10</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>11</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>12</td><td></td><td></td><td></td><td></td></tr>
+        <tr class="tot"><td>Total</td><td colspan="2"></td><td></td><td></td></tr>
+      </table>
+    </div>
+    <div>
+      <h2 style="margin-top:2mm">Game 2 · six rounds, known</h2>
+      <table class="score">
+        <tr><th>Round</th><th>A move</th><th>B move</th><th>A profit</th><th>B profit</th></tr>
+        <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>6 (last)</td><td></td><td></td><td></td><td></td></tr>
+        <tr class="tot"><td>Total</td><td colspan="2"></td><td></td><td></td></tr>
+      </table>
+      <h2>After the game</h2>
+      <p style="font-size:10pt; margin:0">In which round of game 2 did the first LOW appear? Who played it, and why then?</p>
+      <div style="border-bottom:1px solid var(--rule); height:8mm"></div>
+      <div style="border-bottom:1px solid var(--rule); height:8mm"></div>
+      <div style="border-bottom:1px solid var(--rule); height:8mm"></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

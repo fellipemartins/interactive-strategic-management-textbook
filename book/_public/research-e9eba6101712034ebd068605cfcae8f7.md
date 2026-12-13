@@ -3,6 +3,12 @@ title: "Pathway to research"
 short_title: "Pathway to research"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-05/index.html#s-research)
+:::
+<!-- slides-link -->
+
 :::{admonition} Optional · for students who want to go further
 :class: tip
 This page is not required for the class or the exam. It points to three papers behind this unit. If you have not read a research paper before, start with the short guide [How to read a research paper](../unit-01/research.md#how-to-read-a-research-paper) in Unit 1.
@@ -11,6 +17,12 @@ This page is not required for the class or the exam. It points to three papers b
 The three papers show three ways of studying competition. The first is a review that organised a whole debate; the second builds a theory of rivalry from two simple ideas; the third tests a game-theoretic prediction with thousands of observations.
 
 ## 1. Lieberman and Montgomery: first-mover advantages
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-05/index.html#s-research)
+:::
+<!-- slides-link -->
 
 Lieberman, M. B., & Montgomery, D. B. (1988). First-mover advantages. *Strategic Management Journal, 9*(S1), 41–58. [https://doi.org/10.1002/smj.4250090706](<https://doi.org/10.1002/smj.4250090706>)
 
@@ -25,6 +37,12 @@ Lieberman, M. B., & Montgomery, D. B. (1988). First-mover advantages. *Strategic
 
 ## 2. Chen: who is my competitor?
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-05/index.html#s-research)
+:::
+<!-- slides-link -->
+
 Chen, M.-J. (1996). Competitor analysis and interfirm rivalry: Toward a theoretical integration. *Academy of Management Review, 21*(1), 100–134. [https://doi.org/10.2307/258631](<https://doi.org/10.2307/258631>)
 
 **Kind and level:** theory building · intermediate. Read the introduction, the definitions of the two constructs, the framework figures and the propositions.
@@ -37,6 +55,12 @@ Chen, M.-J. (1996). Competitor analysis and interfirm rivalry: Toward a theoreti
 - The propositions: pick one and think how you would test it with data from Brazilian firms.
 
 ## 3. Gimeno and Woo: does multimarket contact soften rivalry?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-05/index.html#s-research)
+:::
+<!-- slides-link -->
 
 Gimeno, J., & Woo, C. Y. (1996). Hypercompetition in a multimarket environment: The role of strategic similarity and multimarket contact in competitive de-escalation. *Organization Science, 7*(3), 322–341. [https://doi.org/10.1287/orsc.7.3.322](<https://doi.org/10.1287/orsc.7.3.322>)
 

@@ -2,6 +2,12 @@
 title: "5.8 Hypercompetition and flexibility"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-05/index.html#s-redqueen)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 In the 1990s, some writers argued that competition had become so fast that lasting advantages were a thing of the past. Firms would have to keep creating short-lived advantages and destroying their own before rivals did. The idea caught on, but careful studies found only partial support for it: advantages may have become somewhat shorter in some industries, not everywhere. The idea that survives is useful, though: in fast-moving markets, the ability to change (**strategic flexibility**) can matter as much as any single position, and a firm must balance that flexibility against the commitments of section 5.4.
@@ -9,11 +15,23 @@ In the 1990s, some writers argued that competition had become so fast that lasti
 
 ## Hypercompetition
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Running to stay in place](../../slides/unit-05/index.html#s-redqueen)
+:::
+<!-- slides-link -->
+
 Richard D'Aveni (1994) described a world in which competitors move so fast that advantages are built and eroded continually. He called it **hypercompetition**. In his account, rivals escalate through a series of "arenas": they compete on price and quality until neither gives an edge, then on timing and know-how, then by building and attacking **strongholds** (markets protected by entry barriers), and finally by accumulating **deep pockets** to outlast each other. In each arena, any advantage is soon matched. The firm's task is therefore not to sustain an advantage but to **disrupt** the market, including its own position, before rivals do: to create a series of temporary advantages.
 
 The argument contradicted much of the strategy of the 1980s, which looked for **sustainable** positions (Unit 4) and resources that could not be copied (Unit 8). It also fitted the experience of managers in technology, telecommunications and consumer electronics during the 1990s, where products and business models seemed to change every few years.
 
 ## Is competition really getting faster?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Running to stay in place](../../slides/unit-05/index.html#s-redqueen)
+:::
+<!-- slides-link -->
 
 A strong claim needs strong evidence. Several studies tested whether competition had in fact intensified.
 
@@ -24,6 +42,12 @@ The fair conclusion is that **hypercompetition is a feature of some industries a
 
 ## The Red Queen
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Running to stay in place](../../slides/unit-05/index.html#s-redqueen)
+:::
+<!-- slides-link -->
+
 A related idea comes from evolutionary biology. In Lewis Carroll's *Through the Looking-Glass*, the Red Queen tells Alice that in her country "it takes all the running you can do, to keep in the same place". Biologists use the image for species locked in an evolutionary arms race: each adapts, but because the others adapt too, none gains for long.
 
 William Barnett and Morten Hansen (1996) applied it to organisations. Competition forces firms to improve; the improvements raise the bar for rivals, who improve in turn; and so on. Firms that have faced more competition in their history become stronger, and they make life harder for others. Pamela Derfus and colleagues (2008) tested the effect directly. Firms that took more competitive actions performed better, but their actions also triggered more actions by rivals, which reduced the gain. Each firm has to run to stay in place, and **standing still means falling behind**.
@@ -31,6 +55,12 @@ William Barnett and Morten Hansen (1996) applied it to organisations. Competitio
 The **Red Queen** captures what is right about hypercompetition without its exaggeration: in many industries, competitive actions are necessary to survive, but they are rarely enough to win for long, because rivals respond.
 
 ## Strategic flexibility
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Commit or wait?](../../slides/unit-05/index.html#s-flex)
+:::
+<!-- slides-link -->
 
 If advantages erode, a firm's capacity to adapt becomes an asset. Henk Volberda (2006) argued that **strategic flexibility**, the ability to change course in response to, or ahead of, changes in the environment, is a way to escape the Red Queen race. He distinguished four kinds of flexibility, from the simplest to the most demanding:
 
@@ -44,6 +74,12 @@ If advantages erode, a firm's capacity to adapt becomes an asset. Henk Volberda 
 Volberda's central point is a **paradox**. A firm needs flexibility to avoid becoming **rigid**, unable to respond as its markets change. But it also needs some stability, some anchoring in routines, commitments and identity, to avoid becoming **chaotic**, changing so often that it never builds anything. Too much commitment produces rigidity; too much flexibility produces chaos. The organisations that do best combine the two, for example by keeping a stable core while running separate units that explore new directions. Unit 6 (organisational learning) and Unit 9 (ambidexterity) develop this idea.
 
 ## Commitment or flexibility?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Commit or wait?](../../slides/unit-05/index.html#s-flex)
+:::
+<!-- slides-link -->
 
 Section 5.4 praised commitment: tying your hands can win games. This section praises flexibility: keeping your options open can survive change. The two are not contradictory, but they pull in different directions, and the balance depends on the environment.
 

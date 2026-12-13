@@ -2,12 +2,24 @@
 title: "5.2 Simultaneous games"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-05/index.html#s-m1)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 In many competitive situations, rivals decide at the same time, or at least without knowing what the other has decided: fees for the next semester, prices for a tender, a product launch. These games can be written as a table of payoffs. Two ideas help solve them. A **dominant strategy** is a choice that is best whatever the rival does. A **Nash equilibrium** is a pair of choices from which neither player wants to move, given what the other is doing. The most famous result is uncomfortable: rivals who each act sensibly can end up in an outcome that is bad for both, which is why price wars are so common.
 :::
 
 ## The payoff matrix
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Match 1 · The crossroads](../../slides/unit-05/index.html#s-m1)
+:::
+<!-- slides-link -->
 
 Two filling stations face each other at a busy crossroads on the edge of a city. Their fuel is the same, and drivers see both prices from the road. Each week, each owner decides whether to keep a **high** price or cut to a **low** one. Their weekly profits (illustrative, in thousands of reais) depend on both choices:
 
@@ -28,6 +40,12 @@ The pricing dilemma of two filling stations. Each station does better by cutting
 
 ## Dominant strategies
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The game, as a table](../../slides/unit-05/index.html#s-matrix)
+:::
+<!-- slides-link -->
+
 Put yourself in Station A's place and reason case by case.
 
 - **If B keeps its price high**, A earns 10 by keeping its price high and 14 by cutting. Cutting is better.
@@ -39,6 +57,12 @@ The opposite idea is just as useful. A **dominated strategy** is one that is wor
 
 ## Nash equilibrium
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The game, as a table](../../slides/unit-05/index.html#s-matrix)
+:::
+<!-- slides-link -->
+
 Many games have no dominant strategy: what is best for me depends on what you do. For these we need a more general idea. A **Nash equilibrium** is a combination of choices, one for each player, such that **no player can do better by changing its own choice while the others keep theirs** (Nash, 1950). Each player is doing the best it can, given what the others are doing.
 
 A practical way to find the equilibria of a small game is to mark each player's **best response** to each choice of the rival. For Station A: if B plays high, A's best response is low; if B plays low, A's best response is low. Do the same for B. A cell where both choices are best responses to each other is a Nash equilibrium. In the filling-station game there is only one: **(low, low)**.
@@ -46,6 +70,12 @@ A practical way to find the equilibria of a small game is to mark each player's 
 The equilibrium is a prediction, not a recommendation. It says where sensible players are likely to end up, and why they stay there: once both have cut, neither gains by raising its price alone.
 
 ## The prisoner's dilemma
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The game, as a table](../../slides/unit-05/index.html#s-matrix)
+:::
+<!-- slides-link -->
 
 The filling-station game has the structure of the **prisoner's dilemma**, the most famous game in the social sciences. Its name comes from a story about two suspects questioned separately, each offered a lighter sentence for betraying the other. The structure is always the same:
 
@@ -65,6 +95,12 @@ It also explains why the dilemma is good news for customers and why competition 
 
 ## Coordination games
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The game, as a table](../../slides/unit-05/index.html#s-matrix)
+:::
+<!-- slides-link -->
+
 Not every game is a dilemma. Suppose two appliance makers must each choose a connector standard for a new range of smart devices, A or B. Each prefers the standard it developed, but both lose heavily if they choose different standards, because customers will not buy devices that do not work together. Payoffs: both choose A, **8 for the first firm and 6 for the second**; both choose B, **6 and 8**; different standards, **0 and 0**.
 
 This game has **two** Nash equilibria: both choose A, and both choose B. Both are coordination outcomes. The difficulty is not that the players want to fight; it is that they need to choose the **same** thing, and each prefers a different one. The old classroom name for this game, the "battle of the sexes", tells the story of a couple who want to spend the evening together but prefer different shows; going separately is the worst outcome for both.
@@ -72,6 +108,12 @@ This game has **two** Nash equilibria: both choose A, and both choose B. Both ar
 How do players end up at one equilibrium rather than the other? Schelling (1960) showed the importance of **focal points**: an option that stands out, for reasons of history, prominence or fairness, and that each expects the other to expect. In business, focal points come from industry custom, from a standard-setting body, from the largest player's choice, or from whoever **moves first** and makes its choice visible. Coordination games are central to technology standards and platforms (Unit 9).
 
 ## Chicken
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The game, as a table](../../slides/unit-05/index.html#s-matrix)
+:::
+<!-- slides-link -->
 
 A third classic game is **chicken**. Two firms are each deciding whether to build a large plant for a new product, in a market big enough for only one. If one builds and the other stays out, the builder earns a good profit (say **10**) and the other earns **0**. If neither builds, both earn **0**. If both build, both lose heavily (say **−5** each), because the market cannot absorb both plants.
 
