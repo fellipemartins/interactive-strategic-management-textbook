@@ -2,12 +2,24 @@
 title: "7.3 Trade-offs and the middle"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-frontier)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Being better at what everyone does (faster, cheaper, fewer errors) is **operational effectiveness**. It matters, but rivals copy it, so it rarely gives a lasting advantage. **Strategy** means doing *different* things, or doing things differently, and that requires **trade-offs**: choosing to be good at some things means being worse at others. A firm that refuses to choose can end up **stuck in the middle**: not cheap enough for price-sensitive customers and not special enough for those who want the best. But the middle is not always a trap, and some firms do combine low cost and differentiation. This section explains when.
 :::
 
 ## Operational effectiveness is not strategy
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The productivity frontier](../../slides/unit-07/index.html#s-frontier)
+:::
+<!-- slides-link -->
 
 In "What is strategy?" (1996), Michael Porter drew a sharp line between two things that managers often confuse.
 
@@ -29,6 +41,12 @@ The productivity frontier. Firms below the frontier can improve value and cost a
 
 ## Where trade-offs come from
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: The productivity frontier](../../slides/unit-07/index.html#s-frontier)
+:::
+<!-- slides-link -->
+
 If a firm could simply copy every successful position, positions would not last. Porter (1996) argued that they last because positions involve **trade-offs**: choices that make a firm good at one thing make it worse at another. Trade-offs arise for three reasons.
 
 1. **Image and reputation.** A brand known for luxury cannot easily sell a cheap line without damaging what customers believe about it; a brand known for low prices struggles to persuade customers that its premium line is worth the money.
@@ -38,6 +56,12 @@ If a firm could simply copy every successful position, positions would not last.
 Trade-offs are what make strategy a matter of **choice**. Porter's most quoted line on the subject is that the essence of strategy is choosing what *not* to do.
 
 ## Stuck in the middle
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Stuck in the middle, in 3D](../../slides/unit-07/index.html#s-middle)
+:::
+<!-- slides-link -->
 
 A firm that tries to pursue cost leadership, differentiation and focus all at once, without achieving any of them, is **stuck in the middle** (Porter, 1980, 1985). Its costs are higher than the cost leader's; its product is less valued than the differentiator's; its fit with any one segment is weaker than a focuser's. It may survive when the industry is booming or protected, but when competition intensifies, it is squeezed from every side. The hypermarket of the opening case is a modern example.
 
@@ -68,6 +92,12 @@ For much of the twentieth century, large **department stores** were landmarks of
 :::
 
 ## When can a firm combine low cost and differentiation?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The productivity frontier](../../slides/unit-07/index.html#s-frontier)
+:::
+<!-- slides-link -->
 
 Porter's argument provoked a long debate. Several authors argued that combining low cost and differentiation is not only possible but sometimes necessary.
 

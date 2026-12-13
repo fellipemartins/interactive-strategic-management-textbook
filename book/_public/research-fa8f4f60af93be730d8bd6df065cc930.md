@@ -3,6 +3,12 @@ title: "Pathway to research"
 short_title: "Pathway to research"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-research)
+:::
+<!-- slides-link -->
+
 :::{admonition} Optional · for students who want to go further
 :class: tip
 This page is not required for the class or the exam. It points to three papers behind this unit. If you have not read a research paper before, start with the short guide [How to read a research paper](../unit-01/research.md#how-to-read-a-research-paper) in Unit 1.
@@ -11,6 +17,12 @@ This page is not required for the class or the exam. It points to three papers b
 The three papers follow the unit's argument. The first states the claim that strategy is about trade-offs and fit; the second tests, on a large sample, whether firms with clear positions really do better than firms in the middle; the third follows a single firm to show what fit means over time, and what it costs when the world changes.
 
 ## 1. Porter: what is strategy?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-07/index.html#s-research)
+:::
+<!-- slides-link -->
 
 Porter, M. E. (1996). What is strategy? *Harvard Business Review, 74*(6), 61–78.
 
@@ -25,6 +37,12 @@ Porter, M. E. (1996). What is strategy? *Harvard Business Review, 74*(6), 61–7
 
 ## 2. Thornhill and White: is purity better?
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-07/index.html#s-research)
+:::
+<!-- slides-link -->
+
 Thornhill, S., & White, R. E. (2007). Strategic purity: A multi-industry evaluation of pure vs. hybrid business strategies. *Strategic Management Journal, 28*(5), 553–561. [https://doi.org/10.1002/smj.606](<https://doi.org/10.1002/smj.606>)
 
 **Kind and level:** empirical, quantitative · demanding but short. Read the introduction, the hypotheses, the description of the data and measures, and the discussion; the main result can be understood without the details of the statistics.
@@ -38,6 +56,12 @@ Thornhill, S., & White, R. E. (2007). Strategic purity: A multi-industry evaluat
 
 ## 3. Siggelkow: fit at Liz Claiborne
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-07/index.html#s-research)
+:::
+<!-- slides-link -->
+
 Siggelkow, N. (2001). Change in the presence of fit: The rise, the fall, and the renaissance of Liz Claiborne. *Academy of Management Journal, 44*(4), 838–857. [https://doi.org/10.2307/3069418](<https://doi.org/10.2307/3069418>)
 
 **Kind and level:** empirical, qualitative (a longitudinal case study) · intermediate. It reads like a business history, with a theoretical framework around it.
@@ -50,5 +74,11 @@ Siggelkow, N. (2001). Change in the presence of fit: The rise, the fall, and the
 - What managers did first when performance fell, and why it did not work.
 
 ## A question to take to the papers
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Pathway to research](../../slides/unit-07/index.html#s-research)
+:::
+<!-- slides-link -->
 
 Porter argues that clear positions and tight fit are the foundation of lasting advantage. Thornhill and White test whether clarity pays on average; Siggelkow shows that tight fit can become a trap. After reading them, how would you advise a firm in a fast-changing industry: aim for a clear position and tight fit, or keep its system loose enough to change? What evidence would you want before deciding?

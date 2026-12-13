@@ -2,12 +2,24 @@
 title: "7.5 The value chain"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-in1)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 A firm is not a single block. It is a set of **activities**: buying, making, moving, selling, serving, designing, hiring and managing. The **value chain** is a way to break a firm down into these activities, so that we can see where its costs come from and where its uniqueness comes from. Advantage is found in specific activities and in the links between them, not in the firm "as a whole". Not every firm is a chain, though: some solve problems, and some connect people, and their activities look different.
 :::
 
 ## The firm as a set of activities
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The value chain, activity by activity](../../slides/unit-07/index.html#s-chain)
+:::
+<!-- slides-link -->
 
 Generic strategies and the strategy clock describe a position from the outside. To understand where a position comes from, and whether a firm can deliver it, we need to look inside. Michael Porter (1985) proposed the **value chain** as the tool for doing so. Every firm, he argued, is a collection of activities performed to design, produce, market, deliver and support its product. Each activity costs something and may contribute to what customers value. Competitive advantage comes from performing these activities **more cheaply** than rivals, or **in a way that creates more value** for customers.
 
@@ -43,6 +55,12 @@ The categories are a starting point, not a form to fill in. The right level of d
 
 ## The firm's chain inside a larger system
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: The value chain, activity by activity](../../slides/unit-07/index.html#s-chain)
+:::
+<!-- slides-link -->
+
 A firm's value chain is part of a larger **value system**: its suppliers have value chains that deliver inputs; its channels have value chains through which the product passes; and its buyers have value chains in which the product is used. Two consequences matter for strategy.
 
 - The firm's costs and uniqueness depend partly on **linkages** with suppliers and channels: a supplier that delivers just in time lowers the firm's inventory costs; a distributor that trains its staff raises the product's perceived value.
@@ -54,6 +72,12 @@ Brazil is the world's largest producer and exporter of coffee. Yet when a consum
 :::
 
 ## Using the value chain to analyse cost
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Inside the firm · where cost comes from](../../slides/unit-07/index.html#s-in1)
+:::
+<!-- slides-link -->
 
 Porter (1985) proposed a procedure for cost analysis:
 
@@ -87,11 +111,23 @@ At first sight *Moda Rápida* looks more expensive: it spends more on design and
 
 ## Using the value chain to analyse differentiation
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Inside the firm · where cost comes from](../../slides/unit-07/index.html#s-in1)
+:::
+<!-- slides-link -->
+
 The same chain shows where uniqueness can come from. Porter (1985) called the factors behind it **uniqueness drivers**. The most important is usually **policy choices**: what features to offer, what service levels to provide, which inputs to use, how much to spend on design. Others are **linkages** (coordinating activities so that the whole delivers something special, such as delivery on the promised day), **timing**, **location**, **learning** and **scale**.
 
 Every activity can contribute: procurement (better ingredients), operations (fewer defects), outbound logistics (speed and reliability), marketing (brand and information), service (installation, repair, advice), human resources (friendly, competent staff), technology development (better products and processes). The analysis asks which of these matter to target customers, how much they cost, and whether the premium they earn exceeds that cost.
 
 ## Not every firm is a chain
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Chains, shops and networks](../../slides/unit-07/index.html#s-configs)
+:::
+<!-- slides-link -->
 
 Porter built the value chain on the model of a manufacturer: inputs come in, are transformed and go out. Charles Stabell and Øystein Fjeldstad (1998) argued that this logic fits some firms well and others poorly. Drawing on the organisation theorist James Thompson (1967), they distinguished three **value configurations**:
 

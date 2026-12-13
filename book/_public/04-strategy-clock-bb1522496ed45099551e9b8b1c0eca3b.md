@@ -2,12 +2,24 @@
 title: "7.4 The strategy clock"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-clock)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Customers do not see a firm's costs. They see two things: the **price** they pay and the **value** they believe they get. The **strategy clock** maps the options a firm has on those two dimensions, from "cheap and basic" to "premium and special", and shows which moves are likely to work and which are likely to fail. It also shows a dynamic that every firm faces: when rivals copy a feature that once won customers, the feature becomes something every firm must have, and the race moves on.
 :::
 
 ## Looking from the customer's side
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: The strategy clock](../../slides/unit-07/index.html#s-clock)
+:::
+<!-- slides-link -->
 
 Porter's generic strategies start from the firm: its costs and its uniqueness. Cliff Bowman and David Faulkner (Faulkner & Bowman, 1995; Bowman, 2006) proposed a complementary view that starts from the **customer**. When customers choose between competing offers, they weigh two things:
 
@@ -23,6 +35,12 @@ Plotting competitors' offers on these two dimensions gives a **customer matrix**
 - **East: a higher price without extra value**: it can work for a while if rivals follow or customers do not notice, but it invites them to switch.
 
 ## The eight routes of the clock
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The strategy clock](../../slides/unit-07/index.html#s-clock)
+:::
+<!-- slides-link -->
 
 Arranging these moves around a circle gives the **strategy clock**, shown in [](#fig-clock). Each route is a combination of price and perceived value relative to rivals.
 
@@ -48,6 +66,12 @@ The clock is a map of **positions relative to rivals**, not a list of permanent 
 
 ## Order winners become order qualifiers
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The strategy clock](../../slides/unit-07/index.html#s-clock)
+:::
+<!-- slides-link -->
+
 The most useful lesson of the clock is about **dynamics**. Suppose a firm moves north by adding a feature that customers value. It gains share. Rivals then copy the feature, acquiring or developing whatever is needed to offer it. As they follow, the **average** level of perceived value in the market rises. The feature no longer wins customers; it is simply expected. Bowman (2006) describes this as features turning from **order winners** (features that make customers choose you) into **order qualifiers** (features you need just to be considered). Anti-lock brakes and airbags were once reasons to choose a particular car; now no car is sold without them. The assets that deliver them have become a ticket to play, not a source of advantage.
 
 So the minimum acceptable value in most markets keeps moving up. A firm that won by moving north has two options when rivals catch up: **keep moving north** by innovating ahead of rivals, or **move west** by cutting prices, which, as we saw, works only for the firm with the lowest costs. This is the same dynamic as the "Red Queen" race of section 5.8, seen from the customer's side.
@@ -69,6 +93,12 @@ In the late 2010s, Brazil's new digital banks attracted millions of customers pa
 :::
 
 ## Using the clock well, and its limits
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: The strategy clock](../../slides/unit-07/index.html#s-clock)
+:::
+<!-- slides-link -->
 
 The strategy clock is useful because it forces three questions:
 

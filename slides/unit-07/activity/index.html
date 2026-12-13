@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 7 · Readiness test and the Aurora application · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee; --olive: #6b6a2e; --terra: #b0563a;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 64px; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .pay { width: auto; margin: 2mm 0 3mm; }
+  .pay td, .pay th { text-align: center; padding: 2mm 5mm; }
+  .pay td.l { text-align: left; font-weight: bold; background: var(--soft); color: var(--deep); }
+  .names { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin: 2mm 0 3mm; font-size: 10.5pt; }
+  .names div { border-bottom: 1px solid var(--rule); padding-bottom: 1mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+  .q { margin: 0 0 4mm; }
+  .q p { margin: 0 0 1.5mm; }
+  .range { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; font-size: 10.5pt; }
+  .range span, .line { display: block; border-bottom: 1px solid var(--muted); height: 7mm; }
+  .line { margin-bottom: 2mm; }
+  .tick { display: inline-block; width: 4.5mm; height: 4.5mm; border: 1.3px solid var(--ink); border-radius: 1mm; vertical-align: -.8mm; margin-right: 2mm; }
+  .ver { float: right; font-size: 26pt; font-weight: bold; color: var(--accent); line-height: 1; border: 2px solid var(--accent); border-radius: 3mm; padding: 1mm 4mm; }
+  .ck td { padding: 1.4mm 2mm; font-size: 9.8pt; }
+  .ck td.c { width: 13mm; text-align: center; color: var(--muted); }
+  .small { font-size: 9.5pt; color: var(--muted); }
+  .sheet.tight { font-size: 10.5pt; }
+  .sheet.tight h1 { font-size: 17pt; }
+  .sheet.tight h2 { margin: 3.5mm 0 1.5mm; font-size: 12pt; }
+  .sheet.tight .q { margin-bottom: 2.5mm; }
+  .sheet.tight .range span { height: 6mm; }
+  .sheet.tight .line { height: 6.5mm; margin-bottom: 1mm; }
+  .sheet.tight .ck td { padding: .8mm 2mm; font-size: 9.4pt; }
+  .sheet.tight .who { margin-bottom: 2mm; }
+  .mc { margin: 0 0 3.2mm; }
+  .mc p { margin: 0 0 1mm; }
+  .mc ol { list-style: upper-alpha; margin: 0; padding-left: 7mm; columns: 2; column-gap: 6mm; font-size: 10pt; }
+  .mc ol li { break-inside: avoid; margin-bottom: .6mm; }
+  .ans { float: right; width: 13mm; height: 9mm; border: 1.5px solid var(--ink); border-radius: 2mm; margin-left: 4mm; }
+  .score td, .score th { text-align: center; padding: 2.2mm 2mm; }
+  .score td.l { text-align: left; }
+  .poster { border: 1.5px dashed var(--muted); border-radius: 3mm; height: 40mm; padding: 3mm; color: var(--muted); font-size: 9.5pt; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 4mm; }
+  .card { border: 2px dashed var(--muted); border-radius: 4mm; height: 58mm; display: flex; align-items: center; justify-content: center; font-size: 110pt; font-weight: bold; color: var(--deep); }
+</style>
+</head>
+<body>
+<script src="../../../topbar.js" data-root="../../../"></script>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 7 · instructor guide (pages 1–3), individual readiness test (page 4, one per student), team scoring sheet (page 5) and Aurora team sheet (page 6), one per team; letter cards (page 7, one set per team).</span>
+  <span style="flex:1"></span>
+  <a href="../#s-app" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<!-- ============================================================ 1. INSTRUCTOR GUIDE -->
+<section class="sheet">
+  <p class="kicker">Unit 7 · Instructor guide · page 1</p>
+  <h1>Test first, teach what is missing, then apply</h1>
+  <p class="who">Team-based learning (Michaelsen): a readiness test alone, the same test in teams, short teaching only where the teams went wrong, then an application exercise. Teams of five, the same team all class. About 100 minutes in all.</p>
+
+  <h2>Purpose</h2>
+  <p>Units 1 to 6 taught first and practised after. This unit reverses the order. Students arrive having read sections 7.1 to 7.4; the readiness test shows them, and you, what they really took from the reading. Class time then goes to what they could not learn alone (the value chain, fit, services) and to applying it to a real choice.</p>
+
+  <h2>Before class</h2>
+  <ol>
+    <li>Tell students in the previous class: read sections 7.1 to 7.4 before coming; there will be a short test, closed book.</li>
+    <li>Form teams of five, mixed by background. Keep them for the whole class (ideally for several units).</li>
+    <li>Print page 4 (one per student), pages 5 and 6 (one per team) and page 7 (one set of letter cards per team, cut out). Bring poster paper and two marker colours (red and green) per team.</li>
+  </ol>
+
+  <h2>The readiness test (about 25 minutes)</h2>
+  <ol>
+    <li><b>Alone, 8 minutes.</b> Screen “Readiness test”. Students write a letter for each question on page 4 and hand it in. Closed book, no talking.</li>
+    <li><b>Teams, 12 minutes.</b> Screen “The team test”. Teams take the same six questions. For each, they agree, then all teams raise a letter card at the same time. On the screen, click (“scratch”) the letter most teams chose. If it is wrong, teams discuss again. Teams record their own score on page 5: <b>4</b> points first try, <b>2</b> second, <b>1</b> third.</li>
+    <li>For each question, enter on the screen how many teams were right on the first try. The screen “What to teach now” turns these counts into a chart and lists the questions below 70%.</li>
+    <li><b>Appeals.</b> A team that thinks a question is unclear, or that another letter is defensible, writes an appeal citing the book (page 5). Read them after class; a good appeal earns the points back.</li>
+  </ol>
+
+  <h2>Answer key</h2>
+  <table class="pay"><tr><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q5</th><th>Q6</th></tr><tr><td>C</td><td>B</td><td>D</td><td>A</td><td>D</td><td>B</td></tr></table>
+
+</section>
+
+<!-- ============================================================ 2. GUIDE PAGE 2 -->
+<section class="sheet">
+  <p class="kicker">Unit 7 · Instructor guide · page 2</p>
+  <h2 style="margin-top:0">Teaching what is missing (about 20 minutes)</h2>
+  <p>Each question has its own screen. Teach only the questions on the “Teach now” list; skip the rest, or use a quick check. Typical mistakes:</p>
+  <table>
+    <tr><th>Question</th><th>Screen</th><th>The usual wrong answer, and why</th></tr>
+    <tr><td>Q1 · 7.1</td><td>The strategy diamond</td><td>D (strengths and weaknesses): analysis is not a choice.</td></tr>
+    <tr><td>Q2 · 7.2</td><td>Two routes to the same gap</td><td>A: “cost leader” is read as “cheapest”. The value stick shows the difference.</td></tr>
+    <tr><td>Q3 · 7.3</td><td>The productivity frontier</td><td>A: better practice feels like advantage. Rivals copy it.</td></tr>
+    <tr><td>Q4 · 7.3</td><td>Stuck in the middle, in 3D</td><td>B: “middle” is read as a price level. It is about gaps.</td></tr>
+    <tr><td>Q5–Q6 · 7.4</td><td>The strategy clock</td><td>Q5 A; Q6 A: students forget that rivals react.</td></tr>
+  </table>
+
+  <h2>The application: Supermercados Aurora</h2>
+  <p class="who">After “Inside the firm” and “Services”. About 35 minutes. Page 6 has the brief.</p>
+
+  <h2>Why it is built this way</h2>
+  <p>A good team-based application follows four rules: a <b>significant</b> problem, the <b>same</b> problem for every team, a <b>specific</b> choice (A, B or C, not an essay), and a <b>simultaneous</b> report (all teams reveal at once). Different teams then defend different letters, and the room learns from the disagreement.</p>
+
+  <h2>Running it</h2>
+  <ol>
+    <li><b>Read and choose, 5 minutes.</b> Screen “The Aurora brief”. Teams choose A (a low-price aisle in every store), B (a separate cash-and-carry chain) or C (deepen the full service and give up the price buyers).</li>
+    <li><b>Map, 20 minutes.</b> On poster paper: at least three themes and eight activities, with lines for what supports what. Red circles: activities a rival could copy alone (generic). Green circles: activities that only work with the others. One trade-off: what Aurora stops doing.</li>
+    <li><b>Reveal, 3 minutes.</b> Screen “All teams reveal at once”. On “3, 2, 1”, every team raises its A, B or C card. Click the count on the screen.</li>
+    <li><b>Defend, 7 minutes.</b> Two teams with different letters get 90 seconds each. Then a gallery walk: one dot each on the map whose activities fit best, one question on another team's poster.</li>
+  </ol>
+
+</section>
+
+<!-- ============================================================ 3. GUIDE PAGE 3 -->
+<section class="sheet">
+  <p class="kicker">Unit 7 · Instructor guide · page 3</p>
+  <h2 style="margin-top:0">What classes usually do</h2>
+  <p>Many teams choose A: it is cheap, quick and feels safe. Their maps are short and mostly red: bulk packs and low prices are easy to copy and do not fit Aurora's service, staff and buildings. Teams that choose B usually draw a richer map, but forget the cost of running two systems. C is chosen least and defended best when the team names the trade-off clearly.</p>
+
+  <p><b>Then the numbers.</b> Screen “Inside the store, beside it, or away from it?”: move the sliders. How much new profit, and how little cannibalisation, would option A need?</p>
+
+  <h2>The idea to land</h2>
+  <div class="box">A position is a set of activities that fit together. Option A copies a few activities of a rival system without the rest, and blurs Aurora's own: it is the hypermarket's growth trap in miniature. B and C can work, because each keeps one system coherent; the question is which customers Aurora can serve <b>better than anyone</b>.</div>
+
+  <h2>Debrief questions</h2>
+  <ol>
+    <li>Which activities on your map would a cash-and-carry store find hardest to copy? Why?</li>
+    <li>Look at another team's red circles. Could Aurora win with those alone?</li>
+    <li>Is your change fit-conserving or fit-destroying for Aurora's current system (Siggelkow, section 7.9)?</li>
+  </ol>
+
+  <h2>Variations</h2>
+  <ul>
+    <li><b>Short class:</b> skip the gallery walk; one team per letter defends.</li>
+    <li><b>Homework or exam:</b> the closing case, Rede Estrada (22 mid-priced hotels), with the same three-option structure.</li>
+    <li><b>Grading:</b> individual test 40%, team test 40%, peer evaluation within the team 20% (a common team-based learning split).</li>
+  </ul>
+</section>
+
+<!-- ============================================================ 3. INDIVIDUAL READINESS TEST -->
+<section class="sheet tight">
+  <p class="kicker">Unit 7 · Readiness test · alone · 8 minutes · closed book</p>
+  <h1>Sections 7.1 to 7.4</h1>
+  <div class="names"><div>Name:</div><div>Team:</div></div>
+  <p class="small">Write one letter in each box. Hand this sheet in before the team test.</p>
+  <div class="mc"><span class="ans"></span><p><b>1.</b> A language school's website says: “Our strategy is to be the best English school in the city, with excellent teachers and happy students.” What is mainly missing?</p><ol><li>A mission statement</li><li>A growth target for the next five years</li><li>Choices about which students, how it reaches them, what makes it different and how it makes money</li><li>A list of strengths and weaknesses</li></ol></div>
+  <div class="mc"><span class="ans"></span><p><b>2.</b> Two sofa makers earn the same R$ 850 per sofa. One has lower costs; the other gets a higher willingness to pay. Which statement is right?</p><ol><li>The cost leader must charge the lowest price in the industry</li><li>They create the same value by two different routes: a lower cost or a higher willingness to pay</li><li>The differentiator must earn a lower margin than the cost leader</li><li>A cost leader can ignore what customers are willing to pay</li></ol></div>
+  <div class="mc"><span class="ans"></span><p><b>3.</b> Five hospital groups hire the same consultants to cut waiting times in their emergency rooms. Waiting falls in all five. What is the most likely result for their competitive advantage?</p><ol><li>Each group gains a lasting advantage over the others</li><li>All five become stuck in the middle</li><li>The group that started first keeps the advantage for good</li><li>Patients gain, but the positions of the five converge: none gains an advantage over the others</li></ol></div>
+  <div class="mc"><span class="ans"></span><p><b>4.</b> What does it mean to say that a firm is “stuck in the middle”?</p><ol><li>It is not the best choice for any group of customers: others offer a wider gap to each of them</li><li>It sells products at medium prices</li><li>It has a medium market share</li><li>It combines low cost and differentiation</li></ol></div>
+  <div class="mc"><span class="ans"></span><p><b>5.</b> A firm cuts its prices by 10% without changing its product. Its costs are the same as its rivals'. What is the most likely result?</p><ol><li>Its market share rises for good</li><li>Customers start to see the product as better</li><li>It becomes a differentiator</li><li>Rivals match the cut; prices and margins fall for everyone</li></ol></div>
+  <div class="mc"><span class="ans"></span><p><b>6.</b> Free Wi-Fi was once a reason to choose a hotel. Today guests simply expect it. In the language of section 7.4, free Wi-Fi has become:</p><ol><li>An order winner</li><li>An order qualifier</li><li>A hybrid strategy</li><li>A blue ocean</li></ol></div>
+</section>
+
+<!-- ============================================================ 4. TEAM SCORING SHEET -->
+<section class="sheet">
+  <p class="kicker">Unit 7 · Team test · scoring sheet · one per team</p>
+  <h1>The team test</h1>
+  <div class="names"><div>Team:</div><div>Members:</div></div>
+  <p>For each question: discuss until the team agrees; raise your letter card when the professor counts down. If your letter is wrong, discuss again. Write each letter you tried, in order, and circle the points.</p>
+  <table class="score">
+    <tr><th>Question</th><th>1st try</th><th>2nd try</th><th>3rd try</th><th>4th try</th><th>Points</th></tr>
+    <tr><td class="l">Q1</td><td></td><td></td><td></td><td></td><td>4 · 2 · 1 · 0</td></tr>
+    <tr><td class="l">Q2</td><td></td><td></td><td></td><td></td><td>4 · 2 · 1 · 0</td></tr>
+    <tr><td class="l">Q3</td><td></td><td></td><td></td><td></td><td>4 · 2 · 1 · 0</td></tr>
+    <tr><td class="l">Q4</td><td></td><td></td><td></td><td></td><td>4 · 2 · 1 · 0</td></tr>
+    <tr><td class="l">Q5</td><td></td><td></td><td></td><td></td><td>4 · 2 · 1 · 0</td></tr>
+    <tr><td class="l">Q6</td><td></td><td></td><td></td><td></td><td>4 · 2 · 1 · 0</td></tr>
+    <tr><td class="l" colspan="5"><b>Team total</b> (maximum 24)</td><td></td></tr>
+  </table>
+  <h2>Appeal</h2>
+  <p class="small">Write an appeal if you think a question was unclear or another letter is defensible. Cite the book (section and paragraph). A good appeal earns the points back.</p>
+  <p>Question number: ______</p>
+  <span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span>
+  <h2>One thing the team still finds unclear</h2>
+  <span class="line"></span><span class="line"></span>
+</section>
+
+<!-- ============================================================ 5. AURORA TEAM SHEET -->
+<section class="sheet tight">
+  <p class="kicker">Unit 7 · Application · one per team · 25 minutes</p>
+  <h1>Supermercados Aurora is losing its customers</h1>
+  <div class="names"><div>Team:</div><div>Members:</div></div>
+  <div class="box">
+    <p style="margin:0 0 1.5mm"><b>Supermercados Aurora</b> (fictional): 40 full-service supermarkets in one region. Wide range, butcher's and bakery counters, staff in the aisles, central locations, a brand built on quality and service.</p>
+    <p style="margin:0 0 1.5mm"><b>The problem:</b> price-sensitive families are moving to cash-and-carry stores. Sales are down 6% in two years; the operating margin has fallen to about 2%.</p>
+    <p style="margin:0"><b>Still loyal:</b> older customers and busy professionals near the stores, who value fresh food, short queues and being known by name.</p>
+  </div>
+  <h2>1 · The board's three options: choose one</h2>
+  <table>
+    <tr><td style="width:9mm"><span class="tick"></span><b>A</b></td><td><b>A low-price aisle</b> in every existing store: bulk packs and low prices. Fast and cheap to start.</td></tr>
+    <tr><td><span class="tick"></span><b>B</b></td><td><b>A separate cash-and-carry chain</b> with its own name, buildings, buyers and logistics. Slow and costly to start.</td></tr>
+    <tr><td><span class="tick"></span><b>C</b></td><td><b>Deepen the full service:</b> fewer departments, more fresh food, prepared meals and delivery for loyal customers. Give up the price buyers.</td></tr>
+  </table>
+  <p style="margin:1mm 0">For which customers will Aurora open the <b>widest gap</b> between willingness to pay and cost?</p>
+  <span class="line"></span>
+  <h2>2 · The poster: an activity-system map</h2>
+  <ul>
+    <li>At least <b>3 themes</b> (large circles) and <b>8 activities</b> (small circles), with lines for what supports what.</li>
+    <li>Circle in <b>red</b> the activities a rival could copy alone; in <b>green</b>, those that only work with the others.</li>
+  </ul>
+  <div class="poster">Sketch here first, then copy to the poster.</div>
+  <h2>3 · One trade-off</h2>
+  <p style="margin:1mm 0">What will Aurora <b>stop doing</b>, or do worse, because of your choice?</p>
+  <span class="line"></span>
+  <h2>4 · Fit-conserving or fit-destroying?</h2>
+  <p class="small" style="margin:1mm 0">For Aurora's current system of activities. One sentence, with a reason.</p>
+  <span class="line"></span>
+</section>
+
+<!-- ============================================================ 6. LETTER CARDS -->
+<section class="sheet">
+  <p class="kicker">Unit 7 · Letter cards · one set per team · cut along the dashed lines</p>
+  <p class="small">Used in the team test (A to D) and for the Aurora reveal (A to C). All teams raise their card at the same time.</p>
+  <div class="cards"><div class="card">A</div><div class="card">B</div><div class="card">C</div><div class="card">D</div></div>
+</section>
+
+</body>
+</html>

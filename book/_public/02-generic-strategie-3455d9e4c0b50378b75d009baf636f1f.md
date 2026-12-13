@@ -2,12 +2,24 @@
 title: "7.2 Generic strategies"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-sofas)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Michael Porter argued that, inside an industry, there are only a few basic ways to build an advantage. A firm can be the **lowest-cost** producer, or it can be **different** in a way customers will pay extra for. And it can aim at the **whole market** or at a **narrow segment**. Combining the two choices gives the **generic strategies**: cost leadership, differentiation and focus. Each one widens the gap between willingness to pay and cost in a different way, and each has its own risks.
 :::
 
 ## Two kinds of advantage, two kinds of scope
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Two routes to the same gap](../../slides/unit-07/index.html#s-sofas)
+:::
+<!-- slides-link -->
 
 In *Competitive Strategy* (1980) and *Competitive Advantage* (1985), Michael Porter proposed that a firm's position in its industry rests on two choices:
 
@@ -29,6 +41,12 @@ The value stick of Unit 3 shows what each strategy does. **Cost leadership** pus
 
 ## Cost leadership
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Two routes to the same gap](../../slides/unit-07/index.html#s-sofas)
+:::
+<!-- slides-link -->
+
 A **cost leader** sets out to be *the* lowest-cost producer in its industry. The word "the" matters: in most industries there is room for only one cost leader. When several firms all try to be the cheapest, the usual result is a price war in which none of them earns much (the Bertrand logic of section 5.3).
 
 Cost leaders find their advantage in many places: economies of scale and learning (Unit 2), high use of capacity, cheaper access to inputs, simple and standard products, efficient processes, low overheads, and the discipline to say no to anything that adds cost without adding value that customers will pay for. Section 7.5 shows how to trace these sources activity by activity.
@@ -40,6 +58,12 @@ With lower costs, the cost leader has two choices. It can charge the **same pric
 **Risks.** A cost advantage can be lost through a new technology that makes past investments obsolete; through imitation, when rivals copy the same methods or buy the same machines; through a shift in customers' needs that the firm, focused on cost, does not see; and through the slow creep of costs as the firm grows and adds layers.
 
 ## Differentiation
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Two routes to the same gap](../../slides/unit-07/index.html#s-sofas)
+:::
+<!-- slides-link -->
 
 A **differentiator** offers something unique that buyers value, so that they will pay a **premium price** or choose the firm at the same price. Uniqueness can come from almost anywhere: product features and quality, design, brand, reliability, speed of delivery, after-sales service, convenience, the range of products, credit terms, the experience of buying.
 
@@ -68,6 +92,12 @@ Sofas in a regional market (illustrative numbers per sofa, in R\$):
 
 ## Focus
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Two routes to the same gap](../../slides/unit-07/index.html#s-sofas)
+:::
+<!-- slides-link -->
+
 A **focuser** chooses a narrow target, such as a customer group, a product line or a region, and serves it exclusively. The logic is that broad competitors must compromise: they design their products, prices and activities for the average customer, so they **over-serve** some segments (offering more than those customers need, at a higher cost) and **under-serve** others (failing to meet their special needs).
 
 - **Cost focus** exploits over-served segments. A no-frills airline that flies only short point-to-point routes, a supermarket that sells only to small businesses, a budget hotel near highways: each removes costs that broad competitors carry for customers who do not want them.
@@ -81,6 +111,12 @@ The *atacarejo* format of the opening case is a textbook case of cost leadership
 :::
 
 ## Is a generic strategy a choice of customers or of activities?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Two routes to the same gap](../../slides/unit-07/index.html#s-sofas)
+:::
+<!-- slides-link -->
 
 It is easy to read [](#fig-generic) as a menu of labels: "we are differentiators". But Porter's point was not about labels. A generic strategy is a **commitment to a coherent set of activities**. A cost leader standardises, measures, controls and avoids extras; its culture prizes thrift. A differentiator invests in design, brand, service and quality; its culture prizes creativity and attention to customers. A focuser shapes every activity around one segment. Sections 7.5 and 7.6 show how to analyse these activities. Section 7.3 asks the question the figure raises: what happens to a firm that does not choose?
 

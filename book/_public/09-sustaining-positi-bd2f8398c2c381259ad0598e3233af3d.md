@@ -2,12 +2,24 @@
 title: "7.9 Choosing, sustaining and changing a position"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-app)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 A good position does not last by itself. Rivals copy it, new technologies make it obsolete, customers change, and, very often, the firm itself **blurs** it by trying to grow in every direction. Positions last when they rest on **trade-offs** that rivals will not make and on **fitted activities** that rivals cannot copy. But the same fit makes change hard. When the environment shifts, a firm must decide whether to adjust its activities one by one or to rebuild its position, and that decision brings together everything in this unit and in Unit 6.
 :::
 
 ## How positions erode
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The growth trap, one department at a time](../../slides/unit-07/index.html#s-trap)
+:::
+<!-- slides-link -->
 
 A position earns more than rivals only while rivals cannot or will not offer the same gap between willingness to pay and cost to the same customers. That condition can fail in several ways.
 
@@ -18,6 +30,12 @@ A position earns more than rivals only while rivals cannot or will not offer the
 - **Self-inflicted blurring.** Perhaps the most common cause is the firm's own drive to grow.
 
 ## The growth trap
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Activity · Supermercados Aurora](../../slides/unit-07/index.html#s-app)
+:::
+<!-- slides-link -->
 
 Porter (1996) argued that the pressure to grow is one of the biggest threats to strategy. A firm with a clear position eventually saturates its target segment. To keep growing, it adds products, features, services and customer groups that are close to its own but not quite inside its position. Each addition looks sensible on its own: a few more customers, a little more revenue. Together they blur the position, add complexity and cost, undermine the fit among activities, and leave the firm looking like everyone else. The hypermarket of the opening case did not set out to be everything to everyone; it got there by adding one department at a time.
 
@@ -46,6 +64,12 @@ The numbers are invented; the structure is the point. The straddle is cheap but 
 
 ## How positions last
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: How positions last](../../slides/unit-07/index.html#s-last)
+:::
+<!-- slides-link -->
+
 Putting the unit together, a position is most likely to last when:
 
 1. **It rests on trade-offs.** If rivals would have to give up something they value (their image, their existing customers, their cost structure) to copy the position, many will choose not to. Trade-offs turn imitation into a costly choice rather than a simple decision.
@@ -55,6 +79,12 @@ Putting the unit together, a position is most likely to last when:
 5. **It is kept clear.** Porter argued that strategies need **continuity**: a position takes years to build and to be understood by customers, employees and partners. Continuous improvement of activities within the position is essential; constant reinvention of the position itself is not.
 
 ## Changing a fitted system
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Fit-conserving or fit-destroying?](../../slides/unit-07/index.html#s-fitchange)
+:::
+<!-- slides-link -->
 
 Continuity has a cost. Nicolaj Siggelkow (2001) studied how the US fashion company Liz Claiborne responded when its environment changed. Its tightly fitted system had made it highly successful, and that same fit made the response slow and painful. Siggelkow distinguished between changes in the environment that leave the value of the firm's fit intact (**fit-conserving** changes) and those that reduce it (**fit-destroying** changes). When the change is fit-conserving, the firm can adapt by improving individual activities. When it is fit-destroying, adjusting activities one at a time does not work: changing one activity disrupts others, performance falls, and managers are tempted to go back. The firm must change **many activities together**, towards a new coherent system.
 

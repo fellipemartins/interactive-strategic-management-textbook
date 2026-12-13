@@ -15,7 +15,18 @@ The hypermarket was squeezed. It was more expensive than the cash-and-carry, les
 **This unit is about positions**: what a firm chooses to offer, to whom, and what it chooses *not* to do, and about the activities that make a position hard to copy.
 :::
 
+:::{admonition} In class: test first, then apply
+:class: note
+The class runs in teams of five. It starts with a short readiness test on sections 7.1 to 7.4, first alone and then as a team with scratch cards; the professor then teaches only what the teams got wrong. After the value chain, fit and services, your team chooses a strategy for a supermarket chain losing customers to cash-and-carry stores, and defends it with a map of activities. [Open the Unit 7 slidebook](../../slides/unit-07/index.html).
+:::
+
 ## The puzzle of this unit
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Everything for everyone?](../../slides/unit-07/index.html#s-title)
+:::
+<!-- slides-link -->
 
 Unit 3 showed that a firm has a competitive advantage when it creates more value than its rivals: when the gap between what customers will pay and what the firm spends is wider. It also showed two ways to widen the gap: raise customers' **willingness to pay**, or lower **cost**. A natural conclusion follows: the best firm should do both. It should offer the most, at the lowest cost, to everyone.
 
@@ -24,6 +35,12 @@ The hypermarket tried something like that, and so do many firms that promise "qu
 **Why does trying to be everything to everyone fail?** This unit explains why choices about position involve **trade-offs**, when it is possible to combine low cost and differentiation, and why the activities behind a position matter as much as the position itself. It ends with the question that leads to Unit 8: if a good position is visible to everyone, why don't rivals simply copy it?
 
 ## Learning objectives
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Everything for everyone?](../../slides/unit-07/index.html#s-title)
+:::
+<!-- slides-link -->
 
 After studying this unit you should be able to:
 
@@ -37,6 +54,12 @@ After studying this unit you should be able to:
 8. Use the strategy canvas and the four actions of Blue Ocean strategy, and assess the approach critically.
 
 ## Map of the unit
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Everything for everyone?](../../slides/unit-07/index.html#s-title)
+:::
+<!-- slides-link -->
 
 | Section | Question it answers |
 |---|---|

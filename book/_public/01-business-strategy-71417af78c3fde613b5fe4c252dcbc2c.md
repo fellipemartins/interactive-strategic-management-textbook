@@ -2,12 +2,24 @@
 title: "7.1 Where to compete and how to win"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-07/index.html#s-missions)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 A **business-level strategy** answers two questions for one business in one industry: **where will we compete** (which customers, which needs, which products, which places) and **how will we win there** (why will customers choose us over rivals, at a price that covers our costs)? The answers define the firm's **position**. A good position is a choice: it says who the firm serves and who it does not, which needs it meets and which it leaves to others.
 :::
 
 ## From the industry to the firm
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Four shopping missions](../../slides/unit-07/index.html#s-missions)
+:::
+<!-- slides-link -->
 
 Unit 4 explained why some industries are more profitable than others. But it also left a fact that industry analysis cannot explain: inside the same industry, some firms earn much more than others, year after year. Studies that split the variation in firms' profits between industry effects and firm effects consistently find that differences **between firms in the same industry** are at least as important as differences between industries, and usually more (Rumelt, 1991; McGahan & Porter, 1997, discussed in section 1.5). Airlines are a poor industry, but some airlines do well; supermarkets have thin margins, but some supermarkets earn far more than others.
 
@@ -21,6 +33,12 @@ A business-level strategy must answer two questions:
 The two questions cannot be answered separately. A way of winning only works for some customers: low prices win customers who care about price; fast service wins customers who care about time. And a choice of customers limits the ways of winning: a firm that serves small restaurants cannot win on a beautiful in-store experience, because its customers do not want one.
 
 ## Three sources of a position
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Teach what's missing · positions](../../slides/unit-07/index.html#s-k1)
+:::
+<!-- slides-link -->
 
 Michael Porter (1996) argued that a strategic position can grow from three different starting points. They often overlap, but it helps to separate them.
 
@@ -38,6 +56,12 @@ For decades, many small Brazilian towns had no bank branch. Banks and the paymen
 :::
 
 ## The strategy diamond
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The strategy diamond](../../slides/unit-07/index.html#s-diamond)
+:::
+<!-- slides-link -->
 
 Donald Hambrick and James Fredrickson (2001) noticed that many documents called "strategy" were only lists of goals ("be the leader", "grow 15% a year") or of initiatives ("launch an app", "cut costs"). They proposed that a strategy is complete only when it answers five questions, which they drew as a diamond:
 
@@ -64,6 +88,12 @@ Now the strategy can be judged. Does the economic logic hold if the classrooms a
 
 ## Value disciplines: a popular alternative
 
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: The strategy diamond](../../slides/unit-07/index.html#s-diamond)
+:::
+<!-- slides-link -->
+
 Michael Treacy and Fred Wiersema (1993) proposed that market leaders excel at one of three **value disciplines**, while meeting industry standards in the other two:
 
 - **Operational excellence**: reliable products at competitive prices, delivered with minimal difficulty. The low-cost, no-fuss route.
@@ -73,6 +103,12 @@ Michael Treacy and Fred Wiersema (1993) proposed that market leaders excel at on
 The three disciplines overlap with the generic strategies of section 7.2: operational excellence resembles cost leadership; customer intimacy and product leadership are two forms of differentiation. Their main message is the same as Porter's: a firm that tries to excel in every discipline at once usually excels in none, because each discipline needs a different culture, structure and set of systems. Section 7.3 examines whether that is always true.
 
 ## Outside in, or inside out?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: The strategy diamond](../../slides/unit-07/index.html#s-diamond)
+:::
+<!-- slides-link -->
 
 The approach of this unit is sometimes called the **positioning view**: it starts from the market and the industry and asks where a firm should stand. It is often contrasted with the **resource-based view** of Unit 8, which starts from what the firm has and is good at, and asks where those resources earn the most.
 
