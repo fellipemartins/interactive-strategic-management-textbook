@@ -2,12 +2,24 @@
 title: "9.6 Business models and renewal"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-09/index.html#s-decay)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 A **business model** describes how a firm creates value for customers and turns some of it into profit: who it serves, what it offers, how it delivers it, and how it makes money. Every business model **decays** over time, as rivals copy it and the world changes, often while its profits still look healthy. Established firms therefore need to renew their business models while running the existing one. Doing both at once, exploiting today's business and exploring tomorrow's, is called **ambidexterity**.
 :::
 
 ## What is a business model?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The sprint · Editora Horizonte](../../slides/unit-09/index.html#s-sprint)
+:::
+<!-- slides-link -->
 
 The term "business model" became popular in the 1990s, with the first wave of internet companies, and was used loosely for years. Several definitions have since converged. David Teece (2010) defined a business model as the way a firm **delivers value** to customers and **converts payment into profits**. Christoph Zott, Raphael Amit and Lorenzo Massa (2011), reviewing the literature, found that most definitions share a few ideas: the business model is a new unit of analysis, broader than a product or a firm; it describes a system of **activities**, often extending beyond the firm's boundaries to partners and customers; and it explains both **value creation** and **value capture**.
 
@@ -30,11 +42,23 @@ The canvas is useful because it is simple and visual, and because it forces a te
 
 ## Business model innovation
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Separate, share, or decide at the top?](../../slides/unit-09/index.html#s-ambi)
+:::
+<!-- slides-link -->
+
 A **business model innovation** changes how the firm creates or captures value, rather than only what it sells. Constantinos Markides (2000) offered a simple test: a strategy is innovative if it changes **who** the firm serves, **what** it offers, or **how** it delivers it. Peter Williamson (2006) called the renewal of business models **strategy innovation**, and gave examples such as selling computers directly to customers and building each to order, instead of selling standard models through retailers.
 
 Business model innovation matters for this unit because many of the most damaging attacks on incumbents are business-model innovations rather than technological ones. The card readers, low-cost airlines (section 9.4) and many platforms (section 9.8) used existing technologies in new ways. Business-model innovations can be especially hard for incumbents, because adopting them means **cannibalising** the existing model (section 9.5) and changing many activities at once, which is the fit-destroying change described in section 7.9.
 
 ## Strategy decay
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Strategy decay: record profits, fading strategy](../../slides/unit-09/index.html#s-decay)
+:::
+<!-- slides-link -->
 
 Williamson (2006) observed that very few firms sustain top returns to shareholders for long periods, and attributed this to **strategy decay**: the process by which a business model loses its capacity to create new value, as rivals imitate it, technology and customers change, and new models appear. Decay is dangerous because it is often **invisible** in conventional measures. A business can report record returns while its strategy decays, because it is harvesting the value of assets built in the past. Williamson proposed four warning signs:
 
@@ -68,6 +92,12 @@ Every conventional measure of performance looks better than five years ago. All 
 :::
 
 ## Ambidexterity
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Separate, share, or decide at the top?](../../slides/unit-09/index.html#s-ambi)
+:::
+<!-- slides-link -->
 
 Section 6.6 introduced James March's distinction between **exploitation** (refining what the firm already does) and **exploration** (searching for new possibilities), and the tendency of organisations to drift towards exploitation. Section 8.7 asked whether firms trying to do both should separate them. Charles O'Reilly and Michael Tushman called the ability to do both **organisational ambidexterity** (O'Reilly & Tushman, 2004, 2013). Research has identified three main ways to achieve it.
 

@@ -123,7 +123,7 @@
       "n": 8,
       "title": "Resources, capabilities and sustained advantage",
       "book": true,
-      "slides": false,
+      "slides": true,
       "puzzle": "Why can't competitors simply copy the leader?",
       "title_pt": "Recursos, capacidades e vantagem sustentável",
       "puzzle_pt": "Por que os concorrentes não conseguem simplesmente copiar o líder?"
@@ -132,7 +132,7 @@
       "n": 9,
       "title": "Innovation, disruption and platforms",
       "book": true,
-      "slides": false,
+      "slides": true,
       "puzzle": "Why do strong incumbents lose to weaker newcomers, and why do some markets end with one winner?",
       "title_pt": "Inovação, disrupção e plataformas",
       "puzzle_pt": "Por que empresas estabelecidas e fortes perdem para entrantes mais fracos, e por que alguns mercados terminam com um só vencedor?"

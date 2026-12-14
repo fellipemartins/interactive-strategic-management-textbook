@@ -17,13 +17,30 @@ In November 2020 a second shock arrived, this time from the Central Bank: **Pix*
 **This unit is about how new technologies and new business models overturn established leaders, and why some markets end up with one dominant winner.**
 :::
 
+:::{admonition} In class: the leader's board, stop by stop, then a sprint
+:class: note
+In class you live this story from 2009 to today as the board of one of the two leaders. At each stop you decide first, with what the board knew then, and only afterwards see what happened and why. Then teams of five run a design sprint to redesign the business model of Editora Horizonte, the publisher in this unit's closing case. [Open the Unit 9 slidebook](../../slides/unit-09/index.html).
+:::
+
 ## The puzzle of this unit
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Why do strong leaders lose?](../../slides/unit-09/index.html#s-title)
+:::
+<!-- slides-link -->
 
 Unit 8 explained why advantages built on resources and capabilities can last: they take time to build, are hard to understand and are embedded in the firm. This unit looks at what happens when the ground moves. The card-machine incumbents had exactly the kind of advantage Unit 8 describes: large networks, long relationships, specialised assets and skills. Yet weaker newcomers took much of their market, and a public platform then changed the rules of the whole industry. **Why do strong incumbents lose to weaker newcomers, and why do some markets end with one winner?**
 
 The answers come from several streams of research. Studies of **technological change** show that innovations differ in the knowledge they destroy, and that industries move through cycles in which the rules of competition change. Research on **profiting from innovation** asks why the innovator so often fails to capture the value of its own ideas. The theory of **disruptive innovation** explains how good management can lead incumbents to ignore a threat, while its critics ask how often the theory really applies. Studies of **business models** and **ambidexterity** ask how established firms can renew themselves. And the economics of **network effects and platforms** explains why some markets tip towards a single winner, and why many do not.
 
 ## Learning objectives
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Why do strong leaders lose?](../../slides/unit-09/index.html#s-title)
+:::
+<!-- slides-link -->
 
 After studying this unit you should be able to:
 
@@ -38,6 +55,12 @@ After studying this unit you should be able to:
 9. Assess when data and AI can be a source of sustained advantage.
 
 ## Map of the unit
+
+<!-- slides-link -->
+:::{margin}
+🔗 [Nearest slide: Why do strong leaders lose?](../../slides/unit-09/index.html#s-title)
+:::
+<!-- slides-link -->
 
 | Section | Question it answers |
 |---|---|

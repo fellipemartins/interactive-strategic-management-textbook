@@ -2,6 +2,12 @@
 title: "8.5 Capabilities, routines and core competences"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-08/index.html#s-a6)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Resources do nothing on their own. A firm creates value when it **combines** them to do things well: design a product, run a factory, serve a customer. These abilities are **capabilities**, and they live in the firm's **routines**, the patterns of coordinated work that people repeat until they become second nature. Some capabilities run through many of a firm's products and businesses; Prahalad and Hamel called these **core competences**, the roots from which a firm's products grow. Capabilities are built slowly, which protects them, and they are hard to change, which makes them dangerous when the world moves on.
@@ -9,11 +15,23 @@ Resources do nothing on their own. A firm creates value when it **combines** the
 
 ## From resources to capabilities
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: How firms integrate what specialists know](../../slides/unit-08/index.html#s-integrate)
+:::
+<!-- slides-link -->
+
 Robert Grant (1991) proposed a sequence that remains a good guide to internal analysis. **Resources** are the inputs: equipment, skills, patents, brands, finance. Few of them are productive on their own. A surgeon's skill creates value only together with nurses, equipment, a hospital's systems and many other people's work. Value comes from **capabilities**: the capacity of a team of resources to perform a task or activity. Capabilities are the main source of competitive advantage; resources are the main source of a firm's capabilities. Strategy, in Grant's account, should be designed to make the most of a firm's capabilities, and to build the ones it lacks.
 
 Capabilities are arranged in layers. At the bottom are narrow, specialised tasks: operating a machine, handling a type of customer complaint, closing the month's accounts. These combine into capabilities for whole activities (manufacturing, logistics, sales), which combine into broader **cross-functional** capabilities: developing new products, which requires design, engineering, manufacturing and marketing to work together; or serving large corporate customers, which requires sales, service, finance and operations. The higher the layer, the more coordination a capability needs, and the harder it is to copy, because it rests on how many specialists work together, not on what any of them knows alone.
 
 ## Routines: where capabilities live
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: How firms integrate what specialists know](../../slides/unit-08/index.html#s-integrate)
+:::
+<!-- slides-link -->
 
 Richard Nelson and Sidney Winter (1982) argued that what a firm knows how to do is stored in its **routines**: regular, predictable patterns of activity that coordinate the work of many people. Section 6.2 met routines as the standard procedures of the behavioral theory of the firm, such as pricing by markup or budgeting from last year's figures. Nelson and Winter gave them a larger role. Routines are the firm's **memory**: a firm "remembers by doing", much as a person remembers how to ride a bicycle. They are also a kind of **truce**: a settled way of working that limits conflict among groups with different interests. And they work like **genes**: they persist over time, guide what the firm does, and are passed on as new people learn them.
 
@@ -22,6 +40,12 @@ Routines are what make capabilities both valuable and hard to imitate. They are 
 Capabilities grow mainly through **experience**. The learning curves of section 2.6 are one result: unit costs fall as a firm repeats a task and refines its routines. But experience also channels learning. Nelson and Winter noted that most learning happens **within** existing routines and aims to improve them. A firm's current capabilities thus set a **natural trajectory** for the ones it develops next (Sanchez, 2006). This is the source of path dependence (section 8.4): what a firm can learn tomorrow depends on what it does today.
 
 ## Core competences
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Finding the roots: core competences](../../slides/unit-08/index.html#s-tree)
+:::
+<!-- slides-link -->
 
 In a famous article, C. K. Prahalad and Gary Hamel (1990) argued that managers of diversified firms were looking at their companies the wrong way: as portfolios of business units, each managed for its own results. Instead, they should see the corporation as a **tree**. The **roots** are the firm's **core competences**: the collective learning of the organisation, especially how to coordinate diverse production skills and integrate streams of technology. The **trunk** and major limbs are **core products**: components or subsystems that embody the competences, such as engines or displays. The smaller branches are business units, and the leaves and fruit are the **end products** that customers buy. Looking only at the end products, they wrote, is like judging the strength of a tree by its leaves.
 
@@ -62,6 +86,12 @@ The idea of core competences was very influential, and widely misused. Many firm
 
 ## Building and leveraging
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Finding the roots: core competences](../../slides/unit-08/index.html#s-tree)
+:::
+<!-- slides-link -->
+
 Sanchez (2006) distinguished two uses of a firm's resources. **Competence leveraging** uses existing competences in familiar ways: more of the same products, in more places. **Competence building** acquires new kinds of resources or uses existing ones in new ways, and requires learning. Leveraging generates the cash, reputation and experience that pay for building; building creates the competences that will be leveraged tomorrow.
 
 The balance between the two matters. A firm that invests enough in building can enter a **virtuous circle**: new competences produce new products, whose profits fund further building. A firm that leverages and neglects building enters a **vicious circle**: its competences slowly lose value as the market changes, its profits fall, it has less to invest in building, and its competences fall further behind. The danger is that the vicious circle looks good for a while, because leveraging what you already know is cheaper and pays off sooner. This is the **exploitation** bias of section 6.6, seen from the resource side.
@@ -72,6 +102,12 @@ Embraer, the aircraft maker founded as a state company in 1969 and privatised in
 :::
 
 ## When strengths become rigidities
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The leader's risk · strengths that turn](../../slides/unit-08/index.html#s-a6)
+:::
+<!-- slides-link -->
 
 Capabilities have a dark side, introduced in section 6.6. Dorothy Leonard-Barton (1992) observed that the same **core capabilities** that make a firm successful can become **core rigidities** when the firm tries something new. People's skills, the firm's technical systems, its management systems and its values were all shaped to support the existing capability, and they resist projects that need something different. Engineers in a firm famous for precision may dismiss a "good enough" product; a sales force paid on volume may ignore a new product that sells slowly at first.
 

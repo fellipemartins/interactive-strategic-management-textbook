@@ -2,12 +2,24 @@
 title: "8.9 Internal analysis in practice"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-08/index.html#s-swot)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 How does a manager actually analyse her own firm? A good internal analysis does four things: it **lists** the firm's resources and capabilities, **compares** them with rivals', judges which ones **matter** for success in its markets, and tests which can support a lasting advantage. Its results are often summarised in a **SWOT** (strengths, weaknesses, opportunities, threats), the most widely used tool in strategy. SWOT is useful as a summary and dangerous as a substitute for analysis. The **TOWS** matrix turns it into options for action.
 :::
 
 ## Four steps
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Your own analysis · a SWOT with faults](../../slides/unit-08/index.html#s-swot)
+:::
+<!-- slides-link -->
 
 The ideas of this unit can be turned into a practical sequence for analysing a firm from the inside.
 
@@ -25,6 +37,12 @@ The ideas of this unit can be turned into a practical sequence for analysing a f
 **4. Test sustainability.** For the key strengths, apply VRIO (section 8.3) and ask what protects them from imitation (section 8.4). For the key weaknesses, ask whether they can be fixed in time, given that resources accumulate slowly. Then look ahead: which capabilities will the market need in five years, and what is the firm doing to build them (section 8.7)?
 
 ## SWOT: the most used tool in strategy
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Your own analysis · a SWOT with faults](../../slides/unit-08/index.html#s-swot)
+:::
+<!-- slides-link -->
 
 SWOT goes back to the Harvard business policy tradition of the 1960s (Learned, Christensen, Andrews & Guth, 1969), which saw strategy as matching a firm's internal **strengths and weaknesses** with the external **opportunities and threats** in its environment. Its four boxes summarise the internal analysis of this unit and the external analysis of Unit 4.
 
@@ -44,6 +62,12 @@ Common faults are easy to recognise:
 - **A snapshot**: a list of what is true today, with no sense of what is changing.
 
 ## From SWOT to TOWS
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: From SWOT to TOWS](../../slides/unit-08/index.html#s-tows)
+:::
+<!-- slides-link -->
 
 Heinz Weihrich (1982) proposed a simple way to make SWOT lead to action. The **TOWS matrix** crosses the internal and external lists and asks, for each combination, what the firm could do.
 
@@ -79,6 +103,12 @@ A TOWS matrix for the illustrative roaster *Café Alto*. Each cell crosses inter
 :::
 
 ## Making SWOT worth doing
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: From SWOT to TOWS](../../slides/unit-08/index.html#s-tows)
+:::
+<!-- slides-link -->
 
 SWOT and TOWS are not useless; they are often used badly. The ideas of this unit suggest how to use them well.
 

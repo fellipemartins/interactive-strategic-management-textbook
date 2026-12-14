@@ -2,12 +2,24 @@
 title: "8.8 Critiques and evidence"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-08/index.html#s-a7)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 The resource-based view is one of the most influential ideas in strategy, and one of the most criticised. Critics say it risks being **circular** ("firms with valuable resources do well, and we know the resources were valuable because the firms did well"), that it gives managers little **practical guidance**, and that its key ideas, **resource** and **value**, are too loose. Supporters reply that the theory can be stated and tested carefully. The evidence is encouraging but modest: resources that meet the theory's conditions are linked to better performance, but they explain only part of why firms differ.
 :::
 
 ## The tautology charge
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Reading a claim of advantage](../../slides/unit-08/index.html#s-claim)
+:::
+<!-- slides-link -->
 
 In 2001 Richard Priem and John Butler published a critique that started a long debate. Barney's (1991) central claim, they argued, is that resources which are valuable and rare can produce a competitive advantage. But if "valuable" means "able to improve the firm's performance" and "rare" means "not held by competitors", then the claim says little more than that resources which give a firm something its rivals lack will give it an advantage. That is true by definition, a **tautology**, and cannot be wrong.
 
@@ -18,6 +30,12 @@ Barney (2001) replied. Most theories in their simplest form can be written as st
 The debate left an important lesson for anyone using the ideas of this unit. Explanations **after the fact** are cheap. Looking at a successful firm and declaring its culture "valuable, rare and inimitable" explains nothing unless we can say, **before** we know the outcome, which resources should matter, and check whether they did.
 
 ## Eight critiques, three serious
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Reading a claim of advantage](../../slides/unit-08/index.html#s-claim)
+:::
+<!-- slides-link -->
 
 Jeroen Kraaijenbrink, J.-C. Spender and Aard Groen (2010) reviewed two decades of criticism of the resource-based view and grouped it into eight categories:
 
@@ -34,11 +52,23 @@ They concluded that the core message of the view survives the first five critiqu
 
 ## Can managers use it?
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Reading a claim of advantage](../../slides/unit-08/index.html#s-claim)
+:::
+<!-- slides-link -->
+
 A practical critique follows from the theory's own logic. The resources most likely to give a sustained advantage are those that are causally ambiguous, socially complex and path dependent (section 8.4). But if managers do not know how such resources produce results, and cannot build them on purpose, how can they manage them? Priem and Butler called this a problem of **prescription**: telling a manager to "acquire resources that are valuable, rare and hard to imitate" is like telling an investor to "buy low and sell high".
 
 There are partial answers. Managers can at least avoid destroying such resources by ignorance, for instance by cutting the "inefficient" informal practices that hold a capability together. They can invest in the **conditions** from which such resources grow: stable teams, long-term relationships, learning from experience. They can choose **which** stocks to build, knowing that building takes time (section 8.4). And they can use VRIO honestly to avoid pouring money into resources that will only ever give parity. Barney (2001) added that a theory need not offer "rules for riches": if it did, everyone would follow them and the rents would disappear.
 
 ## Luck and selection
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: What 0.22 looks like](../../slides/unit-08/index.html#s-cloud)
+:::
+<!-- slides-link -->
 
 A further problem is **luck**. Barney (1986) acknowledged that firms may obtain valuable resources simply by being lucky in strategic factor markets. Lippman and Rumelt (1982) showed that persistent differences in efficiency can arise from chance draws that no one understands (section 8.4). And section 6.6 showed how studying only survivors can mislead (Denrell, 2003): if many firms make risky bets on building unusual resources, a few will succeed by luck, and researchers who study the successes will conclude that the resources caused them. The resource-based view is particularly exposed, because it explains success by firm-specific, hard-to-observe attributes, exactly the kind that are easy to see in hindsight.
 
@@ -48,6 +78,12 @@ Unit 6 argued that strategy theories which assume rational managers need to be c
 :::
 
 ## What does the evidence say?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: The appeal · was it luck?](../../slides/unit-08/index.html#s-a7)
+:::
+<!-- slides-link -->
 
 Despite these debates, the resource-based view has been tested many times. Three kinds of evidence stand out.
 
@@ -71,6 +107,12 @@ The claim may be true. But a careful analyst would ask for evidence on each ques
 :::
 
 ## Where the view stands
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Reading a claim of advantage](../../slides/unit-08/index.html#s-claim)
+:::
+<!-- slides-link -->
 
 The resource-based view's main contribution is not a formula but a way of looking: it directs attention to what is **different** about a firm and **why** the difference persists. It complements industry analysis rather than replacing it: industries set the conditions in which resources are valuable (Unit 4), positions determine how resources are used (Unit 7), and resources explain why some firms can hold positions that others cannot. Its weaknesses are real: loose definitions, the risk of explaining after the fact, and limited advice on how to build what it says matters most. Much of the later work, on knowledge (section 8.6), dynamic capabilities (section 8.7), appropriation (section 3.4) and managerial cognition, can be read as attempts to repair them.
 

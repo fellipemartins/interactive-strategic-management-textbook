@@ -2,12 +2,24 @@
 title: "9.9 Data and AI as strategic resources"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-09/index.html#s-s7)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 Data and artificial intelligence are often described as the new sources of unbeatable advantage. The tools of this course suggest more caution. Data is valuable, but much of it is **not rare**, its value often **levels off** as more is collected, and it can sometimes be bought or copied. AI makes **prediction** cheaper, which makes the things that complement prediction (data, judgment, the ability to act) more valuable. Whether data and AI give a lasting advantage depends on the same questions as any other resource: is it valuable, rare and hard to imitate, and who captures the value?
 :::
 
 ## Is data the new oil?
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Stop 7 · Open Finance](../../slides/unit-09/index.html#s-s7)
+:::
+<!-- slides-link -->
 
 A common slogan says that "data is the new oil". The comparison is misleading in an important way. Oil is a rival good: a barrel burned by one firm cannot be burned by another. Data is **non-rival**: the same data can be used by many firms at once, and copying it costs almost nothing. Its value also depends heavily on **context**: data on how customers use one product may say little about another.
 
@@ -19,6 +31,12 @@ Applying VRIO (section 8.3) to data helps:
 - **Organised?** Data creates value only when the firm has the systems, skills and processes to turn it into decisions. Many firms collect far more data than they use.
 
 ## When data creates advantage
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: When data creates advantage](../../slides/unit-09/index.html#s-data)
+:::
+<!-- slides-link -->
 
 Andrei Hagiu and Julian Wright (2020) asked when data collected from customers can create a lasting advantage. They identified several conditions. The advantage is stronger when:
 
@@ -50,6 +68,12 @@ The lesson is that **the amount of data alone is rarely a lasting advantage**. W
 
 ## AI as cheap prediction
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: AI as cheap prediction](../../slides/unit-09/index.html#s-predict)
+:::
+<!-- slides-link -->
+
 Ajay Agrawal, Joshua Gans and Avi Goldfarb (2018) offered a simple economic way to think about AI. Modern machine learning is, at its core, a technology that makes **prediction** cheap: using the data we have to fill in the data we do not have (whether a borrower will repay, what a customer wants, what word comes next in a sentence). When the price of something falls, we use more of it, and the value of its **complements** rises. The complements of prediction include:
 
 - **Data** to train and feed the predictions;
@@ -61,6 +85,12 @@ This framing helps with strategy. If prediction becomes cheap and widely availab
 Marco Iansiti and Karim Lakhani (2020) added an organisational argument. Firms built around data and algorithms (what they called an "AI factory") can scale in ways that traditional firms cannot, because the core of their operations, decisions made by software, does not require proportionally more people as volume grows. Such firms can also learn faster, because each transaction feeds back into their models. The constraint on these firms is not the size of their workforce but the quality of their data, models and governance.
 
 ## AI and the incumbent's dilemma
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: AI as cheap prediction](../../slides/unit-09/index.html#s-predict)
+:::
+<!-- slides-link -->
 
 The ideas of this unit help predict how AI will affect established firms. AI can be a **sustaining** innovation, improving what incumbents already do (better fraud detection for a bank, better demand forecasts for a retailer). It can also enable **business-model** innovations that attack incumbents from below (section 9.4): low-cost services built around automated decisions, aimed at customers the incumbents find too small or costly to serve. Which effect dominates depends on the familiar questions: does AI enhance or destroy incumbents' competences, who owns the complementary assets, and can incumbents change their processes and values fast enough?
 

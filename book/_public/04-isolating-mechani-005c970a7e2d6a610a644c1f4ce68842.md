@@ -2,12 +2,24 @@
 title: "8.4 Why copying fails: isolating mechanisms"
 ---
 
+<!-- slides-link -->
+:::{margin}
+🔗 [This section in the class slidebook](../../slides/unit-08/index.html#s-a3)
+:::
+<!-- slides-link -->
+
 :::{admonition} In plain words
 :class: note
 If an advantage is profitable, rivals will try to copy it. What stops them? Researchers call the barriers **isolating mechanisms**. Some are legal, like patents. The more powerful ones are built into the resource itself. Some resources can only be built **slowly**, and hurrying costs much more. Some rest on a **history** that cannot be repeated. Some are so **complex** or so embedded in relationships among people that no one, not even the firm that has them, fully understands how they work. These mechanisms are why a leader can be visible to everyone and still hard to catch.
 :::
 
 ## Barriers around the firm
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Copy the recipe from the outcome](../../slides/unit-08/index.html#s-recipe)
+:::
+<!-- slides-link -->
 
 Industry analysis has **entry barriers**, which protect an industry's profits from newcomers, and **mobility barriers**, which protect a strategic group from firms in other groups (section 4.7). Richard Rumelt (1984) proposed a parallel idea at the level of the single firm: **isolating mechanisms**, the barriers that protect a firm's rents from imitation by its rivals, including those in the same industry and the same group.
 
@@ -23,6 +35,12 @@ Rumelt listed many such mechanisms, which fall into a few families:
 Legal and market mechanisms were covered in earlier units. This section focuses on the mechanisms that come from the nature of resources themselves, which are the heart of the resource-based view. Barney (1991) grouped them under three headings: **unique historical conditions**, **causal ambiguity** and **social complexity**. Ingemar Dierickx and Karel Cool (1989) added a powerful way to think about the first: resources as **stocks** that accumulate over time.
 
 ## Stocks and flows: the bathtub
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Attempt 3 · Hurry](../../slides/unit-08/index.html#s-a3)
+:::
+<!-- slides-link -->
 
 Dierickx and Cool (1989) observed that many of the resources that matter most (a reputation for quality, a base of loyal customers, know-how in a technology, trust with suppliers) cannot be bought. They must be **accumulated**, by spending on a chosen path of investments over a period of time. They compared a resource to the water in a bathtub ([](#fig-bathtub)). The **stock** of water at any moment is the result of all past **flows**: water entering through the tap (investment: advertising, R&D, training, service) and leaving through a leak (erosion: knowledge becomes obsolete, customers forget, people leave). Managers can adjust the flows today; the stock changes only gradually.
 
@@ -64,6 +82,12 @@ The rival faces a choice between **time** and **money**. It can match the leader
 
 ## History, ambiguity and social complexity
 
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: Attempt 4 · Copy the recipe](../../slides/unit-08/index.html#s-a4)
+:::
+<!-- slides-link -->
+
 Barney (1991) described three conditions that make resources costly to imitate.
 
 **Unique historical conditions.** Some resources depend on **when** and **where** a firm acquired them. A firm that was first to secure the best locations in a growing city, that grew up near a university producing the engineers it needed, or that was shaped by a founder's values in its early years, has resources that cannot be bought later at any price, because the conditions that produced them no longer exist. Such resources are **path dependent**: what a firm can do today depends on the path it has travelled.
@@ -77,6 +101,12 @@ Barney (1991) described three conditions that make resources costly to imitate.
 **Social complexity.** Some resources are embedded in **relationships**: trust between managers, a firm's culture, its reputation among suppliers and customers, the informal ways people coordinate. Rivals may understand perfectly well that a firm's culture is the source of its advantage. Knowing this does not help them, because a culture cannot be engineered on demand. Social complexity is why management consultants can describe a successful firm's practices in detail without enabling anyone to reproduce its results.
 
 ## The other side of ambiguity
+
+<!-- slides-link -->
+:::{margin}
+🔗 [In the slidebook: What stops imitation](../../slides/unit-08/index.html#s-ambig)
+:::
+<!-- slides-link -->
 
 Causal ambiguity protects a firm from imitators, but it also limits the firm itself. If managers do not know what produces their advantage, they may find it hard to **replicate** it in a new plant, a new city or a new country, and they may unknowingly **destroy** it when they change something that seemed unimportant. Sanchez (2006) noted that ambiguity can keep a firm from building up more of the very resource that makes it successful. Section 8.6 returns to this tension: the more tacit and complex the knowledge, the better it is protected, and the harder it is to grow.
 

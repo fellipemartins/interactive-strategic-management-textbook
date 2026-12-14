@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 8 · The VRIO court · instructor guide</title>
+<style>
+  :root { --ink: #2b2620; --muted: #7a6e5e; --rule: #d9cfbc; --accent: #9a6512; --deep: #7d5009; --soft: #f1e3c4; --page: #fbf7ee; --olive: #6b6a2e; --terra: #b0563a;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Charter, Georgia, 'Times New Roman', serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d2; font-family: var(--serif); color: var(--ink); font-size: 11.5pt; line-height: 1.45; }
+  .bar { position: sticky; top: 64px; background: var(--page); border-bottom: 2px solid var(--soft); padding: .6rem 1rem; display: flex; gap: 1rem; align-items: center; font-size: 14px; }
+  .bar button { font: inherit; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .35rem .9rem; cursor: pointer; }
+  .bar a { color: var(--deep); }
+  .sheet { width: 210mm; min-height: 297mm; margin: 1rem auto; background: #fff; padding: 16mm 17mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size: 20pt; color: var(--deep); margin: 0 0 2mm; }
+  h2 { font-size: 13pt; color: var(--deep); margin: 6mm 0 2mm; border-bottom: 1.5px solid var(--soft); padding-bottom: 1mm; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 8.5pt; color: var(--accent); margin: 0 0 1mm; }
+  .who { font-size: 9pt; color: var(--muted); margin-bottom: 4mm; }
+  ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  table { border-collapse: collapse; width: 100%; font-size: 10.5pt; margin: 2mm 0; }
+  th, td { border: 1px solid var(--rule); padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--deep); }
+  .box { border: 1.5px solid var(--accent); border-radius: 3mm; padding: 3mm 4mm; margin: 3mm 0; background: #fdf9f0; }
+  .small { font-size: 9.5pt; color: var(--muted); }
+  .sheet.tight { font-size: 10.5pt; }
+  .sheet.tight h2 { margin: 4mm 0 1.5mm; font-size: 12pt; }
+  .exh { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 3mm; }
+  .ex { border: 2px dashed var(--muted); border-radius: 4mm; padding: 4mm 5mm; min-height: 76mm; font-size: 10pt; display: flex; flex-direction: column; gap: 1.5mm; }
+  .ex .n { font-size: 26pt; font-weight: bold; color: var(--accent); line-height: 1; }
+  .ex b.t { font-size: 13pt; color: var(--deep); line-height: 1.2; }
+  .ex p { margin: 0; }
+  .ex .qs { margin: 0; padding-left: 5mm; font-size: 9.5pt; }
+  .ex .qs li { margin-bottom: .6mm; }
+  .jury th, .jury td { text-align: center; padding: 2.4mm 1.5mm; }
+  .jury td.l { text-align: left; width: 58mm; }
+  .jury td.v { width: 32mm; }
+  .line { display: block; border-bottom: 1px solid var(--muted); height: 8mm; margin-bottom: 1mm; }
+  .slips { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; margin-top: 3mm; }
+  .slip { border: 1.5px dashed var(--muted); border-radius: 3mm; padding: 3mm; font-size: 9.5pt; height: 31mm; }
+  .slip b { color: var(--deep); }
+  .slip span { display: block; border-bottom: 1px solid var(--muted); height: 7mm; }
+  @media print {
+    body { background: #fff; }
+    .bar { display: none; }
+    .sheet { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 0; page-break-after: always; }
+    @page { size: A4; margin: 15mm; }
+  }
+</style>
+</head>
+<body>
+<script src="../../../topbar.js" data-root="../../../"></script>
+
+<div class="bar">
+  <button type="button" onclick="window.print()">Print or save as PDF</button>
+  <span>Unit 8 · instructor guide (pages 1–2), exhibit cards (pages 3–4, cut out, one per pair of teams), jury sheet (page 5, one per team) and auction slips (page 6, optional).</span>
+  <span style="flex:1"></span>
+  <a href="../#s-court" onclick="if (window.opener) { window.close(); return false; }">← Back to the slidebook</a>
+</div>
+
+<!-- ============================================================ 1. INSTRUCTOR GUIDE -->
+<section class="sheet tight">
+  <p class="kicker">Unit 8 · Instructor guide · page 1</p>
+  <h1>Five attempts to copy, then a court</h1>
+  <p class="who">Students play Motores Atlas, a fictional rival with R$ 600 million that tries to copy the leader five ways. Each failure teaches one idea; VRIO then gathers them as "the law", and teams use it in a court. About 100 minutes. No materials needed; printing is optional.</p>
+
+  <h2>Purpose</h2>
+  <p>Students list "quality", "tradition" and "good people" as strengths. The class makes them feel, five times, why money does not buy a lasting advantage, then argue with evidence whether a company's claimed strengths pass the four tests.</p>
+
+  <h2>The flow</h2>
+  <table>
+    <tr><th>Part</th><th>Screens</th><th>Minutes</th></tr>
+    <tr><td>Opening: the first move (hands), WEG, the plan</td><td>2–4</td><td>8</td></tr>
+    <tr><td>Attempt 1 · Buy it: live auction, the corner, vocabulary, ENADE</td><td>5–9</td><td>15</td></tr>
+    <tr><td>Attempt 2 · Out-produce it: farms, cornerstones</td><td>10–12</td><td>8</td></tr>
+    <tr><td>Attempts 3–4 · Hurry, copy the recipe: bathtub, recipe game, isolating mechanisms</td><td>13–18</td><td>15</td></tr>
+    <tr><td>Attempt 5 · Hire their people: debate, bakery, integration</td><td>19–22</td><td>10</td></tr>
+    <tr><td>The law (VRIO), then <b>the court</b></td><td>23–28</td><td>35</td></tr>
+    <tr><td>The leader's risk, the appeal, your own analysis, close</td><td>29–41</td><td>rest, or next class</td></tr>
+  </table>
+  <p class="small">If time is short, run the court and leave screens 29–37 (rigidities, dynamic capabilities, evidence, SWOT and TOWS) for the start of the next class.</p>
+
+  <h2>The live auction (screen 6)</h2>
+  <ol>
+    <li>Each student works out a private estimate from their birthday: 10 + (day − 16) ÷ 5, in R$ million. Nobody knows the true value, which is 10.</li>
+    <li>Students write a bid (page 6 slips, or any paper). Count down from 13 in steps of 0.5; hands stay up while their bid is higher. The last hand wins and pays its bid.</li>
+    <li>Reveal the true value. The winner is usually someone born late in the month who bid close to their estimate: they overpaid. Run 500 auctions on screen with the size of the room.</li>
+  </ol>
+
+  <h2>Before the court</h2>
+  <ol>
+    <li>Form teams of four. Pair the teams: in each pair, one <b>defends</b> and one <b>prosecutes</b> the same exhibit. Exhibits are assigned by the birthday month of each pair's youngest member (on the screen).</li>
+    <li>More than twelve teams: two pairs per exhibit, hear one. Fewer: drop exhibits 4 and 6.</li>
+  </ol>
+</section>
+
+<!-- ============================================================ 2. GUIDE PAGE 2 -->
+<section class="sheet tight">
+  <p class="kicker">Unit 8 · Instructor guide · page 2</p>
+  <h2 style="margin-top:0">Running the court (35 minutes)</h2>
+  <ol>
+    <li><b>Prepare, 10 minutes.</b> Teams read their exhibit card (pages 3–4) and go through V, R, I and O. They may use only the case and the book. Insist on the rules of evidence: compared with whom, how would we measure it, what would a rival have to do.</li>
+    <li><b>Hearings, 3 minutes per exhibit.</b> Defence 1 minute, prosecution 1 minute, one question each way. Hear exhibits in order 1, 2, 5, 3, 4, 6, so that an easy "parity" case comes early.</li>
+    <li><b>The jury.</b> After each hearing, everyone else votes by hands on V, then R, then I, then O. Stop at the first majority "no". Click the votes on the docket (screen 27); teams record them on page 5.</li>
+    <li><b>Debrief, 8 minutes.</b> Screen 28, one question at a time; end with each team writing one sentence for Vértice's board.</li>
+  </ol>
+
+  <h2>What juries usually decide, and what to push on</h2>
+  <table>
+    <tr><th>Exhibit</th><th>Usual verdict</th><th>Push the room on</th></tr>
+    <tr><td>1 · Patient histories</td><td>Unexploited, or sustained</td><td>Data no one uses fails O; consent matters. Rivals cannot buy thirty years; could five years and an app substitute?</td></tr>
+    <tr><td>2 · Nurses in care homes and rural towns</td><td>Temporary or sustained</td><td>Is collection by app a substitute? Which patients does each reach? Care-home ties are socially complex.</td></tr>
+    <tr><td>3 · Trust of doctors and patients</td><td>Contested</td><td>Measure it. If every accredited lab is trusted, it is parity.</td></tr>
+    <tr><td>4 · Locations near clinics</td><td>Temporary</td><td>Rivals are opening next door: rare once, less so now.</td></tr>
+    <tr><td>5 · Recent equipment</td><td>Parity</td><td>Bought at the market price; the giants have more.</td></tr>
+    <tr><td>6 · Qualified staff</td><td>Parity</td><td>Compared with whom? Mobile: the giants can hire them.</td></tr>
+  </table>
+
+  <h2>The idea to land</h2>
+  <div class="box">A strength is not a strength until it is compared, measured and tested. Most of the list gives parity. What might last was built over thirty years, with history and relationships behind it, and only if Vértice organises itself to use it: the answer to the unit's puzzle.</div>
+
+  <h2>Variations</h2>
+  <ul>
+    <li><b>Short (20 min):</b> exhibits 1, 5 and 2 only; every team prepares all three; the professor picks who speaks.</li>
+    <li><b>Written:</b> a one-page "judgment" per team, with a VRIO table and the isolating mechanisms. Questions 4–6 of the closing case build on the verdicts.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ 3. EXHIBIT CARDS 1–4 -->
+<section class="sheet">
+  <p class="kicker">Unit 8 · The VRIO court · exhibit cards (cut out)</p>
+  <p class="small" style="margin:0">Laboratório Vértice is fictional, from the book's closing case. 38 clinical-test units in medium-sized cities of the interior of a southern state; thirty years old; family-controlled. Two national groups have entered with larger central laboratories, lower costs per test, contracts with the largest insurers, and home collection booked by app; one bought two small local laboratories and opens units next to Vértice's busiest ones.</p>
+  <div class="exh">
+    <div class="ex"><span class="n">1</span><b class="t">"Thirty years of patient histories"</b>
+      <p>The case: the founders' grandson says no rival has them, and that they could support services the national groups cannot offer.</p>
+      <ul class="qs"><li>Valuable for what, exactly? Who would pay for it?</li><li>Could a rival build or buy something similar? How long would it take?</li><li>Is Vértice organised to use it today: systems, consent, people?</li></ul></div>
+    <div class="ex"><span class="n">2</span><b class="t">"A team of nurses who collect samples in nursing homes and rural towns"</b>
+      <p>The case: nurses who collect samples from patients in nursing homes and rural towns.</p>
+      <ul class="qs"><li>Is home collection booked by app a substitute?</li><li>How many patients does this serve? Are they profitable?</li><li>What would a giant need to build the same relationships?</li></ul></div>
+    <div class="ex"><span class="n">3</span><b class="t">"Trust of doctors and patients"</b>
+      <p>The case: doctors trust its results, and many patients have used it for decades.</p>
+      <ul class="qs"><li>How would you measure trust, and compare it with rivals?</li><li>Is accurate testing now something every accredited laboratory offers?</li><li>What protects trust: history, relationships, or nothing?</li></ul></div>
+    <div class="ex"><span class="n">4</span><b class="t">"Good locations: units near the main clinics and hospitals"</b>
+      <p>The case: units located near the main clinics and hospitals.</p>
+      <ul class="qs"><li>Rare among which rivals? One giant is opening next door.</li><li>Owned or leased? For how long?</li><li>Does location matter as much when patients book collection at home?</li></ul></div>
+  </div>
+</section>
+
+<!-- ============================================================ 4. EXHIBIT CARDS 5–6 -->
+<section class="sheet">
+  <p class="kicker">Unit 8 · The VRIO court · exhibit cards (cut out)</p>
+  <div class="exh">
+    <div class="ex"><span class="n">5</span><b class="t">"A central laboratory with recent equipment"</b>
+      <p>The case: "a central laboratory with recent equipment".</p>
+      <ul class="qs"><li>Where did it come from, and at what price?</li><li>Do the national groups have the same, or more?</li><li>What would a rival have to do to match it: buy, or build?</li></ul></div>
+    <div class="ex"><span class="n">6</span><b class="t">"Qualified staff"</b>
+      <p>The case: "qualified staff". Nothing more is said.</p>
+      <ul class="qs"><li>Compared with whom? How would you show it?</li><li>Can the giants hire them for a little more pay?</li><li>Is the value in the individuals, or in how they work together?</li></ul></div>
+  </div>
+  <h2>Rules of evidence (for every team)</h2>
+  <ol>
+    <li>Name the <b>rivals</b> you compare with: the two national groups, the small local laboratories, or both.</li>
+    <li>Say how the claim could be <b>measured</b>. "Tradition" and "quality" are not evidence.</li>
+    <li>For I, say what a rival would have to do to <b>duplicate</b> it, and whether it could reach the same result another way (<b>substitute</b>).</li>
+    <li>For O, say what in Vértice's structure, pay, systems or culture helps or blocks its use.</li>
+    <li>Use only the case and the book. Do not invent facts.</li>
+  </ol>
+</section>
+
+<!-- ============================================================ 5. JURY SHEET -->
+<section class="sheet">
+  <p class="kicker">Unit 8 · The VRIO court · jury sheet (one per team)</p>
+  <h1>The docket</h1>
+  <p class="small" style="margin-top:0">Team: ____________________ · Our exhibit: ____ · We are the: defence / prosecution</p>
+  <p class="small">Record the jury's majority at each question (Y or N). The path stops at the first N. Verdicts: disadvantage (V = N), parity (R = N), temporary advantage (I = N), unexploited advantage (O = N), sustained advantage (all Y).</p>
+  <table class="jury">
+    <tr><th>Exhibit</th><th>V</th><th>R</th><th>I</th><th>O</th><th>Verdict</th></tr>
+    <tr><td class="l">1 · Patient histories</td><td></td><td></td><td></td><td></td><td class="v"></td></tr>
+    <tr><td class="l">2 · Nurses in care homes and rural towns</td><td></td><td></td><td></td><td></td><td class="v"></td></tr>
+    <tr><td class="l">3 · Trust of doctors and patients</td><td></td><td></td><td></td><td></td><td class="v"></td></tr>
+    <tr><td class="l">4 · Locations near clinics</td><td></td><td></td><td></td><td></td><td class="v"></td></tr>
+    <tr><td class="l">5 · Recent equipment</td><td></td><td></td><td></td><td></td><td class="v"></td></tr>
+    <tr><td class="l">6 · Qualified staff</td><td></td><td></td><td></td><td></td><td class="v"></td></tr>
+  </table>
+  <h2>Our best argument</h2>
+  <span class="line"></span><span class="line"></span><span class="line"></span>
+  <h2>The isolating mechanism that protects (or fails to protect) our exhibit</h2>
+  <span class="line"></span><span class="line"></span>
+  <h2>One sentence for Vértice's board</h2>
+  <p class="small" style="margin:0">"Vértice's lasting advantage, if it has one, is … because rivals cannot … ; to use it, Vértice must …"</p>
+  <span class="line"></span><span class="line"></span><span class="line"></span>
+</section>
+
+<!-- ============================================================ 6. AUCTION SLIPS -->
+<section class="sheet">
+  <p class="kicker">Unit 8 · Attempt 1 · auction slips (optional, cut out)</p>
+  <p class="small" style="margin-top:0">Private estimate = 10 + (the day of the month you were born − 16) ÷ 5, in R$ million. Write your bid; keep it hidden until the count-down.</p>
+  <div class="slips">
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+    <div class="slip"><b>My estimate</b> (R$ million)<span></span><b>My bid</b> (R$ million)<span></span></div>
+  </div>
+</section>
+
+</body>
+</html>
